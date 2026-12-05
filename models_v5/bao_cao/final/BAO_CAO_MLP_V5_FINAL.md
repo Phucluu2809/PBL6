@@ -1,8 +1,8 @@
-# RoboNose — MLP V5 cuối và toàn bộ tiền xử lý
+# RoboNose — MLP V5 và tiền xử lý
 
-Cấu hình chọn bằng validation là **`v5_median_light3`**, kiến trúc **48 → 16 → 12 · 988 tham số**. Bản được chốt dùng làm mịn cố định `light3`. Hai cấu hình thích nghi được chấm trong cùng thí nghiệm.
+Cấu hình sử dụng là **V5 median + light3**, với MLP **48 → 16 → 12** có 988 tham số. Checkpoint V5 chứa bộ hiệu chỉnh và dùng ResCNN64 có sẵn trong `models/rescnn64`.
 
-[Checkpoint cuối](model_v5_final.pt) · [Checkpoint MLP thích nghi 18 đầu ra](model_v5_adaptive.pt) · [Kết quả chi tiết](metrics.json)
+[Checkpoint V5](model_v5_final.pt) · [Mã tiền xử lý](../../preprocessing.py) · [Số liệu chấm](metrics.json)
 
 ## Sơ đồ kiến trúc
 
@@ -65,17 +65,17 @@ z      = clip((f − mean_train) / max(std_train, 10⁻⁶), −4, 4)
 
 ### 4. Từ MLP đến tensor sau xử lý
 
-Với `h = tanh(W₁z + b₁)` và `a = W₂h + b₂`, sáu đầu ra đầu tiên cho `o = 0,5 × tanh(a[0:6])`, sáu đầu ra kế tiếp cho `s = 0,5 × tanh(a[6:12])`. Bản thích nghi dùng thêm sáu đầu ra để tính `α = 0,25 + r × tanh(a[12:18])`. Thử `r = 0,25` và `r = 0,125`. Bản lọc cố định dùng `α = 0,25`, tương đương trọng số `[1,6,1]/8` của V3.
+Với `h = tanh(W₁z + b₁)` và `a = W₂h + b₂`, sáu đầu ra đầu tiên cho `o = 0,5 × tanh(a[0:6])`, sáu đầu ra kế tiếp cho `s = 0,5 × tanh(a[6:12])`. Bộ lọc `light3` dùng trọng số `[1,6,1]/8` của V3, tương đương hệ số `α = 0,25` cho mọi kênh.
 
 ```text
-S[c,t] = (1 − α[c]) × X[c,t] + α[c]/2 × (X[c,t−1] + X[c,t+1])
+S[c,t] = (X[c,t−1] + 6 × X[c,t] + X[c,t+1]) / 8
 S[c,0] = X[c,0] và S[c,119] = X[c,119]       giữ hai biên ở bước lọc
 u[t]   = −1 + 2t/119
 q[c,t] = 0,5 × (o[c] + s[c] × u[t])          |q[c,t]| ≤ 0,5
 Y[c,t] = S[c,t] + q[c,t]
 ```
 
-Khởi tạo lớp ra bằng 0, nên `q = 0` và bước lọc bắt đầu từ `light3`. `α` là một hệ số cho mỗi lượt và mỗi kênh, dùng chung trên toàn EXPOSURE. Giới hạn `0,5` áp dụng cho phần cộng `q` sau lọc. Tensor `Y` vẫn có kích thước `6 × 120` và là đầu vào ResCNN64. `Y` đã chuẩn hóa, nên đơn vị khác dữ liệu gốc V, Ω và %RH.
+Khởi tạo lớp ra bằng 0 nên `q = 0` lúc bắt đầu học. Giới hạn `0,5` áp dụng cho phần cộng `q` sau lọc. Tensor `Y` vẫn có kích thước `6 × 120` và là đầu vào ResCNN64. `Y` đã chuẩn hóa, nên đơn vị khác dữ liệu gốc V, Ω và %RH.
 
 ### 5. Huấn luyện và cách chấm
 
@@ -85,18 +85,29 @@ Khởi tạo lớp ra bằng 0, nên `q = 0` và bước lọc bắt đầu từ
 L = CE + 0,25 × mean((Y − light3(X))²) + 0,5 × L_contrastive
 ```
 
-CNN trả embedding 64 chiều chuẩn L2. Đối sánh xếp hạng theo cosine và lấy Top-1, Macro Recall, MRR. Chọn cấu hình bằng Macro Recall rồi MRR trên các fold giữ riêng từng ngày. Hardware được chấm khác phiên sau khi chọn.
+CNN trả embedding 64 chiều chuẩn L2. Đối sánh xếp hạng theo cosine và lấy Top-1, Macro Recall, MRR. Validation giữ riêng từng ngày. Hardware được chấm khác phiên.
 
 ## Kết quả thử nghiệm
 
-Dùng **68 lượt archive / 9 nhãn**. Một số ngày archive từng được dùng để học CNN gốc. Bộ hardware 13 lượt cũng đã xuất hiện trong các thử nghiệm trước.
+Dùng **68 lượt từ `archive` / 9 nhãn**. Một số ngày archive từng được dùng để học CNN gốc. Tập hardware cũ đã xuất hiện trong các thử nghiệm trước.
 
 | Cấu hình | Top-1 validation | Macro Recall | MRR validation | Top-1 hardware | MRR hardware |
 |---|---:|---:|---:|---:|---:|
-| `v5_median_light3` | 38/47 | 78.18% | 0.834134 | 7/13 | 0.6949 |
-| `v5_median_adaptive` | 38/47 | 78.18% | 0.833985 | 6/13 | 0.6205 |
-| `v5_median_adaptive_narrow` | 38/47 | 78.18% | 0.834064 | 6/13 | 0.6397 |
-| `v3_checkpoint_cu` | — | — | — | 8/13 | 0.7372 |
+| V5 median + light3 | 38/47 | 78.18% | 0.834134 | 7/13 | 0.6949 |
+
+### Kết quả các lần thử trước
+
+Trên cùng 47 truy vấn validation và 13 lượt hardware, đối chứng V3 fit lại đạt `36/47` và `6/13`. V5 mean trước khi thêm `light3` đạt `38/47` và `6/13`. Sau lọc `light3`, V5 mean và median cùng đạt `7/13`, với MRR hardware lần lượt là `0,6821` và `0,6949`. Hai cấu hình làm mịn thích nghi cùng đạt `6/13`, nên quy trình hiện tại dùng `light3` cố định. Checkpoint V3 cũ đạt `8/13` và MRR `0,7372` trên tập này.
+
+Trong đợt đối chiếu **1–4/12/2026**, các bản V5 mean và median **trước khi thêm `light3`** cùng đạt `3/18` Top-1 khác phiên. V3 và V4 cũng đạt `3/18`. Trong bài đăng ký–xác minh riêng ngày 4/12, mỗi cấu hình đạt `2/4`. Đây là mốc của đợt đo cũ với các checkpoint đã dùng lúc đó.
+
+| Model đợt 1–4/12 | Top-1 khác phiên | MRR khác phiên | Đăng ký–xác minh |
+|---|---:|---:|---:|
+| ResCNN64 gốc | 2/18 | 0,2751 | 2/4 |
+| V3 | 3/18 | 0,3017 | 2/4 |
+| V4 | 3/18 | 0,3013 | 2/4 |
+| V5 mean trước lọc light3 | 3/18 | 0,2919 | 2/4 |
+| V5 median trước lọc light3 | 3/18 | 0,2860 | 2/4 |
 
 ## Đồ thị dữ liệu từng mẫu
 
@@ -129,8 +140,6 @@ Ngày thu 2026-11-25 · UUID `6cbc63d5-9b86-4b0f-8004-f3a31c7d75bb` · Drift **1
 
 ![Data sau xử lý mẫu 1](mau_01/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_01/data_goc.csv) · [CSV data sau xử lý](mau_01/data_sau_xu_ly.csv)
 
 ---
@@ -149,8 +158,6 @@ Ngày thu 2026-11-25 · UUID `215e0f49-a0ce-44c7-ba9b-f6238b96efc8` · Drift **9
 **Data sau xử lý**
 
 ![Data sau xử lý mẫu 2](mau_02/data_sau_xu_ly.png)
-
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
 
 [CSV data gốc](mau_02/data_goc.csv) · [CSV data sau xử lý](mau_02/data_sau_xu_ly.csv)
 
@@ -171,8 +178,6 @@ Ngày thu 2026-11-23 · UUID `afa070e7-f04d-4554-ae09-99dd7323977d` · Drift **2
 
 ![Data sau xử lý mẫu 3](mau_03/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_03/data_goc.csv) · [CSV data sau xử lý](mau_03/data_sau_xu_ly.csv)
 
 ---
@@ -191,8 +196,6 @@ Ngày thu 2026-11-23 · UUID `00e04a6f-81c9-4c9b-929d-0f845d6d1892` · Drift **1
 **Data sau xử lý**
 
 ![Data sau xử lý mẫu 4](mau_04/data_sau_xu_ly.png)
-
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
 
 [CSV data gốc](mau_04/data_goc.csv) · [CSV data sau xử lý](mau_04/data_sau_xu_ly.csv)
 
@@ -213,8 +216,6 @@ Ngày thu 2026-11-25 · UUID `3c6f33f0-68fc-487e-a3c4-1a6ccfe6efba` · Drift **1
 
 ![Data sau xử lý mẫu 5](mau_05/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_05/data_goc.csv) · [CSV data sau xử lý](mau_05/data_sau_xu_ly.csv)
 
 ---
@@ -233,8 +234,6 @@ Ngày thu 2026-11-25 · UUID `56b6a5d4-af97-4447-a0b0-df674d9f133c` · Drift **1
 **Data sau xử lý**
 
 ![Data sau xử lý mẫu 6](mau_06/data_sau_xu_ly.png)
-
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
 
 [CSV data gốc](mau_06/data_goc.csv) · [CSV data sau xử lý](mau_06/data_sau_xu_ly.csv)
 
@@ -255,8 +254,6 @@ Ngày thu 2026-11-23 · UUID `852e9296-b978-4f6c-bfb2-dd4cf778bbfb` · Drift **1
 
 ![Data sau xử lý mẫu 7](mau_07/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_07/data_goc.csv) · [CSV data sau xử lý](mau_07/data_sau_xu_ly.csv)
 
 ---
@@ -275,8 +272,6 @@ Ngày thu 2026-11-25 · UUID `b72e106a-c812-4cc5-adc6-4520bceafcb4` · Drift **1
 **Data sau xử lý**
 
 ![Data sau xử lý mẫu 8](mau_08/data_sau_xu_ly.png)
-
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
 
 [CSV data gốc](mau_08/data_goc.csv) · [CSV data sau xử lý](mau_08/data_sau_xu_ly.csv)
 
@@ -297,8 +292,6 @@ Ngày thu 2026-11-23 · UUID `b6d5a321-7539-4a69-81af-ee6d06fc3975` · Drift **1
 
 ![Data sau xử lý mẫu 9](mau_09/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_09/data_goc.csv) · [CSV data sau xử lý](mau_09/data_sau_xu_ly.csv)
 
 ---
@@ -318,14 +311,16 @@ Ngày thu 2026-11-25 · UUID `2966df95-142e-42ee-911b-5cd4323317f6` · Drift **1
 
 ![Data sau xử lý mẫu 10](mau_10/data_sau_xu_ly.png)
 
-Hệ số `α` theo thứ tự sáu kênh là 0.2500, 0.2500, 0.2500, 0.2500, 0.2500, 0.2500.
-
 [CSV data gốc](mau_10/data_goc.csv) · [CSV data sau xử lý](mau_10/data_sau_xu_ly.csv)
 
 ---
 
-## Tạo lại báo cáo
+## Cách dùng
+
+Chạy từ thư mục gốc của workspace bằng môi trường Python có PyTorch.
 
 ```powershell
 & 'D:/PBL6/.venv/Scripts/python.exe' -B -m models_v5.final --report-only
 ```
+
+Dùng `--inspect <thư-mục-lượt>` để xuất tín hiệu trước/sau của một lượt. Dùng `--clean-root data_clean` để train lại cùng pipeline và lưu kết quả dưới `runtime/v5_clean`.

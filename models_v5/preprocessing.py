@@ -1,141 +1,81 @@
-"""V5 signal preparation and checkpoint-backed offline inference."""
+"""Canonical V5 median/light3 preprocessing for recorded trials."""
 
-from dataclasses import dataclass
+import csv
 from functools import partial
 from pathlib import Path
 
+import numpy as np
 import torch
-from torch import nn
 
-from models_v2.learned import BaselineCorrector, checkpoint_hash, inputs as v2_inputs
+from models_v2.learned import BaselineCorrector, checkpoint_hash
 from models_v3.identity import filter_exposure
-
-from .features import inputs as robust_inputs
-
-
-class AdaptiveCorrector(BaselineCorrector):
-    """Learn a small per-trial gain within the existing total correction budget."""
-
-    def __init__(self, gain=0.5, relative_context=False):
-        super().__init__(gain, relative_context, input_features=48)
-        self.network[-1] = nn.Linear(16, 18)
-        nn.init.zeros_(self.network[-1].weight)
-        nn.init.zeros_(self.network[-1].bias)
-
-    def forward(self, baseline, exposure):
-        features = ((self.context(baseline) - self.center) / self.scale).clamp(-4, 4)
-        offset, slope, gain = self.network(features).tanh().unsqueeze(-1).chunk(3, dim=1)
-        additive = 0.5 * self.gain * (offset + slope * self.time)
-        delta = additive + 0.10 * gain * exposure
-        return exposure + delta.clamp(-0.5, 0.5)
+from robonose_s3.rescnn64 import MODEL_CHANNELS, prepare_trial
 
 
-def smooth_three(exposure, alpha):
-    """Apply a symmetric filter to exposure alone and preserve its endpoints."""
-    middle = exposure[..., 1:-1]
-    neighbors = (exposure[..., :-2] + exposure[..., 2:]) * 0.5
-    filtered = middle + alpha * (neighbors - middle)
-    return torch.cat((exposure[..., :1], filtered, exposure[..., -1:]), dim=-1)
+PIPELINE = "v5_median_light3"
+DEFAULT_CHECKPOINT = Path(__file__).parent / "bao_cao" / "final" / "model_v5_final.pt"
+CORRECTOR = partial(BaselineCorrector, input_features=48)
+PAIR_START, PAIR_END = np.triu_indices(60, k=1)
+KEYS = tuple(key for key, _ in MODEL_CHANNELS)
+GAS_INDEX = KEYS.index("gas_resistance_ohm")
 
 
-def fixed_reference(exposure):
-    return smooth_three(exposure, 0.25)
+def phase_trace(folder, phase):
+    with (Path(folder) / "raw.csv").open(encoding="utf-8-sig", newline="") as handle:
+        rows = [row for row in csv.DictReader(handle, strict=True) if row["phase"] == phase]
+    times = np.asarray([float(row["mono_s"]) for row in rows])
+    values = np.asarray([[float(row[key]) for row in rows] for key in KEYS])
+    return times, values
 
 
-class AdaptiveDenoiser(BaselineCorrector):
-    """Predict offset, slope, and a bounded three-point filter for each channel."""
-
-    def __init__(self, gain=0.5, relative_context=False, *, alpha_radius=0.25):
-        super().__init__(gain, relative_context, input_features=48)
-        self.alpha_radius = alpha_radius
-        # The new head is zero-initialized, so preserve the RNG state used by training.
-        with torch.random.fork_rng(devices=[]):
-            self.network[-1] = nn.Linear(16, 18)
-        nn.init.zeros_(self.network[-1].weight)
-        nn.init.zeros_(self.network[-1].bias)
-
-    def coefficients(self, baseline):
-        features = ((self.context(baseline) - self.center) / self.scale).clamp(-4, 4)
-        offset, slope, smoothing = self.network(features).tanh().unsqueeze(-1).chunk(3, dim=1)
-        return 0.5 * offset, 0.5 * slope, 0.25 + self.alpha_radius * smoothing
-
-    def stages(self, baseline, exposure):
-        offset, slope, alpha = self.coefficients(baseline)
-        filtered = smooth_three(exposure, alpha)
-        return filtered, filtered + self.gain * (offset + slope * self.time)
-
-    def forward(self, baseline, exposure):
-        return self.stages(baseline, exposure)[1]
+def baseline_features(times, values):
+    times = times - times[0]
+    values = values.copy()
+    values[GAS_INDEX] = np.log(values[GAS_INDEX])
+    windows = np.median(values.reshape(6, 6, 10), axis=-1).reshape(-1)
+    slopes = np.median(
+        (values[:, PAIR_END] - values[:, PAIR_START]) / (times[PAIR_END] - times[PAIR_START]), axis=1,
+    )
+    residual = values - slopes[:, None] * times
+    mad = np.median(np.abs(residual - np.median(residual, axis=1, keepdims=True)), axis=1)
+    return torch.from_numpy(np.concatenate((windows, slopes, mad)).astype(np.float32))
 
 
-@dataclass(frozen=True)
-class Pipeline:
-    statistic: str | None
-    smoothing: str
-    adaptive_gain: bool = False
-    alpha_radius: float = 0.0
-
-    def reader(self, folder, encoder):
-        if self.statistic is None:
-            return v2_inputs(folder, encoder)
-        return robust_inputs(folder, encoder, window_statistic=self.statistic)
-
-    def prepare_exposure(self, exposure):
-        return exposure if self.smoothing == "none" else filter_exposure(exposure, self.smoothing)
-
-    def model_factory(self):
-        if self.alpha_radius:
-            return partial(AdaptiveDenoiser, alpha_radius=self.alpha_radius)
-        if self.adaptive_gain:
-            return AdaptiveCorrector
-        return partial(BaselineCorrector, input_features=36 if self.statistic is None else 48)
-
-    def reference_transform(self):
-        return fixed_reference if self.alpha_radius else None
+def prepare_exposure(exposure):
+    return filter_exposure(exposure, "light3")
 
 
-V3_CONTROL = "v3_refit"
-PIPELINES = {
-    V3_CONTROL: Pipeline(None, "light3"),
-    "v5_mean_original": Pipeline("mean", "none"),
-    "v5_mean_light3": Pipeline("mean", "light3"),
-    "v5_median_light3": Pipeline("median", "light3"),
-    "v5_median_light3_gain": Pipeline("median", "light3", adaptive_gain=True),
-}
-DEFAULT_CHECKPOINT = Path(__file__).parent / "bao_cao" / "upgrade" / "model_v5.pt"
-FINAL_PIPELINES = {
-    "v5_median_light3": PIPELINES["v5_median_light3"],
-    "v5_median_adaptive": Pipeline("median", "none", alpha_radius=0.25),
-    "v5_median_adaptive_narrow": Pipeline("median", "none", alpha_radius=0.125),
-}
+def inputs(folder, encoder):
+    exposure, info = prepare_trial(
+        folder, baseline_warn=encoder.settings.get("baseline_warn", False),
+        compatibility=encoder.artifact.get("compatibility"),
+    )
+    features = baseline_features(*phase_trace(folder, "BASELINE"))
+    normalized = torch.from_numpy((exposure - encoder.center) / encoder.scale)
+    return features, normalized, info
 
 
-def load_selected(encoder, path=DEFAULT_CHECKPOINT):
+def load_corrector(encoder, path=DEFAULT_CHECKPOINT):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
-    if checkpoint["schema"] != 1 or any(
+    if checkpoint["schema"] != 1 or checkpoint["selected"] != PIPELINE or any(
         checkpoint[key] != checkpoint_hash(encoder.model_dir / name)
         for name, key in (("model.pt", "encoder_sha256"), ("model.json", "settings_sha256"))
     ):
-        raise ValueError("Checkpoint V5 không khớp ResCNN64 và scaler gốc.")
-    pipeline = {**PIPELINES, **FINAL_PIPELINES}[checkpoint["selected"]]
-    model = pipeline.model_factory()(**checkpoint["corrector_options"])
+        raise ValueError("Checkpoint không khớp MLP V5 median/light3 và ResCNN64.")
+    model = CORRECTOR(**checkpoint["corrector_options"])
     model.load_state_dict(checkpoint["weights"], strict=True)
-    return checkpoint, pipeline, model.eval()
+    return checkpoint, model.eval()
 
 
-def transform(folder, encoder, pipeline, corrector):
-    """Return the three exposure stages, plus the original QC metadata."""
-    baseline, normalized, info = pipeline.reader(folder, encoder)
+def transform(folder, encoder, corrector):
+    baseline, normalized, info = inputs(folder, encoder)
+    filtered = prepare_exposure(normalized)
     with torch.inference_mode():
-        if pipeline.alpha_radius:
-            filtered, adjusted = corrector.stages(baseline[None], normalized[None])
-            return normalized, filtered[0], adjusted[0], info
-        filtered = pipeline.prepare_exposure(normalized)
         adjusted = corrector(baseline[None], filtered[None])[0]
     return normalized, filtered, adjusted, info
 
 
-def embedding(folder, encoder, pipeline, corrector):
-    _, _, adjusted, info = transform(folder, encoder, pipeline, corrector)
+def embedding(folder, encoder, corrector):
+    _, _, adjusted, info = transform(folder, encoder, corrector)
     with torch.inference_mode():
         return encoder.model.encode(adjusted[None])[0], info
