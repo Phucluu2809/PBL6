@@ -20,6 +20,21 @@ KEYS = tuple(key for key, _ in MODEL_CHANNELS)
 GAS_INDEX = KEYS.index("gas_resistance_ohm")
 
 
+class StableCorrector(BaselineCorrector):
+    """Restrict the linear correction relative to the scale of each exposure channel."""
+
+    def __init__(self, gain=0.5, relative_context=False):
+        super().__init__(gain, relative_context, input_features=48)
+
+    def forward(self, baseline, exposure):
+        adjustment = super().forward(baseline, exposure) - exposure
+        center = exposure.median(dim=-1, keepdim=True).values
+        mad = (exposure - center).abs().median(dim=-1, keepdim=True).values
+        budget = (2 * mad).clamp(min=0.02, max=0.5)
+        peak = adjustment.abs().amax(dim=-1, keepdim=True)
+        return exposure + adjustment * (budget / peak.clamp_min(1e-6)).clamp_max(1)
+
+
 def phase_trace(folder, phase):
     with (Path(folder) / "raw.csv").open(encoding="utf-8-sig", newline="") as handle:
         rows = [row for row in csv.DictReader(handle, strict=True) if row["phase"] == phase]
@@ -62,7 +77,8 @@ def load_corrector(encoder, path=DEFAULT_CHECKPOINT):
         for name, key in (("model.pt", "encoder_sha256"), ("model.json", "settings_sha256"))
     ):
         raise ValueError("Checkpoint không khớp MLP V5 median/light3 và ResCNN64.")
-    model = CORRECTOR(**checkpoint["corrector_options"])
+    factory = StableCorrector if checkpoint.get("stabilized", False) else CORRECTOR
+    model = factory(**checkpoint["corrector_options"])
     model.load_state_dict(checkpoint["weights"], strict=True)
     return checkpoint, model.eval()
 
@@ -73,9 +89,3 @@ def transform(folder, encoder, corrector):
     with torch.inference_mode():
         adjusted = corrector(baseline[None], filtered[None])[0]
     return normalized, filtered, adjusted, info
-
-
-def embedding(folder, encoder, corrector):
-    _, _, adjusted, info = transform(folder, encoder, corrector)
-    with torch.inference_mode():
-        return encoder.model.encode(adjusted[None])[0], info

@@ -1,8 +1,28 @@
 {
   "selected": "v5_median_light3",
-  "adaptive_candidate": "v5_median_adaptive_narrow",
+  "model_variant": "frozen_guard",
+  "training_source": "archive",
   "training_trials": 68,
   "training_labels": 9,
+  "training_days": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20"
+  ],
+  "model_parameters": 168960,
+  "tuned_parameters": 123584,
+  "encoder_settings": {
+    "epochs": 8,
+    "learning_rate": 0.0001,
+    "layers": [
+      "features.5.",
+      "embedding."
+    ]
+  },
   "settings": {
     "gain": 0.5,
     "relative_context": false,
@@ -12,7 +32,7 @@
     "seed": 42
   },
   "validation": {
-    "v5_median_light3": {
+    "frozen": {
       "queries": 47,
       "top1": 38,
       "macro_top1": 0.781818,
@@ -40,11 +60,11 @@
         ]
       }
     },
-    "v5_median_adaptive": {
+    "frozen_guard": {
       "queries": 47,
-      "top1": 38,
-      "macro_top1": 0.781818,
-      "mrr": 0.833985,
+      "top1": 39,
+      "macro_top1": 0.801818,
+      "mrr": 0.851759,
       "by_label": {
         "Dương": [
           11,
@@ -55,7 +75,7 @@
           5
         ],
         "son": [
-          9,
+          10,
           10
         ],
         "tan": [
@@ -68,14 +88,14 @@
         ]
       }
     },
-    "v5_median_adaptive_narrow": {
+    "tuned": {
       "queries": 47,
       "top1": 38,
-      "macro_top1": 0.781818,
-      "mrr": 0.834064,
+      "macro_top1": 0.767532,
+      "mrr": 0.825832,
       "by_label": {
         "Dương": [
-          11,
+          12,
           14
         ],
         "Tài": [
@@ -91,14 +111,42 @@
           11
         ],
         "toan": [
-          5,
+          4,
+          7
+        ]
+      }
+    },
+    "tuned_guard": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.773247,
+      "mrr": 0.832183,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          10,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          4,
           7
         ]
       }
     }
   },
   "hardware": {
-    "v5_median_light3": {
+    "frozen": {
       "queries": 13,
       "top1": 7,
       "macro_top1": 0.475,
@@ -114,14 +162,30 @@
         ]
       }
     },
-    "v5_median_adaptive": {
+    "frozen_guard": {
       "queries": 13,
-      "top1": 6,
-      "macro_top1": 0.375,
-      "mrr": 0.620513,
+      "top1": 7,
+      "macro_top1": 0.475,
+      "mrr": 0.662821,
       "by_label": {
         "Phúc": [
           6,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "tuned": {
+      "queries": 13,
+      "top1": 4,
+      "macro_top1": 0.25,
+      "mrr": 0.488034,
+      "by_label": {
+        "Phúc": [
+          4,
           8
         ],
         "Tài": [
@@ -130,37 +194,1336 @@
         ]
       }
     },
-    "v5_median_adaptive_narrow": {
+    "tuned_guard": {
       "queries": 13,
-      "top1": 6,
-      "macro_top1": 0.375,
-      "mrr": 0.639744,
+      "top1": 5,
+      "macro_top1": 0.3125,
+      "mrr": 0.543895,
       "by_label": {
         "Phúc": [
-          6,
+          5,
           8
         ],
         "Tài": [
           0,
-          5
-        ]
-      }
-    },
-    "v3_checkpoint_cu": {
-      "queries": 13,
-      "top1": 8,
-      "macro_top1": 0.575,
-      "mrr": 0.737179,
-      "by_label": {
-        "Phúc": [
-          6,
-          8
-        ],
-        "Tài": [
-          2,
           5
         ]
       }
     }
-  }
+  },
+  "december": {
+    "frozen": {
+      "cross_session": {
+        "queries": 18,
+        "top1": 3,
+        "macro_top1": 0.142857,
+        "mrr": 0.294186,
+        "by_label": {
+          "Huy": [
+            3,
+            7
+          ],
+          "Tài": [
+            0,
+            4
+          ],
+          "toan": [
+            0,
+            7
+          ]
+        }
+      },
+      "verification": {
+        "queries": 4,
+        "top1": 2,
+        "macro_top1": 0.666667,
+        "mrr": 0.666667,
+        "by_label": {
+          "Dương": [
+            1,
+            1
+          ],
+          "Phúc": [
+            1,
+            1
+          ],
+          "Tài": [
+            0,
+            2
+          ]
+        }
+      },
+      "by_day": {
+        "2026-12-01": {
+          "queries": 7,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.096884,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ],
+            "toan": [
+              0,
+              5
+            ]
+          }
+        },
+        "2026-12-02": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.075,
+          "by_label": {
+            "toan": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-03": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.1875,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-04": {
+          "queries": 7,
+          "top1": 3,
+          "macro_top1": 0.428571,
+          "mrr": 0.584594,
+          "by_label": {
+            "Huy": [
+              3,
+              7
+            ]
+          }
+        }
+      },
+      "queries": {
+        "711de148-4dd3-4ac4-81b3-e4408ce64aef": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 13,
+          "top1": "son",
+          "cosine": 0.6397738456726074,
+          "margin": -0.43044836819171906
+        },
+        "5ff2a5fd-ea1d-4bb9-9277-57ef4e24752f": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 12,
+          "top1": "son",
+          "cosine": 0.7282539010047913,
+          "margin": -0.5631549954414368
+        },
+        "8a08f4ec-1276-4b72-9432-3767bb799f26": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 10,
+          "top1": "Huy",
+          "cosine": 0.9219309687614441,
+          "margin": -0.11634194850921631
+        },
+        "35cef7b6-19d9-419b-829e-6161ca7a163e": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 11,
+          "top1": "Dương",
+          "cosine": 0.8105700016021729,
+          "margin": -0.07613956928253174
+        },
+        "23a4ca54-c8c3-4f89-9c63-f8b36bb620a2": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "tuan",
+          "cosine": 0.9141402244567871,
+          "margin": -0.11919492483139038
+        },
+        "95a43bb9-a6a0-4ed9-a905-87617d273ad5": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 9,
+          "top1": "tuan",
+          "cosine": 0.8506442308425903,
+          "margin": -0.05636131763458252
+        },
+        "6eb8bd81-f390-4af5-a269-e584efd2795b": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 11,
+          "top1": "Dương",
+          "cosine": 0.9545804858207703,
+          "margin": -0.15706932544708252
+        },
+        "a7913a9a-7629-4759-a1b7-9221a76837d9": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 15,
+          "top1": "Tài",
+          "cosine": 0.9089667201042175,
+          "margin": -0.10337769985198975
+        },
+        "1c4ca369-a60f-43ab-ac19-de6d25c857ee": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 12,
+          "top1": "chau",
+          "cosine": 0.8470770716667175,
+          "margin": -0.08310055732727051
+        },
+        "379c91a7-4189-42f5-9200-a3ec3308f8c5": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 3,
+          "top1": "son",
+          "cosine": 0.33553463220596313,
+          "margin": -0.12620915472507477
+        },
+        "72e8f501-2b55-417f-b153-3fdd58e655b7": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 24,
+          "top1": "chau",
+          "cosine": 0.9299503564834595,
+          "margin": -0.42193281650543213
+        },
+        "a4dbe1ea-6476-47ae-b7ed-80d5c07efca9": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9754021167755127,
+          "margin": 0.10402262210845947
+        },
+        "d938cc62-1172-41ab-9c54-bd7b9e604928": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 3,
+          "top1": "toan",
+          "cosine": 0.9219309687614441,
+          "margin": -0.048364877700805664
+        },
+        "214b8fbb-ab33-4eea-ac95-22631d275b96": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 17,
+          "top1": "Dương",
+          "cosine": 0.9172369837760925,
+          "margin": -0.15776652097702026
+        },
+        "ae4c9651-3b88-44b9-bd4a-f48601319d45": {
+          "day": "2026-12-04",
+          "label": "Dương",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Dương",
+          "cosine": 0.9175520539283752,
+          "margin": 0.22272956371307373
+        },
+        "ae433ea9-8690-4fde-a6f5-6be3821ab2de": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9754021167755127,
+          "margin": 0.08194011449813843
+        },
+        "2c413eba-6fbb-4375-9fe9-1addd5641ed7": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "Phúc",
+          "cosine": 0.9424968361854553,
+          "margin": -0.000991523265838623
+        },
+        "d3c7658b-4f11-4dd4-a57a-4ab62e1d0840": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.864990234375,
+          "margin": 0.019443273544311523
+        },
+        "2909e155-1fcf-4629-8d20-c5b55c2e59aa": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 5,
+          "top1": "tuan",
+          "cosine": 0.9415475130081177,
+          "margin": -0.043813228607177734
+        },
+        "ee5096a8-ac02-4a23-bc56-a7c3febf316e": {
+          "day": "2026-12-04",
+          "label": "Phúc",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Phúc",
+          "cosine": 0.9024926424026489,
+          "margin": 0.2653964161872864
+        },
+        "031ec545-959e-47c8-8818-896de6b7893a": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Phúc",
+          "cosine": 0.8174310326576233,
+          "margin": -0.4156334698200226
+        },
+        "2c98945e-87dc-484b-8ad6-6c9568457603": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Dương",
+          "cosine": 0.8587048649787903,
+          "margin": -0.33212441205978394
+        }
+      },
+      "unscored": [
+        "47add980-75a2-4beb-9941-105052018906",
+        "a035f4d2-fffd-4e43-82f7-d4857ade51d6",
+        "2a3082e5-2cf4-4b49-aac2-c04f12ff0d0d",
+        "cef00a91-0d76-459b-91b1-ede0d4acc648",
+        "5c4f7688-d7fc-4096-ba79-f3b803093356",
+        "64d7c5fd-046b-474d-804e-66687bf4a8bf",
+        "54f31293-30e1-419d-aba0-576e834c1ff2",
+        "7ad3d344-922a-479e-9418-488b64f850c1",
+        "9189b8d3-35fb-40d1-8097-9c78b1ed064f",
+        "8860ca86-5da2-4f34-b7e1-f385bdaba879",
+        "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+        "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+        "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+        "2e59955b-146d-40a4-83d7-5f554e75bd17",
+        "67d711dc-3903-471e-8a89-2c348a9640b2",
+        "db6c1e4a-b792-4ea5-845f-7c236c2db05c",
+        "4a8684e2-41cf-44b2-a911-f1f5c670ea84",
+        "9bf0cd01-4562-463d-a062-01de5cc83bb6",
+        "8a732f99-64dc-49d1-a7e1-787326a63a41"
+      ]
+    },
+    "frozen_guard": {
+      "cross_session": {
+        "queries": 18,
+        "top1": 3,
+        "macro_top1": 0.142857,
+        "mrr": 0.319068,
+        "by_label": {
+          "Huy": [
+            3,
+            7
+          ],
+          "Tài": [
+            0,
+            4
+          ],
+          "toan": [
+            0,
+            7
+          ]
+        }
+      },
+      "verification": {
+        "queries": 4,
+        "top1": 2,
+        "macro_top1": 0.666667,
+        "mrr": 0.666667,
+        "by_label": {
+          "Dương": [
+            1,
+            1
+          ],
+          "Phúc": [
+            1,
+            1
+          ],
+          "Tài": [
+            0,
+            2
+          ]
+        }
+      },
+      "by_day": {
+        "2026-12-01": {
+          "queries": 7,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.109982,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ],
+            "toan": [
+              0,
+              5
+            ]
+          }
+        },
+        "2026-12-02": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.080128,
+          "by_label": {
+            "toan": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-03": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.270833,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-04": {
+          "queries": 7,
+          "top1": 3,
+          "macro_top1": 0.428571,
+          "mrr": 0.610204,
+          "by_label": {
+            "Huy": [
+              3,
+              7
+            ]
+          }
+        }
+      },
+      "queries": {
+        "711de148-4dd3-4ac4-81b3-e4408ce64aef": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 11,
+          "top1": "son",
+          "cosine": 0.6567508578300476,
+          "margin": -0.44574782252311707
+        },
+        "5ff2a5fd-ea1d-4bb9-9277-57ef4e24752f": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 10,
+          "top1": "son",
+          "cosine": 0.6965107321739197,
+          "margin": -0.5027869641780853
+        },
+        "8a08f4ec-1276-4b72-9432-3767bb799f26": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "Huy",
+          "cosine": 0.9164115786552429,
+          "margin": -0.1138719916343689
+        },
+        "35cef7b6-19d9-419b-829e-6161ca7a163e": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 10,
+          "top1": "Dương",
+          "cosine": 0.8224595189094543,
+          "margin": -0.08802908658981323
+        },
+        "23a4ca54-c8c3-4f89-9c63-f8b36bb620a2": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 9,
+          "top1": "tuan",
+          "cosine": 0.915969967842102,
+          "margin": -0.12070852518081665
+        },
+        "95a43bb9-a6a0-4ed9-a905-87617d273ad5": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 10,
+          "top1": "tuan",
+          "cosine": 0.8607698082923889,
+          "margin": -0.05388450622558594
+        },
+        "6eb8bd81-f390-4af5-a269-e584efd2795b": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "Dương",
+          "cosine": 0.9536562561988831,
+          "margin": -0.15480631589889526
+        },
+        "a7913a9a-7629-4759-a1b7-9221a76837d9": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 13,
+          "top1": "Tài",
+          "cosine": 0.9135616421699524,
+          "margin": -0.10667634010314941
+        },
+        "1c4ca369-a60f-43ab-ac19-de6d25c857ee": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 12,
+          "top1": "Huy",
+          "cosine": 0.8419123291969299,
+          "margin": -0.08192473649978638
+        },
+        "379c91a7-4189-42f5-9200-a3ec3308f8c5": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "son",
+          "cosine": 0.40549296140670776,
+          "margin": -0.19448992609977722
+        },
+        "72e8f501-2b55-417f-b153-3fdd58e655b7": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 24,
+          "top1": "chau",
+          "cosine": 0.9524450302124023,
+          "margin": -0.4438471794128418
+        },
+        "a4dbe1ea-6476-47ae-b7ed-80d5c07efca9": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.972115695476532,
+          "margin": 0.08865511417388916
+        },
+        "d938cc62-1172-41ab-9c54-bd7b9e604928": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "toan",
+          "cosine": 0.9164115786552429,
+          "margin": -0.02364790439605713
+        },
+        "214b8fbb-ab33-4eea-ac95-22631d275b96": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 14,
+          "top1": "Dương",
+          "cosine": 0.8976056575775146,
+          "margin": -0.12954938411712646
+        },
+        "ae4c9651-3b88-44b9-bd4a-f48601319d45": {
+          "day": "2026-12-04",
+          "label": "Dương",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Dương",
+          "cosine": 0.909515380859375,
+          "margin": 0.20924025774002075
+        },
+        "ae433ea9-8690-4fde-a6f5-6be3821ab2de": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.972115695476532,
+          "margin": 0.06788033246994019
+        },
+        "2c413eba-6fbb-4375-9fe9-1addd5641ed7": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "Phúc",
+          "cosine": 0.9446446299552917,
+          "margin": -0.005213141441345215
+        },
+        "d3c7658b-4f11-4dd4-a57a-4ab62e1d0840": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.8756816387176514,
+          "margin": 0.031915485858917236
+        },
+        "2909e155-1fcf-4629-8d20-c5b55c2e59aa": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 5,
+          "top1": "tuan",
+          "cosine": 0.9304537177085876,
+          "margin": -0.043309569358825684
+        },
+        "ee5096a8-ac02-4a23-bc56-a7c3febf316e": {
+          "day": "2026-12-04",
+          "label": "Phúc",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Phúc",
+          "cosine": 0.9023662209510803,
+          "margin": 0.2554621696472168
+        },
+        "031ec545-959e-47c8-8818-896de6b7893a": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Phúc",
+          "cosine": 0.8170543909072876,
+          "margin": -0.42059046030044556
+        },
+        "2c98945e-87dc-484b-8ad6-6c9568457603": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Dương",
+          "cosine": 0.8665023446083069,
+          "margin": -0.3233063817024231
+        }
+      },
+      "unscored": [
+        "47add980-75a2-4beb-9941-105052018906",
+        "a035f4d2-fffd-4e43-82f7-d4857ade51d6",
+        "2a3082e5-2cf4-4b49-aac2-c04f12ff0d0d",
+        "cef00a91-0d76-459b-91b1-ede0d4acc648",
+        "5c4f7688-d7fc-4096-ba79-f3b803093356",
+        "64d7c5fd-046b-474d-804e-66687bf4a8bf",
+        "54f31293-30e1-419d-aba0-576e834c1ff2",
+        "7ad3d344-922a-479e-9418-488b64f850c1",
+        "9189b8d3-35fb-40d1-8097-9c78b1ed064f",
+        "8860ca86-5da2-4f34-b7e1-f385bdaba879",
+        "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+        "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+        "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+        "2e59955b-146d-40a4-83d7-5f554e75bd17",
+        "67d711dc-3903-471e-8a89-2c348a9640b2",
+        "db6c1e4a-b792-4ea5-845f-7c236c2db05c",
+        "4a8684e2-41cf-44b2-a911-f1f5c670ea84",
+        "9bf0cd01-4562-463d-a062-01de5cc83bb6",
+        "8a732f99-64dc-49d1-a7e1-787326a63a41"
+      ]
+    },
+    "tuned": {
+      "cross_session": {
+        "queries": 18,
+        "top1": 2,
+        "macro_top1": 0.095238,
+        "mrr": 0.282848,
+        "by_label": {
+          "Huy": [
+            2,
+            7
+          ],
+          "Tài": [
+            0,
+            4
+          ],
+          "toan": [
+            0,
+            7
+          ]
+        }
+      },
+      "verification": {
+        "queries": 4,
+        "top1": 2,
+        "macro_top1": 0.666667,
+        "mrr": 0.666667,
+        "by_label": {
+          "Dương": [
+            1,
+            1
+          ],
+          "Phúc": [
+            1,
+            1
+          ],
+          "Tài": [
+            0,
+            2
+          ]
+        }
+      },
+      "by_day": {
+        "2026-12-01": {
+          "queries": 7,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.122449,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ],
+            "toan": [
+              0,
+              5
+            ]
+          }
+        },
+        "2026-12-02": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.125,
+          "by_label": {
+            "toan": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-03": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.142857,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-04": {
+          "queries": 7,
+          "top1": 2,
+          "macro_top1": 0.285714,
+          "mrr": 0.528345,
+          "by_label": {
+            "Huy": [
+              2,
+              7
+            ]
+          }
+        }
+      },
+      "queries": {
+        "711de148-4dd3-4ac4-81b3-e4408ce64aef": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "son",
+          "cosine": 0.6686659455299377,
+          "margin": -0.2459023892879486
+        },
+        "5ff2a5fd-ea1d-4bb9-9277-57ef4e24752f": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 6,
+          "top1": "son",
+          "cosine": 0.7336729764938354,
+          "margin": -0.33842185139656067
+        },
+        "8a08f4ec-1276-4b72-9432-3767bb799f26": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "Huy",
+          "cosine": 0.9337005615234375,
+          "margin": -0.10250991582870483
+        },
+        "35cef7b6-19d9-419b-829e-6161ca7a163e": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "Huy",
+          "cosine": 0.80442214012146,
+          "margin": -0.04147458076477051
+        },
+        "23a4ca54-c8c3-4f89-9c63-f8b36bb620a2": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "tuan",
+          "cosine": 0.9287285208702087,
+          "margin": -0.11348617076873779
+        },
+        "95a43bb9-a6a0-4ed9-a905-87617d273ad5": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 12,
+          "top1": "Huy",
+          "cosine": 0.8793857097625732,
+          "margin": -0.10129749774932861
+        },
+        "6eb8bd81-f390-4af5-a269-e584efd2795b": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 14,
+          "top1": "Dương",
+          "cosine": 0.9507759809494019,
+          "margin": -0.17844146490097046
+        },
+        "a7913a9a-7629-4759-a1b7-9221a76837d9": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "tuan",
+          "cosine": 0.9011757969856262,
+          "margin": -0.08593344688415527
+        },
+        "1c4ca369-a60f-43ab-ac19-de6d25c857ee": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "tuan",
+          "cosine": 0.9081824421882629,
+          "margin": -0.07699179649353027
+        },
+        "379c91a7-4189-42f5-9200-a3ec3308f8c5": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 4,
+          "top1": "son",
+          "cosine": 0.5570420622825623,
+          "margin": -0.13427850604057312
+        },
+        "72e8f501-2b55-417f-b153-3fdd58e655b7": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 28,
+          "top1": "chau",
+          "cosine": 0.9219571948051453,
+          "margin": -0.3989454507827759
+        },
+        "a4dbe1ea-6476-47ae-b7ed-80d5c07efca9": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9714887142181396,
+          "margin": 0.09572607278823853
+        },
+        "d938cc62-1172-41ab-9c54-bd7b9e604928": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "toan",
+          "cosine": 0.9337005615234375,
+          "margin": -0.06277674436569214
+        },
+        "214b8fbb-ab33-4eea-ac95-22631d275b96": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 18,
+          "top1": "Dương",
+          "cosine": 0.9244343042373657,
+          "margin": -0.16107410192489624
+        },
+        "ae4c9651-3b88-44b9-bd4a-f48601319d45": {
+          "day": "2026-12-04",
+          "label": "Dương",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Dương",
+          "cosine": 0.9190143346786499,
+          "margin": 0.21612077951431274
+        },
+        "ae433ea9-8690-4fde-a6f5-6be3821ab2de": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9714887142181396,
+          "margin": 0.09442496299743652
+        },
+        "2c413eba-6fbb-4375-9fe9-1addd5641ed7": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "Phúc",
+          "cosine": 0.9424891471862793,
+          "margin": -0.0020447373390197754
+        },
+        "d3c7658b-4f11-4dd4-a57a-4ab62e1d0840": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "Phúc",
+          "cosine": 0.8500185608863831,
+          "margin": -0.0012028813362121582
+        },
+        "2909e155-1fcf-4629-8d20-c5b55c2e59aa": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "tuan",
+          "cosine": 0.9347090721130371,
+          "margin": -0.020000815391540527
+        },
+        "ee5096a8-ac02-4a23-bc56-a7c3febf316e": {
+          "day": "2026-12-04",
+          "label": "Phúc",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Phúc",
+          "cosine": 0.8376878499984741,
+          "margin": 0.202875554561615
+        },
+        "031ec545-959e-47c8-8818-896de6b7893a": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Phúc",
+          "cosine": 0.8136252164840698,
+          "margin": -0.2072134017944336
+        },
+        "2c98945e-87dc-484b-8ad6-6c9568457603": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Dương",
+          "cosine": 0.8651386499404907,
+          "margin": -0.19956666231155396
+        }
+      },
+      "unscored": [
+        "47add980-75a2-4beb-9941-105052018906",
+        "a035f4d2-fffd-4e43-82f7-d4857ade51d6",
+        "2a3082e5-2cf4-4b49-aac2-c04f12ff0d0d",
+        "cef00a91-0d76-459b-91b1-ede0d4acc648",
+        "5c4f7688-d7fc-4096-ba79-f3b803093356",
+        "64d7c5fd-046b-474d-804e-66687bf4a8bf",
+        "54f31293-30e1-419d-aba0-576e834c1ff2",
+        "7ad3d344-922a-479e-9418-488b64f850c1",
+        "9189b8d3-35fb-40d1-8097-9c78b1ed064f",
+        "8860ca86-5da2-4f34-b7e1-f385bdaba879",
+        "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+        "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+        "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+        "2e59955b-146d-40a4-83d7-5f554e75bd17",
+        "67d711dc-3903-471e-8a89-2c348a9640b2",
+        "db6c1e4a-b792-4ea5-845f-7c236c2db05c",
+        "4a8684e2-41cf-44b2-a911-f1f5c670ea84",
+        "9bf0cd01-4562-463d-a062-01de5cc83bb6",
+        "8a732f99-64dc-49d1-a7e1-787326a63a41"
+      ]
+    },
+    "tuned_guard": {
+      "cross_session": {
+        "queries": 18,
+        "top1": 3,
+        "macro_top1": 0.142857,
+        "mrr": 0.327282,
+        "by_label": {
+          "Huy": [
+            3,
+            7
+          ],
+          "Tài": [
+            0,
+            4
+          ],
+          "toan": [
+            0,
+            7
+          ]
+        }
+      },
+      "verification": {
+        "queries": 4,
+        "top1": 2,
+        "macro_top1": 0.666667,
+        "mrr": 0.666667,
+        "by_label": {
+          "Dương": [
+            1,
+            1
+          ],
+          "Phúc": [
+            1,
+            1
+          ],
+          "Tài": [
+            0,
+            2
+          ]
+        }
+      },
+      "by_day": {
+        "2026-12-01": {
+          "queries": 7,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.164518,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ],
+            "toan": [
+              0,
+              5
+            ]
+          }
+        },
+        "2026-12-02": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.126984,
+          "by_label": {
+            "toan": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-03": {
+          "queries": 2,
+          "top1": 0,
+          "macro_top1": 0.0,
+          "mrr": 0.145,
+          "by_label": {
+            "Tài": [
+              0,
+              2
+            ]
+          }
+        },
+        "2026-12-04": {
+          "queries": 7,
+          "top1": 3,
+          "macro_top1": 0.428571,
+          "mrr": 0.599356,
+          "by_label": {
+            "Huy": [
+              3,
+              7
+            ]
+          }
+        }
+      },
+      "queries": {
+        "711de148-4dd3-4ac4-81b3-e4408ce64aef": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 4,
+          "top1": "son",
+          "cosine": 0.7385586500167847,
+          "margin": -0.2008337378501892
+        },
+        "5ff2a5fd-ea1d-4bb9-9277-57ef4e24752f": {
+          "day": "2026-12-01",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 5,
+          "top1": "son",
+          "cosine": 0.7643250226974487,
+          "margin": -0.2479403018951416
+        },
+        "8a08f4ec-1276-4b72-9432-3767bb799f26": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "Huy",
+          "cosine": 0.9310923218727112,
+          "margin": -0.11089396476745605
+        },
+        "35cef7b6-19d9-419b-829e-6161ca7a163e": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 5,
+          "top1": "Huy",
+          "cosine": 0.7897140979766846,
+          "margin": -0.033219993114471436
+        },
+        "23a4ca54-c8c3-4f89-9c63-f8b36bb620a2": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 8,
+          "top1": "tuan",
+          "cosine": 0.9341426491737366,
+          "margin": -0.11945372819900513
+        },
+        "95a43bb9-a6a0-4ed9-a905-87617d273ad5": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "Huy",
+          "cosine": 0.8854033946990967,
+          "margin": -0.07909297943115234
+        },
+        "6eb8bd81-f390-4af5-a269-e584efd2795b": {
+          "day": "2026-12-01",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 11,
+          "top1": "Dương",
+          "cosine": 0.9433766007423401,
+          "margin": -0.16221415996551514
+        },
+        "a7913a9a-7629-4759-a1b7-9221a76837d9": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "tuan",
+          "cosine": 0.8776427507400513,
+          "margin": -0.06295382976531982
+        },
+        "1c4ca369-a60f-43ab-ac19-de6d25c857ee": {
+          "day": "2026-12-02",
+          "label": "toan",
+          "protocol": "cross_session",
+          "rank": 9,
+          "top1": "tuan",
+          "cosine": 0.8872951865196228,
+          "margin": -0.06709682941436768
+        },
+        "379c91a7-4189-42f5-9200-a3ec3308f8c5": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 4,
+          "top1": "son",
+          "cosine": 0.7330548763275146,
+          "margin": -0.1948060393333435
+        },
+        "72e8f501-2b55-417f-b153-3fdd58e655b7": {
+          "day": "2026-12-03",
+          "label": "Tài",
+          "protocol": "cross_session",
+          "rank": 25,
+          "top1": "chau",
+          "cosine": 0.9304254651069641,
+          "margin": -0.41574788093566895
+        },
+        "a4dbe1ea-6476-47ae-b7ed-80d5c07efca9": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9667284488677979,
+          "margin": 0.08522403240203857
+        },
+        "d938cc62-1172-41ab-9c54-bd7b9e604928": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 7,
+          "top1": "toan",
+          "cosine": 0.9310923218727112,
+          "margin": -0.0791698694229126
+        },
+        "214b8fbb-ab33-4eea-ac95-22631d275b96": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 19,
+          "top1": "Dương",
+          "cosine": 0.9058155417442322,
+          "margin": -0.15260279178619385
+        },
+        "ae4c9651-3b88-44b9-bd4a-f48601319d45": {
+          "day": "2026-12-04",
+          "label": "Dương",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Dương",
+          "cosine": 0.8907325267791748,
+          "margin": 0.1804971694946289
+        },
+        "ae433ea9-8690-4fde-a6f5-6be3821ab2de": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.9667284488677979,
+          "margin": 0.08511847257614136
+        },
+        "2c413eba-6fbb-4375-9fe9-1addd5641ed7": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "Phúc",
+          "cosine": 0.9378450512886047,
+          "margin": -0.0010701417922973633
+        },
+        "d3c7658b-4f11-4dd4-a57a-4ab62e1d0840": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 1,
+          "top1": "Huy",
+          "cosine": 0.8503550887107849,
+          "margin": 0.006010770797729492
+        },
+        "2909e155-1fcf-4629-8d20-c5b55c2e59aa": {
+          "day": "2026-12-04",
+          "label": "Huy",
+          "protocol": "cross_session",
+          "rank": 2,
+          "top1": "tuan",
+          "cosine": 0.9069097638130188,
+          "margin": -0.0017011165618896484
+        },
+        "ee5096a8-ac02-4a23-bc56-a7c3febf316e": {
+          "day": "2026-12-04",
+          "label": "Phúc",
+          "protocol": "verification",
+          "rank": 1,
+          "top1": "Phúc",
+          "cosine": 0.8385931253433228,
+          "margin": 0.20739316940307617
+        },
+        "031ec545-959e-47c8-8818-896de6b7893a": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Phúc",
+          "cosine": 0.8236597776412964,
+          "margin": -0.19995754957199097
+        },
+        "2c98945e-87dc-484b-8ad6-6c9568457603": {
+          "day": "2026-12-04",
+          "label": "Tài",
+          "protocol": "verification",
+          "rank": 3,
+          "top1": "Dương",
+          "cosine": 0.8663892149925232,
+          "margin": -0.20274263620376587
+        }
+      },
+      "unscored": [
+        "47add980-75a2-4beb-9941-105052018906",
+        "a035f4d2-fffd-4e43-82f7-d4857ade51d6",
+        "2a3082e5-2cf4-4b49-aac2-c04f12ff0d0d",
+        "cef00a91-0d76-459b-91b1-ede0d4acc648",
+        "5c4f7688-d7fc-4096-ba79-f3b803093356",
+        "64d7c5fd-046b-474d-804e-66687bf4a8bf",
+        "54f31293-30e1-419d-aba0-576e834c1ff2",
+        "7ad3d344-922a-479e-9418-488b64f850c1",
+        "9189b8d3-35fb-40d1-8097-9c78b1ed064f",
+        "8860ca86-5da2-4f34-b7e1-f385bdaba879",
+        "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+        "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+        "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+        "2e59955b-146d-40a4-83d7-5f554e75bd17",
+        "67d711dc-3903-471e-8a89-2c348a9640b2",
+        "db6c1e4a-b792-4ea5-845f-7c236c2db05c",
+        "4a8684e2-41cf-44b2-a911-f1f5c670ea84",
+        "9bf0cd01-4562-463d-a062-01de5cc83bb6",
+        "8a732f99-64dc-49d1-a7e1-787326a63a41"
+      ]
+    }
+  },
+  "december_excluded": [
+    {
+      "day": "2026-12-01",
+      "name": "",
+      "id": "ae1cc772-a17b-47dd-851a-ebec20450ff7",
+      "reason": "Lượt hardware chưa hoàn chỉnh hoặc bản xuất chưa chốt"
+    },
+    {
+      "day": "2026-12-03",
+      "name": "kk_phongTai",
+      "id": "abb59287-6fb4-4f9b-8d5a-237ce6ac3b60",
+      "reason": "Mẫu không khí hoặc chưa có nhãn người"
+    },
+    {
+      "day": "2026-12-04",
+      "name": "kk_phongTai",
+      "id": "31061f40-77e3-4f53-a029-7bc9a122b545",
+      "reason": "Mẫu không khí hoặc chưa có nhãn người"
+    },
+    {
+      "day": "2026-12-04",
+      "name": "Tai_phongTai",
+      "id": "295402c9-a4a8-43f4-b9c2-b19c48c73bc1",
+      "reason": "Lượt hardware chưa hoàn chỉnh hoặc bản xuất chưa chốt"
+    },
+    {
+      "day": "2026-12-04",
+      "name": "kk_phongTai",
+      "id": "dc0b3521-f1cf-498a-b264-294c4e603052",
+      "reason": "Mẫu không khí hoặc chưa có nhãn người"
+    },
+    {
+      "day": "2026-12-04",
+      "name": "",
+      "id": "1f00ce92-dca2-43d8-b70b-bd4166657685",
+      "reason": "Lượt hardware chưa hoàn chỉnh hoặc bản xuất chưa chốt"
+    }
+  ],
+  "december_valid_trials": 44,
+  "december_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ]
 }

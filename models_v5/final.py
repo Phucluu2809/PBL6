@@ -7,12 +7,14 @@ from pathlib import Path
 
 import torch
 
-from models_v2.improve import ARCHIVE_NAMES, END, START, TEST_NAMES, Trial, fit, load, ranks, summarize, vectors
+from models_v2.improve import ARCHIVE_NAMES, END, START, TEST_NAMES, Trial, fit, load, ranks, summarize
 from models_v2.learned import GROUPED_CHECKPOINT, checkpoint_hash
 from robonose_s3.rescnn64 import ResCNN64Predictor
 
+from .december import TEST_DAYS, evaluate, figure_trials, load_holdout
+from .encoder import TUNABLE_PREFIXES, TUNE_EPOCHS, TUNE_LR, VARIANTS, adapted_weights, fit_variant, load_model, vectors
 from .final_report import export_examples, write_report
-from .preprocessing import CORRECTOR, DEFAULT_CHECKPOINT, PIPELINE, inputs, load_corrector, prepare_exposure
+from .preprocessing import CORRECTOR, DEFAULT_CHECKPOINT, PIPELINE, inputs, prepare_exposure
 
 
 MODEL_DIR = Path("models/rescnn64/20261119_053351_6b8717")
@@ -26,12 +28,14 @@ def clean_trials(root, encoder):
         folder = (root / row["copy"]).resolve(strict=True)
         if not folder.is_relative_to(root):
             raise ValueError(f"Manifest points outside data_clean: {folder}")
+        day = json.loads((folder / "metadata.json").read_text(encoding="utf-8-sig"))["started_at"][:10]
+        if day >= TEST_DAYS[0]:
+            continue
         baseline, exposure, info = inputs(folder, encoder)
         trial_id, digest = info["trial_id"], info["raw_sha256"]
         if (trial_id != row["trial_id"] or digest != row["sha256"]["raw.csv"] or trial_id in seen_ids
                 or digest in seen_hashes or row["label"] not in encoder.labels):
             raise ValueError(f"Unexpected trial, hash or label in data_clean: {folder}")
-        day = json.loads((folder / "metadata.json").read_text(encoding="utf-8-sig"))["started_at"][:10]
         seen_ids.add(trial_id)
         seen_hashes.add(digest)
         trials.append(Trial(trial_id, digest, day, info["session_id"], row["label"], baseline, exposure))
@@ -58,21 +62,23 @@ def prepare(trials):
     return [replace(row, exposure=prepare_exposure(row.exposure)) for row in trials]
 
 
-def score(encoder, queries, gallery, model):
-    q = vectors(encoder, queries, model)
-    g = q if gallery is queries else vectors(encoder, gallery, model)
+def score(queries, gallery, model):
+    q = vectors(queries, model)
+    g = q if gallery is queries else vectors(gallery, model)
     return ranks(queries, gallery, q @ g.T, cross_session=True)
 
 
 def validate(encoder, trials, settings, epochs):
-    results = []
+    results = {name: [] for name in VARIANTS}
     for day in sorted({row.day for row in trials}):
         train = [row for row in trials if row.day != day]
         query = [row for row in trials if row.day == day]
         if {row.label for row in train}.intersection(row.label for row in query):
-            model = fit(encoder, train, settings, epochs, corrector_type=CORRECTOR)
-            results.extend(score(encoder, query, train, model))
-    return summarize(results)
+            mlp = fit(encoder, train, settings, epochs, corrector_type=CORRECTOR)
+            for name in VARIANTS:
+                results[name].extend(score(query, train, fit_variant(encoder, train, mlp, name)))
+            print(f"Validation {day} ({len(train)} train)", flush=True)
+    return {name: summarize(rows) for name, rows in results.items()}
 
 
 def render_report(output, encoder, test, checkpoint, metrics):
@@ -80,16 +86,20 @@ def render_report(output, encoder, test, checkpoint, metrics):
     print(write_report(output, metrics, examples), flush=True)
 
 
-def regenerate_report(output, encoder, archive, test):
+def regenerate_report(output, encoder, archive, data):
     checkpoint = output / DEFAULT_CHECKPOINT.name
-    saved, _ = load_corrector(encoder, checkpoint)
+    saved, _ = load_model(encoder, checkpoint)
     metrics = json.loads((output / "metrics.json").read_text(encoding="utf-8"))
-    if metrics["selected"] != PIPELINE or {(row.id, row.raw_hash) for row in archive} != {tuple(row) for row in saved["training_trials"]}:
+    if (metrics["selected"] != PIPELINE or metrics["model_variant"] != saved["variant"]
+            or {(row.id, row.raw_hash) for row in archive} != {tuple(row) for row in saved["training_trials"]}):
         raise ValueError("Training snapshot or metrics differ from the saved V5 checkpoint.")
-    render_report(output, encoder, test, checkpoint, metrics)
+    records, _ = load_holdout(data, encoder, archive)
+    render_report(output, encoder, figure_trials(records), checkpoint, metrics)
 
 
-def train(output, encoder, archive, test, clean_root):
+def train(output, encoder, archive, data, clean_root):
+    if any(row.day >= TEST_DAYS[0] for row in archive):
+        raise ValueError("December recordings must never enter V5 training or model selection.")
     encoder.model.requires_grad_(False).eval()
     model_hash = checkpoint_hash(encoder.model_dir / "model.pt")
     settings_hash = checkpoint_hash(encoder.model_dir / "model.json")
@@ -97,23 +107,40 @@ def train(output, encoder, archive, test, clean_root):
     settings, epochs = v2["selected_settings"], v2["epochs"]
     prepared = prepare(archive)
     validation = validate(encoder, prepared, settings, epochs)
-    if not validation["queries"]:
+    if not all(row["queries"] for row in validation.values()):
         raise ValueError("Training data has no eligible cross-day validation queries.")
-    model = fit(encoder, prepared, settings, epochs, corrector_type=CORRECTOR)
-    queries = prepare(test)
-    hardware = summarize(score(encoder, queries, queries, model)) if queries else summarize([])
+    choice = max(validation, key=lambda name: (validation[name]["macro_top1"], validation[name]["mrr"]))
+    print(f"Selected on November validation: {choice}", flush=True)
+    mlp = fit(encoder, prepared, settings, epochs, corrector_type=CORRECTOR)
+    models = {name: fit_variant(encoder, prepared, mlp, name) for name in VARIANTS}
+    # The reserved recordings are opened only after the configuration is fixed.
+    reserved, excluded = load_holdout(data, encoder, archive)
+    test = figure_trials(reserved)
+    if len(test) != 10:
+        raise ValueError("Expected 10 distinct illustration trials across December 1–4.")
+    december = {name: evaluate(reserved, model) for name, model in models.items()}
+    old_hardware = prepare(hardware_trials(data, encoder, archive))
+    hardware = {name: summarize(score(old_hardware, old_hardware, model)) if old_hardware else summarize([])
+                for name, model in models.items()}
     if any(p.grad is not None for p in encoder.model.parameters()) or checkpoint_hash(encoder.model_dir / "model.pt") != model_hash:
         raise RuntimeError("ResCNN64 changed during V5 training.")
 
     output.mkdir(parents=True, exist_ok=True)
     checkpoint = output / DEFAULT_CHECKPOINT.name
-    torch.save({"schema": 1, "selected": PIPELINE, "encoder_sha256": model_hash, "settings_sha256": settings_hash,
+    selected, selected_cnn = models[choice]
+    torch.save({"schema": 1, "selected": PIPELINE, "variant": choice, "encoder_sha256": model_hash, "settings_sha256": settings_hash,
+                "stabilized": VARIANTS[choice][1], "encoder_adaptation": adapted_weights(selected_cnn) if VARIANTS[choice][0] else {},
                 "corrector_options": {key: settings[key] for key in ("gain", "relative_context")},
-                "training_trials": [(row.id, row.raw_hash) for row in archive], "weights": model.state_dict()}, checkpoint)
-    metrics = {"selected": PIPELINE, "training_source": "data_clean" if clean_root else "archive",
+                "training_trials": [(row.id, row.raw_hash) for row in archive], "weights": selected.state_dict()}, checkpoint)
+    metrics = {"selected": PIPELINE, "model_variant": choice, "training_source": "data_clean" if clean_root else "archive",
                "training_trials": len(archive), "training_labels": len({row.label for row in archive}),
+               "training_days": sorted({row.day for row in archive}),
+               "model_parameters": sum(p.numel() for p in encoder.model.parameters()),
+               "tuned_parameters": sum(v.numel() for v in adapted_weights(encoder.model).values()),
+               "encoder_settings": {"epochs": TUNE_EPOCHS, "learning_rate": TUNE_LR, "layers": list(TUNABLE_PREFIXES)},
                "settings": {**settings, "epochs": epochs, "seed": 42},
-               "validation": {PIPELINE: validation}, "hardware": {PIPELINE: hardware}}
+               "validation": validation, "hardware": hardware, "december": december,
+               "december_excluded": excluded, "december_valid_trials": len(reserved), "december_dates": list(TEST_DAYS)}
     (output / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     render_report(output, encoder, test, checkpoint, metrics)
 
@@ -142,16 +169,15 @@ def main():
         print(output, flush=True)
         return
     data = args.data.resolve(strict=True)
-    encoder = ResCNN64Predictor(args.model_dir, [data / "hardware"])
+    encoder = ResCNN64Predictor(args.model_dir, [data / "hardware", *(data / day for day in TEST_DAYS)])
     archive = training_trials(data, encoder, args.clean_root)
     if not archive:
         raise ValueError("Training dataset has no compatible labeled recordings.")
-    test = hardware_trials(data, encoder, archive)
     output = args.output or (Path("runtime/v5_clean") if args.clean_root else OUTPUT)
     if args.report_only:
-        regenerate_report(output, encoder, archive, test)
+        regenerate_report(output, encoder, archive, data)
     else:
-        train(output, encoder, archive, test, args.clean_root)
+        train(output, encoder, archive, data, args.clean_root)
 
 
 if __name__ == "__main__":
