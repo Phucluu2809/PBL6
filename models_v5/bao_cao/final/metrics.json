@@ -1,0 +1,166 @@
+{
+  "selected": "v5_median_light3",
+  "adaptive_candidate": "v5_median_adaptive_narrow",
+  "training_trials": 68,
+  "training_labels": 9,
+  "settings": {
+    "gain": 0.5,
+    "relative_context": false,
+    "regularization": 0.25,
+    "contrastive": 0.5,
+    "epochs": 20,
+    "seed": 42
+  },
+  "validation": {
+    "v5_median_light3": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.834134,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_median_adaptive": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.833985,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_median_adaptive_narrow": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.834064,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  "hardware": {
+    "v5_median_light3": {
+      "queries": 13,
+      "top1": 7,
+      "macro_top1": 0.475,
+      "mrr": 0.694872,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "v5_median_adaptive": {
+      "queries": 13,
+      "top1": 6,
+      "macro_top1": 0.375,
+      "mrr": 0.620513,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          0,
+          5
+        ]
+      }
+    },
+    "v5_median_adaptive_narrow": {
+      "queries": 13,
+      "top1": 6,
+      "macro_top1": 0.375,
+      "mrr": 0.639744,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          0,
+          5
+        ]
+      }
+    },
+    "v3_checkpoint_cu": {
+      "queries": 13,
+      "top1": 8,
+      "macro_top1": 0.575,
+      "mrr": 0.737179,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          2,
+          5
+        ]
+      }
+    }
+  }
+}

@@ -24,6 +24,7 @@ htmlcov/
 # Collected/demo datasets and archives; keep the layout documentation
 /data/*
 !/data/README.md
+/data_clean/
 *.csv~
 *.parquet
 

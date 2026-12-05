@@ -1,0 +1,252 @@
+{
+  "selected": "v5_median_light3",
+  "training_trials": 68,
+  "validation": {
+    "v3_refit": {
+      "queries": 47,
+      "top1": 36,
+      "macro_top1": 0.745455,
+      "mrr": 0.809874,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          8,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_mean_original": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.832035,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_mean_light3": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.833974,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_median_light3": {
+      "queries": 47,
+      "top1": 38,
+      "macro_top1": 0.781818,
+      "mrr": 0.834134,
+      "by_label": {
+        "Dương": [
+          11,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          5,
+          7
+        ]
+      }
+    },
+    "v5_median_light3_gain": {
+      "queries": 47,
+      "top1": 36,
+      "macro_top1": 0.738961,
+      "mrr": 0.809297,
+      "by_label": {
+        "Dương": [
+          10,
+          14
+        ],
+        "Tài": [
+          3,
+          5
+        ],
+        "son": [
+          9,
+          10
+        ],
+        "tan": [
+          10,
+          11
+        ],
+        "toan": [
+          4,
+          7
+        ]
+      }
+    }
+  },
+  "hardware": {
+    "v3_refit": {
+      "queries": 13,
+      "top1": 6,
+      "macro_top1": 0.375,
+      "mrr": 0.626923,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          0,
+          5
+        ]
+      }
+    },
+    "v5_mean_original": {
+      "queries": 13,
+      "top1": 6,
+      "macro_top1": 0.4125,
+      "mrr": 0.633333,
+      "by_label": {
+        "Phúc": [
+          5,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "v5_mean_light3": {
+      "queries": 13,
+      "top1": 7,
+      "macro_top1": 0.475,
+      "mrr": 0.682051,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "v5_median_light3": {
+      "queries": 13,
+      "top1": 7,
+      "macro_top1": 0.475,
+      "mrr": 0.694872,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "v5_median_light3_gain": {
+      "queries": 13,
+      "top1": 7,
+      "macro_top1": 0.475,
+      "mrr": 0.678205,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          1,
+          5
+        ]
+      }
+    },
+    "v3_checkpoint_cu": {
+      "queries": 13,
+      "top1": 8,
+      "macro_top1": 0.575,
+      "mrr": 0.737179,
+      "by_label": {
+        "Phúc": [
+          6,
+          8
+        ],
+        "Tài": [
+          2,
+          5
+        ]
+      }
+    }
+  },
+  "settings": {
+    "gain": 0.5,
+    "relative_context": false,
+    "regularization": 0.25,
+    "contrastive": 0.5,
+    "epochs": 20,
+    "seed": 42
+  }
+}

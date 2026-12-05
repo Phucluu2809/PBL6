@@ -39,7 +39,7 @@ class Trial:
     exposure: torch.Tensor
 
 
-def load(root, names, encoder, *, exclude_root=None, date_range=None):
+def load(root, names, encoder, *, exclude_root=None, date_range=None, input_reader=inputs):
     trials, excluded = [], []
     seen_ids, seen_hashes = set(), set()
     for path in sorted(root.rglob("trials/*/metadata.json")):
@@ -60,7 +60,7 @@ def load(root, names, encoder, *, exclude_root=None, date_range=None):
             if label is None:
                 excluded.append({"trial_id": trial_id, "reason": "Tên không xác nhận nhãn danh tính"})
                 continue
-            baseline, exposure, info = inputs(path.parent, encoder)
+            baseline, exposure, info = input_reader(path.parent, encoder)
             if trial_id in seen_ids or info["raw_sha256"] in seen_hashes:
                 excluded.append({"trial_id": trial_id, "reason": "Trùng UUID hoặc SHA-256"})
                 continue
@@ -76,12 +76,12 @@ def stacked(trials):
     return torch.stack([t.baseline for t in trials]), torch.stack([t.exposure for t in trials])
 
 
-def fit(encoder, trials, option, epochs):
+def fit(encoder, trials, option, epochs, *, corrector_type=BaselineCorrector, reference_transform=None):
     torch.manual_seed(42)
     b, x = stacked(trials)
     y = torch.tensor([encoder.labels.index(t.label) for t in trials])
     groups = torch.tensor([int(t.day.replace("-", "")) for t in trials])
-    model = BaselineCorrector(gain=option["gain"], relative_context=option["relative_context"])
+    model = corrector_type(gain=option["gain"], relative_context=option["relative_context"])
     context = model.context(b)
     model.center.copy_(context.mean(0))
     model.scale.copy_(context.std(0, unbiased=False).clamp_min(1e-6))
@@ -90,13 +90,14 @@ def fit(encoder, trials, option, epochs):
     weights = frequencies.rsqrt()
     classifier = F.normalize(encoder.model.classifier.weight, dim=1)
     with torch.no_grad():
-        original = encoder.model.encode(x)
+        reference = x if reference_transform is None else reference_transform(x)
+        original = encoder.model.encode(reference)
     for _ in range(epochs):
         for idx in torch.randperm(len(y)).split(24):
             adjusted = model(b[idx], x[idx])
             embedding = encoder.model.encode(adjusted)
             ce = F.cross_entropy(12 * embedding @ classifier.T, y[idx], weight=weights)
-            penalty = (adjusted - x[idx]).square().mean()
+            penalty = (adjusted - reference[idx]).square().mean()
             loss = ce + option["regularization"] * penalty
             if option["contrastive"]:
                 other_day = groups[idx, None] != groups

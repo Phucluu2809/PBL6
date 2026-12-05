@@ -19,17 +19,19 @@ SENSOR_CHECKPOINT = Path(__file__).with_name("baseline_corrector_sensor.pt")
 class BaselineCorrector(nn.Module):
     """Predict bounded offset and slope per channel from all 60 baseline points."""
 
-    def __init__(self, gain=1.0, relative_context=False, sensor_limit=0.0):
+    def __init__(self, gain=1.0, relative_context=False, sensor_limit=0.0, *, input_features=36):
         super().__init__()
+        if relative_context and input_features != 36:
+            raise ValueError("Relative context requires exactly 36 window features.")
         self.gain = gain
         self.relative_context = relative_context
         self.sensor_limit = sensor_limit
         if sensor_limit:
             self.sensor_logits = nn.Parameter(torch.zeros(6))
-        self.register_buffer("center", torch.zeros(36))
-        self.register_buffer("scale", torch.ones(36))
+        self.register_buffer("center", torch.zeros(input_features))
+        self.register_buffer("scale", torch.ones(input_features))
         self.register_buffer("time", torch.linspace(-1, 1, 120))
-        self.network = nn.Sequential(nn.Linear(36, 16), nn.Tanh(), nn.Linear(16, 12))
+        self.network = nn.Sequential(nn.Linear(input_features, 16), nn.Tanh(), nn.Linear(16, 12))
         nn.init.zeros_(self.network[-1].weight)
         nn.init.zeros_(self.network[-1].bias)
 
