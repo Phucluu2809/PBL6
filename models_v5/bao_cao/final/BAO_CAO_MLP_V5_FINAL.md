@@ -10,6 +10,8 @@ Cấu hình chọn bằng validation tháng 11 là **`frozen_guard`**. Tiền x�
 
 ![Kiến trúc ResCNN64 trong V5](so_do_rescnn64.png)
 
+![Quy trình tiền xử lý V5](so_do_tien_xu_ly.png)
+
 ```mermaid
 flowchart LR
     R["Raw hợp lệ"] --> B["BASELINE 6 × 60"]
@@ -169,6 +171,24 @@ Validation tháng 11 chọn `frozen_guard` trước khi mở test tháng 12. Tr�
 **Giới hạn so sánh.** Có **63/68 lượt archive** trùng UUID hoặc hash với kho tham chiếu của CNN gốc, và **5 ngày** archive trùng ngày encoder đã học. Kho tham chiếu có 81 lượt. Báo cáo encoder ghi 77 lượt học, nên số trùng này chỉ xác nhận giao với kho tham chiếu. Kết quả validation tháng 11 chịu ảnh hưởng của encoder huấn luyện trước. Test tháng 12 được giữ ngoài mọi bước fit và chọn cấu hình trong lần chạy này.
 
 Chạy lại qua `python -B -m models_v5.benchmark_head_features` bằng môi trường Python của dự án. Chương trình xuất `metrics.json`, `validation_by_uuid.csv`, `december_by_uuid.csv`, `rank_changes.csv` và `integrity_checks.json` dưới `runtime/v5_head_features_benchmark`.
+### Bộ ba mẫu Tài đạt cosine ≥ 0,80 với V5
+
+| Mẫu A | Mẫu B | Điều kiện | Cosine V5 |
+|---|---|---|---:|
+| 72e8f501 | 031ec545 | Khác ngày | **0.8566** |
+| 72e8f501 | 2c98945e | Khác ngày | **0.8641** |
+| 031ec545 | 2c98945e | Cùng ngày | **0.8082** |
+
+[Mẫu 72e8f501](#mau-07) và [mẫu 031ec545](#mau-09) đã có ảnh trong bộ 10 lượt test. Mẫu 2c98945e có thêm một cặp ảnh dưới đây. Cả ba cặp trực tiếp đều vượt 0,80. Đây là điểm của nhóm cùng người đã biết nhãn. Trong đối sánh 04→03, mẫu 2c98945e vẫn xếp Tuấn trên Tài với cosine 0,8774 so với 0,8641.
+
+**Data gốc · 2c98945e**
+
+![Data gốc của Tài 2c98945e](tai_2c98945e/data_goc.png)
+
+**Data sau xử lý · 2c98945e**
+
+![Data sau xử lý của Tài 2c98945e](tai_2c98945e/data_sau_xu_ly.png)
+
 <!-- v5-head-features:end -->
 
 ## Đồ thị của 10 mẫu tháng 12

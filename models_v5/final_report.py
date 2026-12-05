@@ -83,6 +83,33 @@ def plot_encoder(path, tuned):
     plt.close(figure)
 
 
+def plot_preprocessing(path):
+    figure, axis = plt.subplots(figsize=(12, 4.6), layout="constrained")
+    axis.set(xlim=(0, 1), ylim=(0, 1))
+    axis.axis("off")
+    axis.set_title("Tiền xử lý và hiệu chỉnh tín hiệu V5", fontsize=17, fontweight="bold")
+    boxes = (
+        (.09, .51, "Raw + kiểm tra\nchất lượng", "#e7edf3"),
+        (.27, .74, "BASELINE\n6 × 60", "#e7edf3"),
+        (.27, .28, "EXPOSURE\n6 × 120", "#e7edf3"),
+        (.48, .74, "48 đặc trưng nền\nMedian · Theil–Sen · MAD", "#d8ebf6"),
+        (.48, .28, "Trừ nền / log tỷ số\nScaler CNN · light3", "#d8ebf6"),
+        (.72, .74, "MLP 48 → 16 → 12\nOffset + slope", "#d8ebf6"),
+        (.72, .28, "Guard theo MAD\nCộng đường bù", "#d2ecdf"),
+        (.92, .28, "Tensor Y\n6 × 120", "#d2ecdf"),
+    )
+    for x, y, label, color in boxes:
+        axis.text(x, y, label, ha="center", va="center", fontsize=9, color="#182836", zorder=2,
+                  bbox={"boxstyle": "round,pad=.45", "facecolor": color, "edgecolor": "#496277"})
+    for start, end in (((.15,.55),(.22,.71)), ((.15,.47),(.22,.31)), ((.32,.74),(.39,.74)),
+                       ((.32,.28),(.40,.28)), ((.30,.65),(.44,.37)), ((.57,.74),(.64,.74)),
+                       ((.72,.64),(.72,.37)), ((.57,.28),(.64,.28)), ((.79,.28),(.88,.28))):
+        axis.annotate("", xy=end, xytext=start, arrowprops={"arrowstyle": "->", "color": "#465c6d", "lw": 1.4})
+    axis.text(.36, .43, "Mốc nền", ha="center", fontsize=9)
+    figure.savefig(path, dpi=150)
+    plt.close(figure)
+
+
 def export_examples(output, encoder, trials, checkpoint):
     saved, corrector = load_corrector(encoder, checkpoint)
     output.mkdir(parents=True, exist_ok=True)
@@ -112,6 +139,7 @@ def export_examples(output, encoder, trials, checkpoint):
                          directory.relative_to(output).as_posix(), info["warnings"]))
     plot_mlp(output / "so_do_mlp.png")
     plot_encoder(output / "so_do_rescnn64.png", bool(saved.get("encoder_adaptation")))
+    plot_preprocessing(output / "so_do_tien_xu_ly.png")
     return examples
 
 
@@ -217,6 +245,7 @@ def write_report(output, metrics, examples):
              "[Số liệu chấm](metrics.json) · [Khuyết điểm và bối cảnh](KHUYET_DIEM_HIEN_TAI_MLP_V5.md)", "",
              "## Sơ đồ kiến trúc", "", "![Kiến trúc MLP V5 cuối](so_do_mlp.png)", "",
              "![Kiến trúc ResCNN64 trong V5](so_do_rescnn64.png)", "",
+             "![Quy trình tiền xử lý V5](so_do_tien_xu_ly.png)", "",
              "```mermaid", "flowchart LR", '    R["Raw hợp lệ"] --> B["BASELINE 6 × 60"]',
              '    R --> E["EXPOSURE 6 × 120"]', '    B --> F["Median cửa sổ + Theil–Sen + residual MAD"]',
              '    F --> Z["Chuẩn hóa 48 đặc trưng"]', '    Z --> M["MLP V5"]',
