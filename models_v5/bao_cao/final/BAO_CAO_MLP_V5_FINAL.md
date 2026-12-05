@@ -153,6 +153,24 @@ Trong đợt đối chiếu **1–4/12/2026**, các bản V5 mean và median **t
 | V5 mean trước lọc light3 | 3/18 | 0,2919 | 2/4 |
 | V5 median trước lọc light3 | 3/18 | 0,2860 | 2/4 |
 
+<!-- v5-head-features:start -->
+### Benchmark head-only và 36 đặc trưng
+
+Cả ba cấu hình dùng cùng tensor sau `median + light3 + MLP guard`. MLP được fit riêng trên phần train của mỗi fold. `head_only_guard` chỉ cập nhật hai lớp Linear của embedding head, giữ loss và anchor hiện tại. `features36_guard` dùng Euclid trọng số đều trên 36 đặc trưng, với median và IQR fit riêng trên phần train. Không có chiều nào chạm sàn scale `0,05`.
+
+| Cấu hình | Top-1 validation tháng 11 | Macro Recall tháng 11 | MRR tháng 11 | Top-1 khác phiên 1–4/12 | MRR 1–4/12 | Xác minh 4/12 |
+|---|---:|---:|---:|---:|---:|---:|
+| `frozen_guard` | **39/47** | **80,18%** | **0,8518** | 3/18 | 0,3191 | 2/4 |
+| `head_only_guard` | 38/47 | 77,32% | 0,8306 | 3/18 | 0,3442 | 2/4 |
+| `features36_guard` | 8/47 | 15,82% | 0,3180 | **6/18** | **0,4431** | **3/4** |
+
+Validation tháng 11 chọn `frozen_guard` trước khi mở test tháng 12. Trên 18 truy vấn khác phiên tháng 12, bộ 36 đặc trưng sửa thêm **3 lượt** đã đoán sai, gồm một lượt Tài và hai lượt Huy, đồng thời giữ đúng cả 3 lượt đã đúng. Với xác minh ngày 4/12, nó sửa cả hai lượt Tài và làm sai một lượt Dương từng đúng. Head-only giữ đúng cùng các UUID với V5 trên cả hai giao thức tháng 12.
+
+**Giới hạn so sánh.** Có **63/68 lượt archive** trùng UUID hoặc hash với kho tham chiếu của CNN gốc, và **5 ngày** archive trùng ngày encoder đã học. Kho tham chiếu có 81 lượt. Báo cáo encoder ghi 77 lượt học, nên số trùng này chỉ xác nhận giao với kho tham chiếu. Kết quả validation tháng 11 chịu ảnh hưởng của encoder huấn luyện trước. Test tháng 12 được giữ ngoài mọi bước fit và chọn cấu hình trong lần chạy này.
+
+Chạy lại qua `python -B -m models_v5.benchmark_head_features` bằng môi trường Python của dự án. Chương trình xuất `metrics.json`, `validation_by_uuid.csv`, `december_by_uuid.csv`, `rank_changes.csv` và `integrity_checks.json` dưới `runtime/v5_head_features_benchmark`.
+<!-- v5-head-features:end -->
+
 ## Đồ thị của 10 mẫu tháng 12
 
 Có **10 lượt minh họa**. Mẫu được chọn theo ngày và drift nền, có cả lượt đúng, sai hoặc thiếu ứng viên. Ảnh gốc có BASELINE và EXPOSURE. Ảnh sau xử lý vẽ đúng 120 điểm EXPOSURE đưa vào CNN. Cả hai dùng mốc thời gian `0 s` tại đầu EXPOSURE.

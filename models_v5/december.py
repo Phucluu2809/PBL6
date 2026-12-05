@@ -59,7 +59,22 @@ def load_holdout(data, encoder, training):
 def evaluate(records, model):
     trials = [record.trial for record in records]
     z = vectors(trials, model)
-    similarities = (z @ z.T).tolist()
+    return evaluate_scores(records, (z @ z.T).tolist())
+
+
+def rank_query(query, candidates, scores):
+    labels = {trial.label for trial in candidates}
+    if query.label not in labels or len(labels) < 2:
+        return None
+    ranking = sorted(zip(candidates, scores, strict=True), key=lambda item: (-item[1], item[0].id))
+    rank, positive = next((k, value) for k, (row, value) in enumerate(ranking, 1) if row.label == query.label)
+    negative = next(value for row, value in ranking if row.label != query.label)
+    return {"day": query.day, "label": query.label, "rank": rank, "top1": ranking[0][0].label,
+            "cosine": ranking[0][1], "margin": positive - negative}
+
+
+def evaluate_scores(records, similarities):
+    trials = [record.trial for record in records]
     registration = [i for i, row in enumerate(records) if row.role == "registration"]
     results, unscored = {}, []
     for i, query in enumerate(records):
@@ -70,17 +85,11 @@ def evaluate(records, model):
         else:
             protocol = "cross_session"
             gallery = [j for j, row in enumerate(records) if row.role != "verification" and row.trial.session != query.trial.session]
-        labels = {trials[j].label for j in gallery}
-        if query.trial.label not in labels or len(labels) < 2:
+        result = rank_query(query.trial, [trials[j] for j in gallery], [similarities[i][j] for j in gallery])
+        if result is None:
             unscored.append(query.trial.id)
             continue
-        ranking = sorted(gallery, key=lambda j: (-similarities[i][j], trials[j].id))
-        rank, positive = next((k, j) for k, j in enumerate(ranking, 1) if trials[j].label == query.trial.label)
-        negative = next(j for j in ranking if trials[j].label != query.trial.label)
-        results[query.trial.id] = {"day": query.trial.day, "label": query.trial.label, "protocol": protocol,
-                                   "rank": rank, "top1": trials[ranking[0]].label,
-                                   "cosine": similarities[i][ranking[0]],
-                                   "margin": similarities[i][positive] - similarities[i][negative]}
+        results[query.trial.id] = {**result, "protocol": protocol}
     metrics = {key: summarize([(row["label"], row["rank"]) for row in results.values() if row["protocol"] == key])
                for key in ("cross_session", "verification")}
     metrics["by_day"] = {day: summarize([(row["label"], row["rank"]) for row in results.values()

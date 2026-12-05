@@ -196,6 +196,14 @@ Trong đợt đối chiếu **1–4/12/2026**, các bản V5 mean và median **t
 
 
 def write_report(output, metrics, examples):
+    path = output / "BAO_CAO_MLP_V5_FINAL.md"
+    saved_benchmark = ""
+    if path.is_file():
+        start, end = "<!-- v5-head-features:start -->", "<!-- v5-head-features:end -->"
+        _, _, remainder = path.read_text(encoding="utf-8").partition(start)
+        body, separator, _ = remainder.partition(end)
+        if separator:
+            saved_benchmark = start + body + end
     variant = metrics["model_variant"]
     adapted, guarded = variant.startswith("tuned"), variant.endswith("guard")
     december = metrics["december"][variant]
@@ -266,7 +274,7 @@ def write_report(output, metrics, examples):
         lines.append(f"| {day} | {row['top1']}/{row['queries']} | {row['mrr']:.4f} |" if row["queries"] else f"| {day} | — | — |")
     old = metrics["hardware"][variant]
     lines.extend(["", f"Trên mốc hardware tháng 11 đã dùng trước đây, cấu hình đã chọn đạt **{old['top1']}/{old['queries']}** Top-1.",
-                  "", HISTORY.rstrip(), "", "## Đồ thị của 10 mẫu tháng 12", "",
+                  "", HISTORY.rstrip(), "", saved_benchmark, "", "## Đồ thị của 10 mẫu tháng 12", "",
                   f"Có **{len(examples)} lượt minh họa**. Mẫu được chọn theo ngày và drift nền, có cả lượt đúng, sai hoặc thiếu ứng viên. "
                   "Ảnh gốc có BASELINE và EXPOSURE. Ảnh sau xử lý vẽ đúng 120 điểm EXPOSURE đưa vào CNN. "
                   "Cả hai dùng mốc thời gian `0 s` tại đầu EXPOSURE.", "",
@@ -288,6 +296,5 @@ def write_report(output, metrics, examples):
                   "& 'D:/PBL6/.venv/Scripts/python.exe' -B -m models_v5.final --report-only", "```", "",
                   "Dùng `--inspect <thư-mục-lượt>` để xuất tín hiệu trước/sau của một lượt. "
                   "Dùng `--clean-root data_clean` để train lại cùng pipeline và lưu kết quả dưới `runtime/v5_clean`.", ""])
-    path = output / "BAO_CAO_MLP_V5_FINAL.md"
     path.write_text("\n".join(lines), encoding="utf-8")
     return path

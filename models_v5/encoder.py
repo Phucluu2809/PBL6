@@ -23,10 +23,10 @@ def guarded(corrector):
     return model.eval()
 
 
-def tune(encoder, trials, corrector):
+def tune(encoder, trials, corrector, *, prefixes=TUNABLE_PREFIXES, coverage=None):
     cnn = deepcopy(encoder.model).requires_grad_(False).eval()
     for name, parameter in cnn.named_parameters():
-        if name.startswith(TUNABLE_PREFIXES):
+        if name.startswith(prefixes):
             parameter.requires_grad_(True)
     baseline, exposure = stacked(trials)
     with torch.no_grad():
@@ -48,6 +48,11 @@ def tune(encoder, trials, corrector):
             positive = (y[:, None] == y[None, :]) & different_session
             negative = (y[:, None] != y[None, :]) & different_session
             eligible = positive.any(1) & negative.any(1)
+            if coverage is not None:
+                for label, used in zip(y.tolist(), eligible.tolist(), strict=True):
+                    counts = coverage.setdefault(encoder.labels[label], {"eligible": 0, "visits": 0})
+                    counts["eligible"] += int(used)
+                    counts["visits"] += 1
             rank = z.new_zeros(())
             if eligible.any():
                 hard_positive = pair.masked_fill(~positive, torch.inf).amin(1)[eligible]
