@@ -1,6 +1,8 @@
 """Draw separate raw and processed figures and document the V5 signal path."""
 
 import csv
+import re
+from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
@@ -224,14 +226,16 @@ Trong đợt đối chiếu **1–4/12/2026**, các bản V5 mean và median **t
 
 
 def write_report(output, metrics, examples):
-    path = output / "BAO_CAO_MLP_V5_FINAL.md"
+    workspace = Path(__file__).resolve().parents[1]
+    canonical = output.resolve() == workspace / "models_v5/bao_cao/final"
+    path = workspace / "BAO_CAO_AI_ROBONOSE.md" if canonical else output / "BAO_CAO_MLP_V5_FINAL.md"
+    original = path.read_text(encoding="utf-8") if path.is_file() else ""
     saved_benchmark = ""
-    if path.is_file():
-        start, end = "<!-- v5-head-features:start -->", "<!-- v5-head-features:end -->"
-        _, _, remainder = path.read_text(encoding="utf-8").partition(start)
-        body, separator, _ = remainder.partition(end)
-        if separator:
-            saved_benchmark = start + body + end
+    start, end = "<!-- v5-head-features:start -->", "<!-- v5-head-features:end -->"
+    _, _, remainder = original.partition(start)
+    body, separator, _ = remainder.partition(end)
+    if separator:
+        saved_benchmark = start + body + end
     variant = metrics["model_variant"]
     adapted, guarded = variant.startswith("tuned"), variant.endswith("guard")
     december = metrics["december"][variant]
@@ -242,7 +246,7 @@ def write_report(output, metrics, examples):
                 "Checkpoint chứa bộ hiệu chỉnh MLP và dùng trọng số ResCNN64 gốc.") + " "
              + ("Đường bù được giới hạn theo độ dao động từng kênh." if guarded else "Đường bù dùng giới hạn ±0,5 của V5."), "",
              "[Checkpoint V5](model_v5_final.pt) · [Mã tiền xử lý](../../preprocessing.py) · [Mã model](../../encoder.py) · "
-             "[Số liệu chấm](metrics.json) · [Khuyết điểm và bối cảnh](KHUYET_DIEM_HIEN_TAI_MLP_V5.md)", "",
+             "[Số liệu chấm](metrics.json)" + (" · [Khuyết điểm và bối cảnh](#khuyet-diem-v5)" if canonical else ""), "",
              "## Sơ đồ kiến trúc", "", "![Kiến trúc MLP V5 cuối](so_do_mlp.png)", "",
              "![Kiến trúc ResCNN64 trong V5](so_do_rescnn64.png)", "",
              "![Quy trình tiền xử lý V5](so_do_tien_xu_ly.png)", "",
@@ -303,14 +307,14 @@ def write_report(output, metrics, examples):
         lines.append(f"| {day} | {row['top1']}/{row['queries']} | {row['mrr']:.4f} |" if row["queries"] else f"| {day} | — | — |")
     old = metrics["hardware"][variant]
     lines.extend(["", f"Trên mốc hardware tháng 11 đã dùng trước đây, cấu hình đã chọn đạt **{old['top1']}/{old['queries']}** Top-1.",
-                  "", HISTORY.rstrip(), "", saved_benchmark, "", "## Đồ thị của 10 mẫu tháng 12", "",
+                  "", HISTORY.rstrip(), "", start, "", "## Đồ thị của 10 mẫu tháng 12", "",
                   f"Có **{len(examples)} lượt minh họa**. Mẫu được chọn theo ngày và drift nền, có cả lượt đúng, sai hoặc thiếu ứng viên. "
                   "Ảnh gốc có BASELINE và EXPOSURE. Ảnh sau xử lý vẽ đúng 120 điểm EXPOSURE đưa vào CNN. "
                   "Cả hai dùng mốc thời gian `0 s` tại đầu EXPOSURE.", "",
                   "| Mẫu | Người | Ngày thu | Drift nền | Cảnh báo |", "|---|---|---|---:|---:|"])
     for index, (label, day, _, drift, _, warnings) in enumerate(examples, 1):
         lines.append(f"| [Mẫu {index}](#mau-{index:02d}) | {label} | {day} | {drift:.2f}% | {len(warnings)} |")
-    for index, (label, day, trial_id, drift, path, warnings) in enumerate(examples, 1):
+    for index, (label, day, trial_id, drift, example_dir, warnings) in enumerate(examples, 1):
         result = december["queries"].get(trial_id)
         protocol = "Xác minh với kho đăng ký" if result and result["protocol"] == "verification" else "Đối sánh khác phiên"
         outcome = (f"{protocol}. Model xếp **{result['top1']}** hạng 1 với cosine **{result['cosine']:.3f}**. "
@@ -318,12 +322,35 @@ def write_report(output, metrics, examples):
                    if result else "Lượt minh họa tín hiệu thiếu ứng viên phù hợp để tính Top-1.")
         lines.extend(["", f'<a id="mau-{index:02d}"></a>', "", f"### Mẫu {index} — {label}", "",
                       f"Ngày thu {day} · UUID `{trial_id}` · Drift **{drift:.2f}%** · {len(warnings)} cảnh báo.", "", outcome, "",
-                      "**Data gốc**", "", f"![Data gốc mẫu {index}]({path}/data_goc.png)", "",
-                      "**Data sau xử lý**", "", f"![Data sau xử lý mẫu {index}]({path}/data_sau_xu_ly.png)", "",
-                      f"[CSV data gốc]({path}/data_goc.csv) · [CSV data sau xử lý]({path}/data_sau_xu_ly.csv)", "", "---", ""])
+                      "**Data gốc**", "", f"![Data gốc mẫu {index}]({example_dir}/data_goc.png)", "",
+                      "**Data sau xử lý**", "", f"![Data sau xử lý mẫu {index}]({example_dir}/data_sau_xu_ly.png)", "",
+                      f"[CSV data gốc]({example_dir}/data_goc.csv) · "
+                      f"[CSV data sau xử lý]({example_dir}/data_sau_xu_ly.csv)", "", "---", ""])
     lines.extend(["## Cách dùng", "", "Chạy từ thư mục gốc của workspace bằng môi trường Python có PyTorch.", "", "```powershell",
                   "& 'D:/PBL6/.venv/Scripts/python.exe' -B -m models_v5.final --report-only", "```", "",
                   "Dùng `--inspect <thư-mục-lượt>` để xuất tín hiệu trước/sau của một lượt. "
                   "Dùng `--clean-root data_clean` để train lại cùng pipeline và lưu kết quả dưới `runtime/v5_clean`.", ""])
-    path.write_text("\n".join(lines), encoding="utf-8")
+    report = "\n".join(lines)
+    if canonical:
+        section_start, section_end = "<!-- robonose-v5:start -->", "<!-- robonose-v5:end -->"
+        before, found_start, remainder = original.partition(section_start)
+        _, found_end, after = remainder.partition(section_end)
+        if not (found_start and found_end):
+            raise ValueError(f"Missing V5 section markers in {path}")
+
+        def root_link(match):
+            label, target = match.groups()
+            if target.startswith("#"):
+                return f"[{label}]({target})"
+            relative = (output / target).resolve().relative_to(workspace).as_posix()
+            return f"[{label}]({relative})"
+
+        report = re.sub(r"^#{1,5}(?= )", lambda match: "#" + match[0], report, flags=re.MULTILINE)
+        report = re.sub(r"!?\[([^\]\n]+)\]\(([^)\n]+)\)", root_link, report)
+        report = report.replace("### Test và đánh giá", '<a id="v5-test"></a>\n\n### Test và đánh giá', 1)
+        report = (
+            before + found_start + '\n<a id="v5"></a>\n\n' + report.rstrip()
+            + "\n" + found_end + after
+        )
+    path.write_text(report.replace(start, saved_benchmark, 1), encoding="utf-8")
     return path

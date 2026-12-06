@@ -2,6 +2,8 @@
 
 Bộ này là workspace khởi tạo để triển khai với Codex: có kế hoạch đã chốt, bàn giao cũ, đặc tả phần cứng/quy trình và prompt chuẩn bị môi trường. Firmware và ứng dụng thu dataset sẽ được viết ở các bước tiếp theo.
 
+Tổng quan các model V1–V5, tiền xử lý, kiến trúc và kết quả kiểm thử nằm trong [báo cáo AI RoboNose](BAO_CAO_AI_ROBONOSE.md).
+
 ## 1. Giải nén và mở thư mục
 
 Giải nén tới một thư mục mới, ví dụ `D:\HocTap\PBL6\RoboNose_Dataset_S3`. Trong VS Code chọn File → Open Folder, mở đúng thư mục có `AGENTS.md`, `requirements.in`, `configs`, `docs` và `prompts`. Không lồng thêm một lớp thư mục cùng tên khi mở workspace.
