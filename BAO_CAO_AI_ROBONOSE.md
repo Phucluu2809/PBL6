@@ -6,6 +6,7 @@ Tổng hợp ngày **06/12/2026**. Báo cáo ghi lại hai bài toán đã khả
 
 - [Quy trình chung, cảm biến và kiểm tra dữ liệu](#2-quy-trình-từ-dữ-liệu-thô-đến-kết-quả) · [Công thức tiền xử lý](#3-tiền-xử-lý-dữ-liệu-theo-từng-bước) · [Kiến trúc và huấn luyện](#4-kiến-trúc-ai-và-đầu-ra)
 - [MLP V5, kiến trúc và 10 mẫu trước/sau](#v5) · [Phân tích lỗi V5](#khuyet-diem-v5) · [Dữ liệu V3 đã lọc](#loc-du-lieu-v3)
+- [Khảo sát drift cảm biến từ 25/11 và phương án bù](#drift-tu-25-11)
 - [V1–V5 tháng 12](#doi-sanh-v1-v5) · [Điểm từng người và từng cặp](#cap-theo-nguoi) · [Rà soát toàn bộ V1](#ra-soat-v1-thang-12)
 - [Kết quả nhận diện và cà phê tháng 11](#5-kết-quả-thực-nghiệm-theo-bốn-nội-dung) · [Quy trình dùng model trên dashboard](#6-suy-luận-đánh-giá-và-sử-dụng-trên-dashboard) · [Khảo sát 7/11](#khao-sat-07-11)
 
@@ -41,6 +42,63 @@ Tổng hợp ngày **06/12/2026**. Báo cáo ghi lại hai bài toán đã khả
 - **Cosine** là điểm giữa hai embedding. **AUC cặp** đo khả năng xếp cặp cùng người cao hơn cặp khác người. Các cặp có thể dùng chung lượt đo.
 - **Balanced accuracy** là trung bình recall hai lớp. Nhóm âm quy ước trong khảo sát cà phê có lượt mang tên người. Phạm vi nhãn được ghi tại từng bảng.
 - Web dùng V1 làm model mặc định trong cấu hình hiện hành và cung cấp tùy chọn V2–V4 ở trang đối sánh. V5 được chấm ngoại tuyến bằng các script trong `models_v5`.
+
+<a id="drift-tu-25-11"></a>
+
+## Khảo sát drift cảm biến từ 25/11
+
+Rà dữ liệu ngày **08/12/2026**. Lượt đủ chuẩn mới nhất là ngày **04/12**. Thay đổi rõ nhất là **mức nền A0, A2 và A3 đổi mạnh giữa hai giai đoạn**. Drift trên 5% trong một lượt xuất hiện ở vài ca riêng. Hai hiện tượng cần cách bù riêng.
+
+### Phạm vi và cách đo
+
+Quét các lượt hardware trong `data/` và `data/hardware/`. Lấy ngày từ `started_at` và gộp bản sao theo UUID cùng SHA-256 raw. Có **107/113 lượt** đủ điều kiện trong nhóm **9–23/11** và **67/72 lượt** trong nhóm **25/11–4/12**, lần lượt thuộc **22** và **15** phiên. Các lượt bị loại có trạng thái `ABORTED` hoặc `ERROR`. Mỗi lượt được chấm có đúng 60 điểm BASELINE khoảng 1 Hz, cả năm kênh điện áp/gas hợp lệ và cấu hình tương thích ResCNN64.
+
+- **Drift cuối BASELINE** dùng chỉ số QC hiện tại trên 30 điểm cuối từng kênh `100 × max(60 × |slope OLS|, max − min) / median`. Chỉ số gồm xu hướng tuyến tính và biên độ trong cửa sổ.
+- **Drift ngay trước EXPOSURE** dùng chỉ số trên cửa sổ 30 giây trước điểm exposure đầu tiên, với ít nhất 24 điểm hợp lệ thuộc BASELINE hoặc WAIT_EXPOSURE. Cả 67 lượt gần đây có cửa sổ này trên đường khí `SAMPLE` theo log lệnh.
+- **Lệch mức trước EXPOSURE** tính bằng `100 × (median_pre / median_baseline − 1)`. Bảng đếm lượt có ít nhất một trong năm kênh vượt **5%**. [QC hiện tại](robonose_s3/rescnn64.py#L77)
+
+| Ngày | Lượt đủ chuẩn | Drift cuối BASELINE >5% | Drift ngay trước EXPOSURE >5% | Lệch mức trước EXPOSURE >5% |
+| --- | ---: | ---: | ---: | ---: |
+| **9–23/11** | **107** | **6** | **8** | **22** |
+| 25/11 | 14 | 1 | 0 | 2 |
+| 27/11 | 0 | — | — | — |
+| 30/11 | 5 | 0 | 0 | 0 |
+| 01/12 | 17 | 0 | 0 | 0 |
+| 02/12 | 5 | 0 | 0 | 0 |
+| 03/12 | 9 | 0 | 0 | 0 |
+| 04/12 | 17 | 1 | 0 | 2 |
+| **25/11–4/12** | **67** | **2** | **0** | **4** |
+
+Ngày **27/11** có tám phiên duy nhất, đều dừng lỗi trước BASELINE. Hai phiên có dữ liệu MONITOR rồi báo lỗi liên tiếp trên bus ADS1115. BME688 vẫn báo `OK` ở các dòng MONITOR đó. Sáu phiên còn lại ghi lỗi MCU đã chốt lúc khởi động và không có dòng đo. [Phiên lỗi ADS 21:26](data/2026-11-27/Phien_212602_2026-11-27_499c238b434e/session/metadata.json) · [Phiên lỗi ADS 21:37](data/2026-11-27/Phien_213750_2026-11-27_12366cf81930/session/metadata.json)
+
+### Đổi mức nền giữa hai giai đoạn
+
+Mỗi ô là trung vị theo lượt của trung vị 30 điểm cuối BASELINE.
+
+| Kênh | 9–23/11 | Riêng 23/11 | Riêng 25/11 | 25/11–4/12 |
+| --- | ---: | ---: | ---: | ---: |
+| A0 · TGS2602 | 0,12 V | 0,12 V | 1,39 V | 1,35 V |
+| A1 · MQ3 #1 | 0,44 V | 0,52 V | 0,58 V | 0,45 V |
+| A2 · MQ135 #2 | 0,28 V | 0,31 V | 0,19 V | 0,17 V |
+| A3 · MQ3 #2 | 0,64 V | 0,62 V | 2,17 V | 1,96 V |
+| BME688 gas | 86,0 kΩ | 93,2 kΩ | 76,2 kΩ | 70,0 kΩ |
+
+Khoảng nền **A0** từ **0,10–0,17 V** lên **1,26–1,68 V**, **A3** từ **0,55–0,79 V** lên **1,81–2,28 V**, **A2** từ **0,26–0,33 V** xuống **0,17–0,19 V**. Đổi mức đã xuất hiện ở cả bốn phiên có lượt đủ chuẩn ngày 25/11. Hai phiên đại diện trước và sau mốc ghi cùng map kênh, hệ số ADC, PWM 80% và profile BME. Phần cấu hình thiết bị chỉ khác ở ba thời lượng pha được bổ sung vào log. Cần nhật ký phần cứng để xác nhận có thay module, dây, nguồn hoặc điều kiện buồng đo hay không. [Dữ liệu 23/11](data/2026-11-23/) · [Dữ liệu 25/11](data/2026-11-25/) · [Bản lưu hardware 25/11](data/hardware/2026-11-25/)
+
+V1 và V5 đã trừ mốc của từng lượt trên kênh điện áp. Phép trừ xử lý lệch cộng thuần túy. Nếu độ nhạy đổi theo mức nền, biên độ đáp ứng sau trừ vẫn có thể lệch khỏi tập học. V5 còn đưa mức nền tuyệt đối theo từng cửa sổ vào MLP. Đây là một đường ảnh hưởng cần đo bằng benchmark.
+
+### Trôi trong lượt và lệch trong lúc chờ
+
+- **A1** tạo cả hai cảnh báo cuối BASELINE. Tài ngày 25/11 `215e0f49` có chỉ số **9,42%**, biên độ **9,13%**. Tài ngày 4/12 `031ec545` có biên độ **5,74%** và thành phần độ dốc **1,73%/phút**. Ngay trước exposure, chỉ số A1 của hai lượt hạ xuống **1,12%** và **0,31%**. Dấu hiệu này ủng hộ việc đo lại độ ổn định sát exposure trước khi bù dốc. [Raw 25/11](data/hardware/2026-11-25/Phien_154212_2026-11-25_30ba46bd82aa/trials/Tai_F209_160035_2026-11-25_215e0f49a0ce/raw.csv) · [Raw 4/12](data/2026-12-04/Phien_125145_2026-12-04_7e9733b94a50/trials/Tai_xacminh_01_162746_2026-12-04_031ec545959e/raw.csv)
+- **BME688 gas** tạo cả bốn ca lệch trong lúc chờ. Hai lượt Phúc ngày 25/11 giảm **7,96%** và **5,31%**, hai lượt Phúc ngày 4/12 giảm **7,21%** và **7,04%**. RH ở bốn lượt tăng **1,69–2,35 điểm %RH**. Tương quan Pearson giữa mức lệch gas và đổi RH trên 67 lượt là khoảng **−0,85**. Năm lượt mang tên `kk_phongTai` chỉ lệch gas **+0,10% đến +0,93%** qua đoạn chờ. Cần blank cùng phiên và cùng thao tác với các lượt Phúc để phân biệt ảnh hưởng RH, môi trường và khả năng tín hiệu mẫu đã xuất hiện sớm. [Raw Phúc 25/11](data/hardware/2026-11-25/Phien_154212_2026-11-25_30ba46bd82aa/trials/Phuc_F209_160645_2026-11-25_cab3718d4a15/raw.csv) · [Raw Phúc 4/12](data/2026-12-04/Phien_125145_2026-12-04_7e9733b94a50/trials/Phuc_xacminh_01_162028_2026-12-04_ee5096a8ac02/raw.csv) · [Raw không khí 4/12](data/2026-12-04/Phien_083606_2026-12-04_995a9959c8e7/trials/kk_phongTai_084833_2026-12-04_31061f4077e3/raw.csv)
+
+### Phương án bù để thử tiếp
+
+1. **Ưu tiên A0/A2/A3.** Rà phần cứng và thu blank cùng điều kiện. Trong benchmark, so `x − b`, `x/b − 1` và `ln(x/b)` trên kênh dương. Thử riêng một nhánh V5 bỏ mức nền tuyệt đối khỏi đầu vào MLP. Fit scaler chỉ trên tập train của từng lần chia ngày hoặc phiên. Chấm riêng lượt cùng giai đoạn và lượt đối chiếu qua mốc 25/11.
+2. **Với BME gas, thử đổi mốc trước khi thêm bù dốc.** Giữ công thức `ln(R_exp/b)`. So trung vị cuối BASELINE với trung vị cửa sổ sát exposure. Chỉ dùng cửa sổ sát exposure khi có đủ điểm hợp lệ, cùng đường khí và xác nhận mẫu chưa ảnh hưởng cửa sổ đó. Nếu mốc mới không đạt, giữ mốc BASELINE và ghi cờ QC. Chỉ fit bù RH trên blank cùng profile, sau đó kiểm tra trên blank của phiên giữ riêng.
+3. **Bù dốc khi xu hướng còn tiếp diễn.** Ước lượng Theil–Sen từ đoạn nền sạch, kiểm tra xu hướng ở hai cửa sổ liên tiếp và giới hạn mức ngoại suy theo blank. Chấm mức tín hiệu dư trên blank, độ giữ đáp ứng mẫu, Top-1 khác phiên và tỷ lệ nhầm cặp. Dùng V5 hiện tại làm đối chứng. [Tiền xử lý V5](models_v5/preprocessing.py)
+
+Khảo sát chỉ đọc dữ liệu và đo độ lệch. Các phương án bù chưa được triển khai hoặc chấm hiệu quả.
 
 ## Quy trình hệ thống và khảo sát tháng 11
 
