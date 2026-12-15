@@ -229,3 +229,106 @@ Mỗi file dưới đây nhận `--query` và `--gallery`, xử lý raw bằng t
 | [Fixed Z + BME](models/ensemble/gallery_fixed_bme/fixed_z_bme.pt) | [preprocess_fixed_z_bme.py](models/ensemble/gallery_fixed_bme/preprocess_fixed_z_bme.py) |
 
 Chạy từ gốc dự án bằng `python -m`, ví dụ `python -m models.ensemble.learned_fusion.preprocess_dms --query <thư_mục_query> --gallery <lượt_đăng_ký_1> <lượt_đăng_ký_2>`. Xem [lệnh PowerShell dùng mẫu đã lưu ngày 4/12](KIEN_TRUC_GALLERY_Z_VA_FIXED_Z_BME.md#7-chạy-trên-mẫu-mới-và-chạy-lại-benchmark).
+## 9. Open-set trên dữ liệu ngày 1–4/12
+
+Đã triển khai lớp xác minh offline cho Gallery Z + BME và Fixed Z + BME. Tầng xếp hạng đề xuất một UUID như trước. Tầng xác minh lấy điểm **Fixed Z 8/66/26 trước khi BME nâng hạng**, gom theo danh tính bằng max, rồi lấy điểm của người được đề xuất trừ điểm của người khác mạnh nhất. Nếu điểm tốt nhất toàn kho thấp hơn ngưỡng thì trả `UNKNOWN`. Nếu còn bằng chứng trong kho nhưng đề xuất hiện tại thiếu điểm, thiếu margin hoặc hòa ở hạng đầu thì trả `UNCERTAIN`. Chỉ `KNOWN` mới gán danh tính.
+
+Mỗi vòng giữ riêng một ngày. Các lượt của ngày và phiên giữ riêng không tham gia gallery hiệu chuẩn. Để mô phỏng người lạ, bỏ toàn bộ mẫu cùng danh tính với query rồi chạy lại xếp hạng trên gallery còn lại. Có **11 lượt người quen và 11 lượt người lạ mô phỏng trên cùng 11 query** đủ điều kiện. Ngày 4/12 không có lượt người quen hợp lệ theo giao thức khác phiên này. Bốn lượt xác minh với gallery đăng ký ngày 4/12 được chấm **riêng** bằng ngưỡng hiệu chuẩn từ 1–3/12. Checkpoint và tiền xử lý nền được giữ nguyên. Hai pipeline đã từng dùng tháng 12 để chọn cấu hình, nên đánh giá hiện tại vẫn thuộc phạm vi khảo sát.
+
+### Kết quả đã chạy
+
+| Phương án | Gallery xác nhận đúng người quen | Fixed xác nhận đúng người quen | Gán nhầm người lạ mô phỏng của mỗi bản |
+| --- | ---: | ---: | ---: |
+| Forced Top-1 | 7/11 | 8/11 | 11/11 |
+| Chỉ ngưỡng điểm, mục tiêu FPIR calibration 10% | 0/11 | 0/11 | 1/11 |
+| Điểm + margin, mục tiêu 10% | 0/11 | 0/11 | 1/11 |
+| Điểm + margin, mục tiêu 25% | 1/11 | 1/11 | 1/11 |
+| Điểm + margin, mục tiêu 50% | 2/11 | 2/11 | 1/11 |
+
+Mức 10%, 25% và 50% là ràng buộc **khảo sát trên từng tập hiệu chuẩn**, còn cột cuối là lỗi trên phần giữ riêng. Với điểm + margin tại mốc thử 10%, mỗi model trả `UNKNOWN` cho 9/11 lượt người lạ mô phỏng, `UNCERTAIN` cho 1/11 và gán nhầm 1/11. Ca gán nhầm là Tài `72e8f501` khi bỏ Tài khỏi kho. Huy đứng đầu với điểm Fixed Z khoảng **2,00** và margin **0,33**. Khi giữ Tài trong kho, BME đề xuất đúng Tài ở lượt này, nhưng điểm trước BME của Tài chỉ khoảng **1,39**, thấp hơn Huy. Đây là ví dụ cụ thể cho thấy điểm tuyệt đối và margin trên thang Fixed Z hiện tại có thể cùng ủng hộ một danh tính sai.
+
+Ở phép xác minh riêng 4/12, forced Top-1 đúng 4/4 với cả hai pipeline. Sau khi áp ngưỡng hiệu chuẩn theo mốc thử 10%, cả hai xác nhận đúng **0/4 người quen** và gán nhầm **0/4 người lạ mô phỏng**. Kết quả hiện tại chưa đủ để chọn ngưỡng vận hành. Tầng web chưa dùng kết quả thử này.
+
+- [Code quyết định](robonose_s3/open_set.py) · [Code benchmark](scripts/benchmark_open_set.py) · [Kết quả theo ngày và UUID](runtime/ensemble/open_set_december/results.json) · [So mốc 25%](runtime/ensemble/open_set_december/results_025.json) · [So mốc 50%](runtime/ensemble/open_set_december/results_05.json).
+- Đã chạy bốn bài unittest cho margin khác danh tính, BME không mượn điểm của đối thủ, ngưỡng tuyệt đối và hòa điểm.
+
+~~~powershell
+& 'D:/PBL6/.venv/Scripts/python.exe' -B -m scripts.benchmark_open_set
+& 'D:/PBL6/.venv/Scripts/python.exe' -B -m unittest discover -s tests -p test_open_set.py -v
+~~~
+
+### Đối chứng nhiều mẫu đăng ký và logistic verifier
+
+Giữ nguyên ứng viên do hai pipeline BME đề xuất. Thử thay cách tính bằng chứng bằng **trung bình hai điểm Fixed Z trước BME cao nhất của mỗi người**. Người chỉ có một mẫu dùng điểm mẫu đó. Bản thứ hai dùng logistic với **ba điểm gốc tốt nhất theo danh tính và ba signed margin theo model**. Logistic fit trên **94 lượt tìm kiếm tạo từ archive tháng 11** gồm cả người quen và người lạ mô phỏng, với mỗi query có tổng trọng số như nhau. Giữ cùng cách chia ngày tháng 12 để chọn ngưỡng. Đầu ra logistic dùng logit làm điểm xác minh.
+
+| Mốc FPIR khi chọn ngưỡng | Bằng chứng | Đúng người quen | Nhận nhầm người lạ mô phỏng |
+| --- | --- | ---: | ---: |
+| 10% | Max Fixed Z + margin | 0/11 | 1/11 |
+| 10% | Trung bình Top-2 + margin | 0/11 | 1/11 |
+| 10% | Logistic 6 biến + margin | 0/11 | 1/11 |
+| 25% | Max Fixed Z + margin | 1/11 | 1/11 |
+| 25% | Trung bình Top-2 hoặc logistic + margin | 0/11 | 1/11 |
+
+Hai pipeline có cùng số lượt trong bảng. Hai cách mới chưa cải thiện so với lấy max trên cohort này. Đã chạy **5 bài kiểm thử**, gồm đối chứng Top-2 và signed margin. [Code đối chứng](scripts/benchmark_open_set_alternatives.py) · [JSON mốc 10%](runtime/ensemble/open_set_december/alternatives.json) · [JSON mốc 25%](runtime/ensemble/open_set_december/alternatives_025.json).
+
+### Mở rộng nguồn bằng chứng ở bước xác minh
+
+Giữ nguyên bước xếp hạng BME và thử điểm đơn từng model, CNN nền sát EXPOSURE, trung vị điểm CNN ghép chéo, số phiếu theo danh tính, các biến thể Features36 bỏ hoặc giảm trọng số kênh, và các phép kiểm tra kết hợp. Một đối chứng riêng cho phép Features36 bỏ A1 tự chọn lại người. Mỗi biến thể chọn ngưỡng trên đúng phần calibration đã dùng trước đây.
+
+| Xác minh đề xuất của Fixed Z + BME, mốc calibration 25% | Nhận đúng người quen | Người quen gán sai tên | Người lạ mô phỏng gán nhầm |
+| --- | ---: | ---: | ---: |
+| Max Fixed Z + margin | 1/11 | 0/11 | 1/11 |
+| Features36 bỏ A1 | **4/11** | 0/11 | 1/11 |
+| Features36 bỏ A1 và yêu cầu CNN nền sát pha đồng thuận theo điểm giữa các danh tính | 2/11 | 0/11 | **0/11** |
+| Features36 bỏ A1 tự chọn lại người | 0/11 | 0/11 | 1/11 |
+
+Features36 bỏ A1 tăng lên **3/11** đúng ở mốc 10%, so với **0/11** của Fixed Z, và cùng nhận nhầm **1/11**. Mốc 50% giữ **4/11** và **1/11** với bản bỏ A1. Ở bài gallery đăng ký cùng phiên ngày 4/12 và mốc calibration 25%, bản bỏ A1 xác nhận đúng **2/4** nhưng nhận nhầm **2/4** người lạ mô phỏng. Bản thêm đồng thuận CNN cho **0/4** và **0/4** ở bài phụ này. Đây là các ứng viên khảo sát theo mức đánh đổi, cần kiểm tra trên người lạ thật và phiên mới trước khi chọn chế độ vận hành. [Kết quả mở rộng mốc 10%](runtime/ensemble/open_set_december/extended_01.json) · [Kết quả mở rộng mốc 25%](runtime/ensemble/open_set_december/extended_025.json).
+
+## 10. Bán kính theo người, khoảng cách bền vững và các đối chứng AMEV
+
+Đã chạy lại **18 phương pháp cũ** với từng model tự đề xuất ứng viên bằng điểm gốc của nó. Năm model là Gallery Z + BME, Fixed Z + BME, V3, V4 và Features36. Tập 1–4/12 dùng giao thức giữ riêng từng ngày ở mục 9. Mỗi ô dưới đây ghi **số lượt nhận đúng người quen · số lượt gán tên cho người lạ mô phỏng**, mẫu số mỗi vế là 11. Các bảng dùng mốc FPIR **25% trên phần chọn ngưỡng**, rồi ghi kết quả thực tế của tập giữ riêng.
+
+### Bổ sung kết quả các phương pháp cũ
+
+| Xác minh | Gallery Z | Fixed Z | V3 | V4 | Features36 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Forced Top-1 | 7 · 11 | 8 · 11 | 1 · 11 | 6 · 11 | 6 · 11 |
+| Điểm Fixed Z + margin | 1 · 1 | 1 · 1 | 0 · 1 | 1 · 1 | 2 · 0 |
+| Điểm Features36 + margin | 1 · 0 | 1 · 0 | 0 · 0 | 3 · 0 | 0 · 1 |
+| Features36 bỏ A1 + margin | 3 · 1 | 4 · 1 | 0 · 1 | 2 · 1 | 3 · 4 |
+| Features36 bỏ A1 + đồng thuận CNN sát exposure | 2 · 0 | 2 · 0 | 0 · 0 | 0 · 0 | 2 · 1 |
+
+Đủ 18 phương pháp, từng fold và từng UUID nằm trong JSON theo ba mốc. [Mốc 10%](runtime/ensemble/open_set_december/full_fpir_0.1.json) · [Mốc 25%](runtime/ensemble/open_set_december/full_fpir_0.25.json) · [Mốc 50%](runtime/ensemble/open_set_december/full_fpir_0.5.json)
+
+### Cách triển khai đề xuất mới
+
+1. **Bằng chứng biên độ:** tính phần bình phương khoảng cách của sáu kênh Features36. Với capped, giới hạn từng kênh ở phân vị 90% của đóng góp cùng người khác ngày và khác phiên trong archive. Với Huber, phạt sai lệch nhỏ theo bình phương và tăng tuyến tính sau ngưỡng. Trọng số động tính từ độ nhiễu và độ trôi baseline của cả hai lượt, độc lập với danh tính ứng viên.
+2. **Bán kính theo người:** lấy khoảng cách Euclid và chia cho bán kính kết hợp giữa trung vị toàn archive và độ lệch của các cặp phiên khác nhau trong gallery của riêng người đó. Hệ số làm co về bán kính chung tương đương bốn cặp phiên. Khi gallery chỉ có một phiên thì dùng bán kính chung. Thêm rào tuyệt đối bằng cách dùng `max(d / r_i, d / (1,5 × r_global))` làm tỷ lệ khoảng cách.
+3. **Hình dạng và tỷ lệ:** gộp 120 điểm vào 30 đoạn, mỗi đoạn bốn điểm. So Pearson, Pearson của sai phân và DTW có băng ba đoạn. Bản tỷ lệ cân từng kênh theo archive rồi chuẩn hóa từng nhóm thống kê theo tổng trị tuyệt đối trên sáu kênh. Thử riêng Pearson, và thử thêm phối hợp 70% bằng chứng biên độ bỏ A1 với 30% Pearson sau khi cân bằng thang cố định từ archive.
+4. **Mô hình học:** LLR Gaussian đường chéo có regularization trên ba điểm gồm Features36 bỏ A1, CNN gần pha và Pearson. Siamese đóng băng ResCNN64, ghép trị tuyệt đối hiệu và tích của hai embedding 64 chiều, rồi fit head 128 → 16 → 1. Cả hai dùng **290 cặp dương có hướng và 204 hard negatives từ archive tháng 11**. Đây là số cặp, có nhiều cặp dùng chung lượt đo. Tháng 12 dùng giữ ngày và chọn ngưỡng như các phương pháp khác.
+5. **Phối hợp bằng chứng:** soft CNN dùng điểm Features36 bỏ A1, điểm tuyệt đối CNN và signed margin CNN. AMEV thử phối hợp trước bốn nguồn capped, adaptive, Pearson và CNN. Đối chứng **radius+capped** phối hợp hai tỷ lệ khoảng cách bằng trọng số đều. Cả ba giữ danh tính do model đầu luồng đề xuất.
+
+### Kết quả các hướng mới
+
+| Xác minh | Gallery Z | Fixed Z | V3 | V4 | Features36 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Capped distance | 2 · 0 | 2 · 0 | 0 · 0 | **3 · 0** | 0 · 1 |
+| Huber distance | 1 · 0 | 1 · 0 | 0 · 0 | **3 · 0** | 0 · 1 |
+| Trọng số cảm biến động | 3 · 2 | 3 · 2 | 0 · 1 | 1 · 0 | 2 · 4 |
+| Bán kính theo người | **4 · 1** | **4 · 1** | 0 · 1 | **3 · 0** | 0 · 1 |
+| Pearson | 0 · 4 | 0 · 4 | 0 · 1 | 0 · 1 | 0 · 3 |
+| Pearson sai phân | 0 · 0 | 0 · 0 | 0 · 3 | 0 · 1 | 0 · 0 |
+| DTW giới hạn | 0 · 4 | 1 · 4 | 0 · 1 | 0 · 1 | 0 · 4 |
+| Tỷ lệ đáp ứng | 0 · 2 | 0 · 2 | 0 · 1 | 0 · 1 | 0 · 2 |
+| LLR | 0 · 0 | 0 · 0 | 0 · 0 | 0 · 0 | 0 · 0 |
+| Soft CNN | 1 · 2 | 1 · 2 | 0 · 2 | 0 · 0 | 1 · 0 |
+| AMEV phối hợp | 2 · 4 | 2 · 4 | 0 · 1 | 0 · 1 | 1 · 2 |
+| Siamese head | 0 · 0 | 0 · 0 | 0 · 0 | 0 · 0 | 0 · 1 |
+| Pearson + biên độ bỏ A1 | 1 · 4 | 2 · 4 | 0 · 1 | 0 · 1 | 1 · 3 |
+| Bán kính + capped | 2 · 0 | 2 · 0 | 0 · 0 | **3 · 0** | 0 · 1 |
+
+**Ở mốc hiệu chuẩn 10%**, bán kính đạt 4 đúng và 1 gán nhầm trên cả Gallery và Fixed, so với 2 và 3 lượt đúng của baseline bỏ A1. **Ở mốc 25%**, radius giữ mức 4 · 1 của Fixed với hai lượt Toàn bổ sung `6eb8bd81` và `a7913a9a`, đổi lại loại `1c4ca369` và `72e8f501`. V4 + capped đạt 3 · 0 ở cả ba mốc, bằng kết quả tốt của V4 + điểm Features36 gốc ở mốc 25%. Trên bài đăng ký cùng phiên ngày 4/12, V4 + capped nhận đúng **1/4**, gán nhầm **0/4**. Radius trên hai ensemble cho **0/4** ở cả hai nhóm. Do chỉ có 11 ca mô phỏng, 0 ca gán nhầm quan sát được chưa xác định mức rủi ro vận hành.
+
+Hình dạng tự nó cho nhiều ca sai ở Pearson và DTW. Kết quả phù hợp với khả năng nhiều người có hình dạng phản ứng gần nhau, dù cần dữ liệu mới để tách nguyên nhân. Trọng số động phụ thuộc nhiễu và độ trôi baseline có thể giảm ảnh hưởng của kênh bất ổn, nhưng vẫn làm tăng số ca gán nhầm ở hai ensemble trong phép thử này. LLR và Siamese không xác nhận đúng lượt nào ở các mốc đã thử. Kết quả không hỗ trợ bật chúng trên web.
+
+Đã chạy **8 bài kiểm thử**, gồm năm model chọn ứng viên đúng cột điểm, thống kê Top-2, bất biến affine của Pearson và DTW không dịch. [Code thử nghiệm](scripts/benchmark_open_set_amev.py) · [AMEV mốc 10%](runtime/ensemble/open_set_december/amev_fpir_0.1.json) · [AMEV mốc 25% và từng UUID](runtime/ensemble/open_set_december/amev_fpir_0.25.json) · [AMEV mốc 50%](runtime/ensemble/open_set_december/amev_fpir_0.5.json).

@@ -59,6 +59,7 @@ class FusionInputs:
         self.fronts = [response(exposure, base, levels[anchor], mode) for anchor, mode in FRONTS]
         logged = base.copy()
         logged[:, GAS_INDEX] = np.log(logged[:, GAS_INDEX])
+        self.baseline = logged
         gas = np.maximum(logged[:, GAS_INDEX].std(axis=-1), .001)
         self.shift = np.abs(np.log(levels["pre30"][:, GAS_INDEX, 0] /
                                    levels["median60"][:, GAS_INDEX, 0])) / gas
