@@ -1,0 +1,71 @@
+{
+  "schema": "robonose.coffee.bundle.v1",
+  "default": "fixed_m1",
+  "models": {
+    "fixed_m1": {
+      "version": "coffee-fixed-m1-v1",
+      "description": "Frozen M1: A1-A3 plus three log-ratio BME features",
+      "artifact": "_engine/coffee/fixed_model.json"
+    },
+    "legacy_v1": {
+      "version": "logistic_regression_v1",
+      "description": "Historical logistic: A1 and BME",
+      "artifact": "_engine/robonose_s3/coffee_detection/model.json"
+    },
+    "legacy_v2": {
+      "version": "logistic_sensor_selection_v2",
+      "description": "Legacy API default: logistic A1-A3",
+      "artifact": "_engine/robonose_s3/coffee_detection/model_sensor_v2.json"
+    },
+    "logistic": {
+      "version": "coffee_ml_logistic",
+      "description": "Dashboard logistic A1-A3",
+      "artifact": "_engine/robonose_s3/coffee_detection/ml_logistic.json"
+    },
+    "random_forest": {
+      "version": "coffee_ml_random_forest",
+      "description": "Dashboard Random Forest A1-A3",
+      "artifact": "_engine/robonose_s3/coffee_detection/ml_random_forest.json"
+    },
+    "svm": {
+      "version": "coffee_ml_svm",
+      "description": "Dashboard SVM RBF A1-A3",
+      "artifact": "_engine/robonose_s3/coffee_detection/ml_svm.json"
+    },
+    "smoothed_v3": {
+      "version": "coffee_logistic_v3_light3",
+      "description": "V3 logistic with phase-local light smoothing",
+      "artifact": "_engine/models_v3/coffee_model.json"
+    },
+    "fusion_v4": {
+      "version": "coffee_v4_later_models",
+      "description": "V4 weighted fusion of logistic branches",
+      "artifact": "_engine/models_v4/coffee_ensemble.json"
+    }
+  },
+  "sha256": {
+    "README.md": "2821595c41dccb229fffac7b38076227161963a6172625c5d0b480ed63de7cd4",
+    "predict.py": "6036b29f3bf84a3855c4e01e355efc3b31488ffbe1342e281b7816bd2b2737ce",
+    "_engine/coffee/__init__.py": "4e529ad22c772ae64f0b3f819c78f7fe68beed18a2c85f2e218e410349a9df1b",
+    "_engine/coffee/features.py": "d3418fd25e0d8e3715e07d044be5fa9a84794d6a18f5ec06210618325bee6dc1",
+    "_engine/coffee/predict.py": "13c057bcab08fb075e014ed72d2b1d405ca6ca4587fdadd4f0698080225bcb1e",
+    "_engine/robonose_s3/__init__.py": "b9d515a250fb74c63d181c45b2f54ed9995e0c13a54a6701d93ac4988d8de791",
+    "_engine/robonose_s3/config.py": "78fef96fbe1a23fd1a19b96dfd1f16ed546e5cc4ef6235dd9514464ab928b081",
+    "_engine/robonose_s3/schema.py": "fb7f739e969cc833b126d397be38b4afc16da489b0100d71082e0ec9c37b9bd4",
+    "_engine/robonose_s3/coffee_detection/__init__.py": "8b0ad6dc88ca10a877ec8adb1a99671ebdb81c0e8ce26f51b599d53540c0eef5",
+    "_engine/robonose_s3/coffee_detection/ml.py": "575306e392b848908934dc7c9a598c8bc4766cf30baddf8d89230546c352afb4",
+    "_engine/models_v3/__init__.py": "1a0979f2d51906b1a25b700db6ee553ec777abe9e6e63026853ccc12df637386",
+    "_engine/models_v3/coffee.py": "217bac2002eb731e76ddc3fe59764e138eced650fa397ef8a5490a67a6dbbaaf",
+    "_engine/models_v3/smoothing.py": "e3dbbb3acfbb6b59c278a4e348d92b9dc2bb76229a15b3a4f5a0cb239cd5aea8",
+    "_engine/models_v4/__init__.py": "8e168900e9e7d719b23d9dbd5f602093b05f6096fdd2f1d4da825856971b3c82",
+    "_engine/models_v4/coffee.py": "cec1b712cbb2f97fc40e977ed773cc5b8c459769facebe11665e210e47821929",
+    "_engine/coffee/fixed_model.json": "e3be200d4354f53234868a681b590b7af3891af102ecede3709a79a15fc149e5",
+    "_engine/robonose_s3/coffee_detection/model.json": "b79e98153416a33ca6749a78b6a3a78a6661c8637969740b1caae1fb69546617",
+    "_engine/robonose_s3/coffee_detection/model_sensor_v2.json": "0c52f69fa656005af98120dc08422a68569fb366cbc2ccd29992c8b35efeedc9",
+    "_engine/robonose_s3/coffee_detection/ml_logistic.json": "4f2e79c82db693c060f6707c4c53dc17ae5e06aa35b5aec212d6036ad6607bb4",
+    "_engine/robonose_s3/coffee_detection/ml_random_forest.json": "b99f9aaa30d1a35c2ba135a5cd73771138c567ff727c5d495d4f5ef580a0617d",
+    "_engine/robonose_s3/coffee_detection/ml_svm.json": "92c5fbbc0a6f3ffc66a82d9dd8b2b9e31bb6150904d4b21a9005a9dcbb3439c5",
+    "_engine/models_v3/coffee_model.json": "f94c226956717a6ea4f2c307e5696b69c064cf77eca15b90f9f207976b6cc4df",
+    "_engine/models_v4/coffee_ensemble.json": "a30161a5328411214f4b332914f459f40204dd9d263857b39063f1873a80d8c2"
+  }
+}

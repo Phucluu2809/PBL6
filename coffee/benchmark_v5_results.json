@@ -1,0 +1,1404 @@
+{
+  "manifest_sha256": "e7572a9b78da8258994a8e8007478767d086cc96c090977a48c49d1baded20a4",
+  "guard_min_snr": 6.0,
+  "day": {
+    "metrics": {
+      "v4": {
+        "n": 90,
+        "tp": 10,
+        "fn": 3,
+        "fp_air": 0,
+        "fp_proxy": 1,
+        "tn": 76,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 3,
+        "tn": 74,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "mean": {
+        "n": 90,
+        "tp": 10,
+        "fn": 3,
+        "fp_air": 0,
+        "fp_proxy": 2,
+        "tn": 75,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "either": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 3,
+        "tn": 74,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5_review": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 3,
+        "tn": 64,
+        "uncertain_positive": 0,
+        "uncertain_negative": 10,
+        "uncertain_unlabeled": 0,
+        "coverage": 0.8888888888888888
+      }
+    },
+    "trials": {
+      "ade1a38e-4114-4206-bd1f-ebd9cf65cbf6": {
+        "group": "person_proxy",
+        "v4_logit": -0.9499666480390674,
+        "v5_logit": -1.2653468809877895,
+        "v5_review_decision": 0
+      },
+      "f37741eb-1c65-4263-acf1-c9a4caf3ffad": {
+        "group": "person_proxy",
+        "v4_logit": -0.27578541336179296,
+        "v5_logit": -0.5748457830817418,
+        "v5_review_decision": -1
+      },
+      "1c580a4f-8c76-424b-ace1-552138ee4dc9": {
+        "group": "person_proxy",
+        "v4_logit": -0.910156094989443,
+        "v5_logit": -0.38254633287325035,
+        "v5_review_decision": 0
+      },
+      "f6549288-a8d3-4117-8cc3-9b8b6b77dd2d": {
+        "group": "air",
+        "v4_logit": -1.3584508886448867,
+        "v5_logit": -1.3695520970177455,
+        "v5_review_decision": 0
+      },
+      "e88b267e-9344-4c50-bd54-bbe07404e661": {
+        "group": "air",
+        "v4_logit": -1.2135470270670137,
+        "v5_logit": -1.232779405387793,
+        "v5_review_decision": 0
+      },
+      "dbca60cd-793a-47a8-9e6a-c999e5d0b933": {
+        "group": "person_proxy",
+        "v4_logit": -1.5110225516827467,
+        "v5_logit": -1.284752340735455,
+        "v5_review_decision": 0
+      },
+      "2c4cf4d2-cb0e-40e3-be2b-c8ae6213f9f3": {
+        "group": "person_proxy",
+        "v4_logit": -0.384072289870742,
+        "v5_logit": 0.36656427499533895,
+        "v5_review_decision": 1
+      },
+      "62f68654-454a-472e-bbdc-9e96e0069348": {
+        "group": "air",
+        "v4_logit": -0.9558141677987726,
+        "v5_logit": -1.0920907507429594,
+        "v5_review_decision": 0
+      },
+      "656c7794-a42e-4f9c-a10c-2d1d71288e60": {
+        "group": "air",
+        "v4_logit": -1.0955056225134385,
+        "v5_logit": -0.8536895020116197,
+        "v5_review_decision": 0
+      },
+      "b75789c9-eb5e-4c30-a8bf-1ff0e2219c84": {
+        "group": "air",
+        "v4_logit": -0.6967214245940021,
+        "v5_logit": -0.709425643969152,
+        "v5_review_decision": 0
+      },
+      "a3d739c7-960d-48bd-a85a-0bb06a87355c": {
+        "group": "person_proxy",
+        "v4_logit": -1.2486352547612647,
+        "v5_logit": -0.2002131307917352,
+        "v5_review_decision": -1
+      },
+      "e20df718-0e45-49c3-860d-3003b301061c": {
+        "group": "person_proxy",
+        "v4_logit": -1.6877139564426242,
+        "v5_logit": -0.17534115944747153,
+        "v5_review_decision": -1
+      },
+      "298a9dd9-3c01-48ae-a460-431f38be780e": {
+        "group": "air",
+        "v4_logit": -1.2287537246190552,
+        "v5_logit": -1.1889341238303541,
+        "v5_review_decision": 0
+      },
+      "1070222e-c9c1-4c07-8d33-b01f8bc22590": {
+        "group": "air",
+        "v4_logit": -1.1609502374756127,
+        "v5_logit": -1.0050152739269893,
+        "v5_review_decision": 0
+      },
+      "6209dffd-c68b-4835-8efc-3c651dd4c5b5": {
+        "group": "person_proxy",
+        "v4_logit": -0.04665735866652332,
+        "v5_logit": 0.6744171915661398,
+        "v5_review_decision": 1
+      },
+      "4958f2dd-190a-4132-b866-2145b3cf85e1": {
+        "group": "person_proxy",
+        "v4_logit": -2.4741218841949157,
+        "v5_logit": -0.9672579384917128,
+        "v5_review_decision": 0
+      },
+      "6660d4a2-70df-4ffe-aa9f-328388b6c5e8": {
+        "group": "coffee",
+        "v4_logit": 10.874348513367579,
+        "v5_logit": 7.897261493376815,
+        "v5_review_decision": 1
+      },
+      "8ab84c34-5c11-4ff5-a1b0-eeb9c321de54": {
+        "group": "coffee",
+        "v4_logit": 3.9447357474831946,
+        "v5_logit": 3.1487716530265684,
+        "v5_review_decision": 1
+      },
+      "9d7d07d4-4c94-4951-8c0b-bd0a3ff751ed": {
+        "group": "coffee",
+        "v4_logit": 6.5369010491504795,
+        "v5_logit": 4.582252405902036,
+        "v5_review_decision": 1
+      },
+      "b2be8095-9fce-45cf-9d00-1706bc4b79b5": {
+        "group": "coffee",
+        "v4_logit": 1.3309656247053954,
+        "v5_logit": 1.3129439108698158,
+        "v5_review_decision": 1
+      },
+      "ed319df2-db69-4b3c-bf46-7e808424c97d": {
+        "group": "coffee",
+        "v4_logit": 6.000895121366797,
+        "v5_logit": 5.022610481492002,
+        "v5_review_decision": 1
+      },
+      "ac2cf6e1-479a-417b-98d2-362e234904c0": {
+        "group": "person_coffee",
+        "v4_logit": 0.9732496554309991,
+        "v5_logit": 1.0421409281656393,
+        "v5_review_decision": 1
+      },
+      "06693edc-cae9-4f2a-ae98-1d32dc5377cc": {
+        "group": "air",
+        "v4_logit": -0.6095825065140504,
+        "v5_logit": -1.1668436368004116,
+        "v5_review_decision": 0
+      },
+      "fe95129a-c19f-46d1-938a-b4daaa65500f": {
+        "group": "person_proxy",
+        "v4_logit": -0.5976564487908556,
+        "v5_logit": -0.778618848876182,
+        "v5_review_decision": 0
+      },
+      "130e8cee-ddf7-4964-abd2-1a1cce0d0a06": {
+        "group": "person_proxy",
+        "v4_logit": -0.8969214701210455,
+        "v5_logit": -0.7759361657512169,
+        "v5_review_decision": 0
+      },
+      "36c75863-409a-4977-9c68-8ff65b14ca76": {
+        "group": "person_proxy",
+        "v4_logit": -0.9013425471960793,
+        "v5_logit": -0.6148815685059668,
+        "v5_review_decision": 0
+      },
+      "2e3f3d7e-db9a-4016-8274-9671e34aba8e": {
+        "group": "person_proxy",
+        "v4_logit": -1.04009613811328,
+        "v5_logit": -1.3832666246556307,
+        "v5_review_decision": 0
+      },
+      "f5a4e2a8-debf-4fc4-8887-67fa6dafeeb2": {
+        "group": "person_proxy",
+        "v4_logit": -0.9382495888513519,
+        "v5_logit": -0.7164979442330254,
+        "v5_review_decision": 0
+      },
+      "14b38d5f-1756-4e27-8058-591b6378041c": {
+        "group": "person_proxy",
+        "v4_logit": -1.6007899719308063,
+        "v5_logit": -1.9679451057828734,
+        "v5_review_decision": 0
+      },
+      "1a04df16-95bb-4647-a3eb-9f8fa69696ab": {
+        "group": "person_proxy",
+        "v4_logit": -1.3004310128190073,
+        "v5_logit": -1.0098708786217674,
+        "v5_review_decision": 0
+      },
+      "5781753a-8243-43cf-9b70-fc86ce314db6": {
+        "group": "person_proxy",
+        "v4_logit": -0.5984155005946055,
+        "v5_logit": -0.8725799758681783,
+        "v5_review_decision": 0
+      },
+      "386a4b74-b699-475f-99c7-fccdb0022fbb": {
+        "group": "person_proxy",
+        "v4_logit": -0.9496359067729045,
+        "v5_logit": -0.4838208568194879,
+        "v5_review_decision": 0
+      },
+      "2e476d97-243e-4238-b50a-afd0d08140d2": {
+        "group": "person_proxy",
+        "v4_logit": -1.5368990149710295,
+        "v5_logit": -0.8982872104124113,
+        "v5_review_decision": 0
+      },
+      "9af806bd-cbaf-4433-b28d-c899e372d061": {
+        "group": "person_proxy",
+        "v4_logit": -2.1311634363468586,
+        "v5_logit": -1.606644928991177,
+        "v5_review_decision": 0
+      },
+      "ee9b8c11-a7d6-4de8-b921-21ebf5b6f209": {
+        "group": "air",
+        "v4_logit": -1.848208502427239,
+        "v5_logit": -1.315898327337132,
+        "v5_review_decision": 0
+      },
+      "61dd06d0-1b95-471e-87ee-dc92111f4203": {
+        "group": "person_proxy",
+        "v4_logit": -1.2238233244367782,
+        "v5_logit": -0.7472139942841695,
+        "v5_review_decision": 0
+      },
+      "976f08b4-5254-48bd-8eb2-e0860eef88ae": {
+        "group": "person_proxy",
+        "v4_logit": -0.6411832656558221,
+        "v5_logit": -0.7161309316658433,
+        "v5_review_decision": 0
+      },
+      "4d7bd16b-c290-497d-9d57-26798c315fce": {
+        "group": "person_proxy",
+        "v4_logit": -1.536153541734048,
+        "v5_logit": -1.342033487589948,
+        "v5_review_decision": 0
+      },
+      "a8a0257e-42de-4586-bd48-c5336e39d89c": {
+        "group": "person_proxy",
+        "v4_logit": -1.756864990336596,
+        "v5_logit": -1.1038972999813825,
+        "v5_review_decision": 0
+      },
+      "50652fcd-9757-4da6-aa35-a8d5630291da": {
+        "group": "person_proxy",
+        "v4_logit": -2.180356219012095,
+        "v5_logit": -2.110689943180354,
+        "v5_review_decision": 0
+      },
+      "8e380a7e-749f-445b-a5a2-057e91941b6b": {
+        "group": "person_proxy",
+        "v4_logit": -1.915624867797613,
+        "v5_logit": -1.5618327729453365,
+        "v5_review_decision": 0
+      },
+      "b0024797-130c-44a8-a82b-1735ea7894ae": {
+        "group": "person_proxy",
+        "v4_logit": -1.8755368121911649,
+        "v5_logit": -1.655764827674238,
+        "v5_review_decision": 0
+      },
+      "0d415c2a-f6e2-410e-9243-5df53e2690a0": {
+        "group": "person_proxy",
+        "v4_logit": -2.425487424753973,
+        "v5_logit": -1.9712400454244365,
+        "v5_review_decision": 0
+      },
+      "619aa027-ec47-4c3d-a75f-391461a941f9": {
+        "group": "person_coffee",
+        "v4_logit": -1.5944894138814405,
+        "v5_logit": -1.3417432669331815,
+        "v5_review_decision": 0
+      },
+      "a0a71a45-f7da-47e2-a3a2-3998ab5c4141": {
+        "group": "coffee",
+        "v4_logit": -1.3839885703664976,
+        "v5_logit": -1.6359127119947892,
+        "v5_review_decision": 0
+      },
+      "265a41c2-bc88-46ec-8dd3-97500d67881b": {
+        "group": "coffee",
+        "v4_logit": 0.43723792689285623,
+        "v5_logit": 0.050793789431425096,
+        "v5_review_decision": 1
+      },
+      "92fe16cf-4077-4e42-8aee-2cb42648cdae": {
+        "group": "person_proxy",
+        "v4_logit": -0.7696733553195568,
+        "v5_logit": -0.31027996689943416,
+        "v5_review_decision": -1
+      },
+      "87f1f870-e847-4098-9914-2f1ec0b5b1af": {
+        "group": "person_proxy",
+        "v4_logit": -0.5627771749092602,
+        "v5_logit": -0.6475741108074644,
+        "v5_review_decision": 0
+      },
+      "6f528f4d-a0b7-49e0-bd72-6fda3c735075": {
+        "group": "person_proxy",
+        "v4_logit": -1.0295259783771755,
+        "v5_logit": -0.8470864179994951,
+        "v5_review_decision": -1
+      },
+      "d978a7ab-1d40-4ad0-afdd-08bb47d24e39": {
+        "group": "person_proxy",
+        "v4_logit": -1.578971458878575,
+        "v5_logit": -1.5537091540715735,
+        "v5_review_decision": 0
+      },
+      "bace2132-b785-4669-acb2-fb1f729b3cb3": {
+        "group": "person_proxy",
+        "v4_logit": -0.7851320786766205,
+        "v5_logit": -0.9713656059454543,
+        "v5_review_decision": 0
+      },
+      "d77eb735-e689-46b3-aa2f-c850249a329a": {
+        "group": "person_proxy",
+        "v4_logit": -0.8347874105605687,
+        "v5_logit": -1.2379495122201802,
+        "v5_review_decision": 0
+      },
+      "99bb8009-ab91-4770-bbd4-7215bf2521d8": {
+        "group": "person_proxy",
+        "v4_logit": -3.8659009290511857,
+        "v5_logit": -1.8498021508278053,
+        "v5_review_decision": 0
+      },
+      "629baaad-8b80-4475-a7e5-e3d4cd759745": {
+        "group": "person_proxy",
+        "v4_logit": -2.0286179914201448,
+        "v5_logit": -1.699076246749692,
+        "v5_review_decision": 0
+      },
+      "b83752c9-1aec-4c45-94bf-e438ebe1b90e": {
+        "group": "person_proxy",
+        "v4_logit": -2.0113966065965316,
+        "v5_logit": -1.6564206341005865,
+        "v5_review_decision": 0
+      },
+      "56cb403e-0162-4a03-b715-5d2951138aa4": {
+        "group": "person_proxy",
+        "v4_logit": -2.2336361979765016,
+        "v5_logit": -1.8743052430427336,
+        "v5_review_decision": 0
+      },
+      "9951c7b6-510b-4426-9e57-c40f3f951b04": {
+        "group": "person_proxy",
+        "v4_logit": -1.1300107147856924,
+        "v5_logit": -1.3085409153812013,
+        "v5_review_decision": 0
+      },
+      "b5e3358a-2043-4d6a-9cea-9636e6d24dff": {
+        "group": "person_proxy",
+        "v4_logit": -0.40748996539252524,
+        "v5_logit": -0.8088049738987233,
+        "v5_review_decision": 0
+      },
+      "896e8214-b8b7-4ccd-9242-1551acf6ae3f": {
+        "group": "person_proxy",
+        "v4_logit": -0.47917939965164397,
+        "v5_logit": -0.9434548355534873,
+        "v5_review_decision": 0
+      },
+      "baeda884-f06d-4e20-8638-449a8b5f7f8b": {
+        "group": "person_proxy",
+        "v4_logit": -2.6913829045060287,
+        "v5_logit": -1.5637944752705346,
+        "v5_review_decision": 0
+      },
+      "78514f22-723e-4f1a-ac78-a220cf9fb095": {
+        "group": "person_proxy",
+        "v4_logit": -3.0138040098583536,
+        "v5_logit": -1.7300978666022804,
+        "v5_review_decision": 0
+      },
+      "6e897d14-485c-40c9-9c3b-568fe2600c3f": {
+        "group": "person_proxy",
+        "v4_logit": -1.4043978080542987,
+        "v5_logit": -1.2543883498129662,
+        "v5_review_decision": -1
+      },
+      "52ac7fdd-ba1f-4e99-b876-77631a43174b": {
+        "group": "person_proxy",
+        "v4_logit": -1.2723903337500573,
+        "v5_logit": -1.2155902716096774,
+        "v5_review_decision": 0
+      },
+      "c8a2007b-6d38-40b1-ae00-ce9190a4f771": {
+        "group": "person_proxy",
+        "v4_logit": -0.6492585812559881,
+        "v5_logit": -1.1518989251232883,
+        "v5_review_decision": 0
+      },
+      "8b531818-86f1-4ec5-a727-736eb25ce551": {
+        "group": "person_proxy",
+        "v4_logit": -3.539816377441297,
+        "v5_logit": -2.359261672540122,
+        "v5_review_decision": 0
+      },
+      "d9586af0-c003-409e-96c0-59a04e2abb05": {
+        "group": "person_proxy",
+        "v4_logit": -0.9572670507510967,
+        "v5_logit": -1.2629480942270894,
+        "v5_review_decision": 0
+      },
+      "1757e823-8752-4413-b3f4-67a877c31b8c": {
+        "group": "coffee",
+        "v4_logit": 1.5373419227713956,
+        "v5_logit": 0.6696818038721751,
+        "v5_review_decision": 1
+      },
+      "83ad1c1b-35a8-4194-b477-697b247734ec": {
+        "group": "person_proxy",
+        "v4_logit": -2.101836602287782,
+        "v5_logit": -0.9725931799072169,
+        "v5_review_decision": 0
+      },
+      "47781bf5-5f05-4416-8332-8d0daaa6b4e6": {
+        "group": "person_proxy",
+        "v4_logit": -1.5963329830179973,
+        "v5_logit": -1.0735817943371677,
+        "v5_review_decision": 0
+      },
+      "6ad6a2c2-3577-408a-806b-25244f9cdf65": {
+        "group": "person_proxy",
+        "v4_logit": -2.3124484628487156,
+        "v5_logit": -1.2534846280986383,
+        "v5_review_decision": 0
+      },
+      "f55453d6-aaab-4914-8003-d68f72e4e928": {
+        "group": "person_proxy",
+        "v4_logit": -2.2268635515491377,
+        "v5_logit": -0.6947063782203893,
+        "v5_review_decision": -1
+      },
+      "4ed827a5-ccb2-44bb-9231-40f26cae60e2": {
+        "group": "person_proxy",
+        "v4_logit": -1.5941325147267675,
+        "v5_logit": -1.261554861524986,
+        "v5_review_decision": 0
+      },
+      "d3618888-3b39-4c74-b9fe-877b5bbc8f1a": {
+        "group": "person_proxy",
+        "v4_logit": -1.0219666814775155,
+        "v5_logit": -0.8262363968435807,
+        "v5_review_decision": 0
+      },
+      "fbe083f7-f0be-4fe4-b820-d72db452a32b": {
+        "group": "person_proxy",
+        "v4_logit": 0.9774876290380703,
+        "v5_logit": 0.4708293236014257,
+        "v5_review_decision": 1
+      },
+      "a831857e-d092-4e99-801a-44f823e5f0d2": {
+        "group": "person_coffee",
+        "v4_logit": 0.3284510191129033,
+        "v5_logit": 0.8384353211184709,
+        "v5_review_decision": 1
+      },
+      "d04e6b15-6bbf-4c05-bce3-7b57b96dba37": {
+        "group": "person_proxy",
+        "v4_logit": -1.8170218912774814,
+        "v5_logit": -1.0144491881833761,
+        "v5_review_decision": 0
+      },
+      "1088d9b9-321d-4a05-9ff1-b97fc5793bd2": {
+        "group": "person_proxy",
+        "v4_logit": -3.0278959769670255,
+        "v5_logit": -1.3137522546345752,
+        "v5_review_decision": 0
+      },
+      "d5235d9d-c50b-4db6-94fa-196f000c6102": {
+        "group": "person_proxy",
+        "v4_logit": -2.9846114666357932,
+        "v5_logit": -0.6475305726598299,
+        "v5_review_decision": -1
+      },
+      "7e174545-a7ff-463b-9bb3-0b27e3a625fc": {
+        "group": "person_proxy",
+        "v4_logit": -3.5716446737302956,
+        "v5_logit": -1.1636842924137831,
+        "v5_review_decision": 0
+      },
+      "71b6fde2-3b80-4725-aec9-0ca554ce3e90": {
+        "group": "person_coffee",
+        "v4_logit": -2.4343757443149405,
+        "v5_logit": 0.14329141691335168,
+        "v5_review_decision": 1
+      },
+      "64c2db31-077f-4bdf-94db-0b305638b727": {
+        "group": "person_coffee",
+        "v4_logit": 1.5497708147311882,
+        "v5_logit": 2.9905576363889255,
+        "v5_review_decision": 1
+      },
+      "b6a36294-9786-442b-9bd9-07e2560188c0": {
+        "group": "person_proxy",
+        "v4_logit": -3.827358827028528,
+        "v5_logit": -1.6154708768521908,
+        "v5_review_decision": 0
+      },
+      "20f8e038-1ec3-485f-8238-dc0682dd98f2": {
+        "group": "person_proxy",
+        "v4_logit": -1.3470856366347719,
+        "v5_logit": -1.358708912042431,
+        "v5_review_decision": 0
+      },
+      "c7188e5e-900f-4329-8598-950c28253383": {
+        "group": "person_proxy",
+        "v4_logit": -1.9294983859527048,
+        "v5_logit": -1.1240839043957112,
+        "v5_review_decision": 0
+      },
+      "1e82c692-3a4f-448c-83b1-812594ad5014": {
+        "group": "person_proxy",
+        "v4_logit": -0.9769694809457418,
+        "v5_logit": -1.0833285605696277,
+        "v5_review_decision": 0
+      },
+      "912b40f6-a327-485d-b79b-1a36b3f7d993": {
+        "group": "person_proxy",
+        "v4_logit": -2.024135326784412,
+        "v5_logit": -1.4447112176829262,
+        "v5_review_decision": 0
+      },
+      "d7eaa1dc-f1dc-41f6-b332-d9d1d9f38e17": {
+        "group": "person_proxy",
+        "v4_logit": -1.3607475922884993,
+        "v5_logit": -0.5584272752550349,
+        "v5_review_decision": -1
+      },
+      "533aa57e-7657-4ead-8458-152fd5265bae": {
+        "group": "person_proxy",
+        "v4_logit": -1.2626376908208443,
+        "v5_logit": -1.3383316743380804,
+        "v5_review_decision": 0
+      },
+      "e2fa1697-d43e-4120-8842-148b0138cfea": {
+        "group": "person_proxy",
+        "v4_logit": -0.9568085894181063,
+        "v5_logit": -0.41641456764580115,
+        "v5_review_decision": -1
+      },
+      "a1e3e398-66c0-4d6b-b118-1bbec6ae6fb8": {
+        "group": "person_proxy",
+        "v4_logit": -1.3884691893071537,
+        "v5_logit": -0.9683947620247657,
+        "v5_review_decision": 0
+      }
+    }
+  },
+  "session": {
+    "metrics": {
+      "v4": {
+        "n": 90,
+        "tp": 10,
+        "fn": 3,
+        "fp_air": 0,
+        "fp_proxy": 3,
+        "tn": 74,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 4,
+        "tn": 73,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "mean": {
+        "n": 90,
+        "tp": 10,
+        "fn": 3,
+        "fp_air": 0,
+        "fp_proxy": 2,
+        "tn": 75,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "either": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 6,
+        "tn": 71,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5_review": {
+        "n": 90,
+        "tp": 11,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 4,
+        "tn": 64,
+        "uncertain_positive": 0,
+        "uncertain_negative": 9,
+        "uncertain_unlabeled": 0,
+        "coverage": 0.9
+      }
+    },
+    "trials": {
+      "ade1a38e-4114-4206-bd1f-ebd9cf65cbf6": {
+        "group": "person_proxy",
+        "v4_logit": -0.9614724138172257,
+        "v5_logit": -1.277855266466289,
+        "v5_review_decision": 0
+      },
+      "f37741eb-1c65-4263-acf1-c9a4caf3ffad": {
+        "group": "person_proxy",
+        "v4_logit": -0.32054637847976847,
+        "v5_logit": -0.6194953848395112,
+        "v5_review_decision": -1
+      },
+      "1c580a4f-8c76-424b-ace1-552138ee4dc9": {
+        "group": "person_proxy",
+        "v4_logit": -0.9100405480327948,
+        "v5_logit": -0.43526508212687137,
+        "v5_review_decision": 0
+      },
+      "f6549288-a8d3-4117-8cc3-9b8b6b77dd2d": {
+        "group": "air",
+        "v4_logit": -1.3508696321983913,
+        "v5_logit": -1.3613114056807971,
+        "v5_review_decision": 0
+      },
+      "e88b267e-9344-4c50-bd54-bbe07404e661": {
+        "group": "air",
+        "v4_logit": -1.2204374620810232,
+        "v5_logit": -1.22961503015964,
+        "v5_review_decision": 0
+      },
+      "dbca60cd-793a-47a8-9e6a-c999e5d0b933": {
+        "group": "person_proxy",
+        "v4_logit": -1.5588190417758678,
+        "v5_logit": -1.3353165111887666,
+        "v5_review_decision": 0
+      },
+      "2c4cf4d2-cb0e-40e3-be2b-c8ae6213f9f3": {
+        "group": "person_proxy",
+        "v4_logit": -0.453818199350332,
+        "v5_logit": 0.31790770719104744,
+        "v5_review_decision": 1
+      },
+      "62f68654-454a-472e-bbdc-9e96e0069348": {
+        "group": "air",
+        "v4_logit": -1.2919100934608485,
+        "v5_logit": -1.4016102892855336,
+        "v5_review_decision": 0
+      },
+      "656c7794-a42e-4f9c-a10c-2d1d71288e60": {
+        "group": "air",
+        "v4_logit": -1.2800487268808525,
+        "v5_logit": -1.0588976108159938,
+        "v5_review_decision": 0
+      },
+      "b75789c9-eb5e-4c30-a8bf-1ff0e2219c84": {
+        "group": "air",
+        "v4_logit": -1.0327458440014998,
+        "v5_logit": -0.8855208111426753,
+        "v5_review_decision": 0
+      },
+      "a3d739c7-960d-48bd-a85a-0bb06a87355c": {
+        "group": "person_proxy",
+        "v4_logit": -1.6161411162014563,
+        "v5_logit": -0.18216975085320236,
+        "v5_review_decision": -1
+      },
+      "e20df718-0e45-49c3-860d-3003b301061c": {
+        "group": "person_proxy",
+        "v4_logit": -2.331161156491611,
+        "v5_logit": -0.00879113340644,
+        "v5_review_decision": -1
+      },
+      "298a9dd9-3c01-48ae-a460-431f38be780e": {
+        "group": "air",
+        "v4_logit": -1.3084054945086825,
+        "v5_logit": -1.192271963213518,
+        "v5_review_decision": 0
+      },
+      "1070222e-c9c1-4c07-8d33-b01f8bc22590": {
+        "group": "air",
+        "v4_logit": -1.2041241089900647,
+        "v5_logit": -1.0208488739668165,
+        "v5_review_decision": 0
+      },
+      "6209dffd-c68b-4835-8efc-3c651dd4c5b5": {
+        "group": "person_proxy",
+        "v4_logit": -0.09178377662185011,
+        "v5_logit": 0.3802006615919383,
+        "v5_review_decision": 1
+      },
+      "4958f2dd-190a-4132-b866-2145b3cf85e1": {
+        "group": "person_proxy",
+        "v4_logit": -2.546115024954865,
+        "v5_logit": -1.019799800059748,
+        "v5_review_decision": 0
+      },
+      "6660d4a2-70df-4ffe-aa9f-328388b6c5e8": {
+        "group": "coffee",
+        "v4_logit": 11.075860958643963,
+        "v5_logit": 8.045717715484022,
+        "v5_review_decision": 1
+      },
+      "8ab84c34-5c11-4ff5-a1b0-eeb9c321de54": {
+        "group": "coffee",
+        "v4_logit": 4.048503572950127,
+        "v5_logit": 3.2074170175690995,
+        "v5_review_decision": 1
+      },
+      "9d7d07d4-4c94-4951-8c0b-bd0a3ff751ed": {
+        "group": "coffee",
+        "v4_logit": 6.626950250795971,
+        "v5_logit": 4.670062336662289,
+        "v5_review_decision": 1
+      },
+      "b2be8095-9fce-45cf-9d00-1706bc4b79b5": {
+        "group": "coffee",
+        "v4_logit": 1.2749397993768623,
+        "v5_logit": 1.2952406943084216,
+        "v5_review_decision": 1
+      },
+      "ed319df2-db69-4b3c-bf46-7e808424c97d": {
+        "group": "coffee",
+        "v4_logit": 6.064910877065252,
+        "v5_logit": 5.234207581224295,
+        "v5_review_decision": 1
+      },
+      "ac2cf6e1-479a-417b-98d2-362e234904c0": {
+        "group": "person_coffee",
+        "v4_logit": 0.9684754126318835,
+        "v5_logit": 0.9409365478149011,
+        "v5_review_decision": 1
+      },
+      "06693edc-cae9-4f2a-ae98-1d32dc5377cc": {
+        "group": "air",
+        "v4_logit": -0.7061027258509881,
+        "v5_logit": -1.2665262514759639,
+        "v5_review_decision": 0
+      },
+      "fe95129a-c19f-46d1-938a-b4daaa65500f": {
+        "group": "person_proxy",
+        "v4_logit": -0.7168727133138653,
+        "v5_logit": -0.8573886089633026,
+        "v5_review_decision": 0
+      },
+      "130e8cee-ddf7-4964-abd2-1a1cce0d0a06": {
+        "group": "person_proxy",
+        "v4_logit": -0.9030352254418708,
+        "v5_logit": -0.8722591913872275,
+        "v5_review_decision": 0
+      },
+      "36c75863-409a-4977-9c68-8ff65b14ca76": {
+        "group": "person_proxy",
+        "v4_logit": -0.8856658132612778,
+        "v5_logit": -0.7143546625539052,
+        "v5_review_decision": 0
+      },
+      "2e3f3d7e-db9a-4016-8274-9671e34aba8e": {
+        "group": "person_proxy",
+        "v4_logit": -1.0694639430416626,
+        "v5_logit": -1.3715736975917672,
+        "v5_review_decision": 0
+      },
+      "f5a4e2a8-debf-4fc4-8887-67fa6dafeeb2": {
+        "group": "person_proxy",
+        "v4_logit": -1.0784818893829873,
+        "v5_logit": -0.8146548160011411,
+        "v5_review_decision": 0
+      },
+      "14b38d5f-1756-4e27-8058-591b6378041c": {
+        "group": "person_proxy",
+        "v4_logit": -1.7966846502467475,
+        "v5_logit": -1.9428813166770054,
+        "v5_review_decision": 0
+      },
+      "1a04df16-95bb-4647-a3eb-9f8fa69696ab": {
+        "group": "person_proxy",
+        "v4_logit": -1.3690320771023148,
+        "v5_logit": -1.1638725392100433,
+        "v5_review_decision": 0
+      },
+      "5781753a-8243-43cf-9b70-fc86ce314db6": {
+        "group": "person_proxy",
+        "v4_logit": -0.7325730189784054,
+        "v5_logit": -0.9884296787890812,
+        "v5_review_decision": 0
+      },
+      "386a4b74-b699-475f-99c7-fccdb0022fbb": {
+        "group": "person_proxy",
+        "v4_logit": -1.0926925758766208,
+        "v5_logit": -0.5757465526063181,
+        "v5_review_decision": 0
+      },
+      "2e476d97-243e-4238-b50a-afd0d08140d2": {
+        "group": "person_proxy",
+        "v4_logit": -1.7075018762286571,
+        "v5_logit": -1.0207688845146934,
+        "v5_review_decision": 0
+      },
+      "9af806bd-cbaf-4433-b28d-c899e372d061": {
+        "group": "person_proxy",
+        "v4_logit": -2.2446760800387078,
+        "v5_logit": -1.7232457425857244,
+        "v5_review_decision": 0
+      },
+      "ee9b8c11-a7d6-4de8-b921-21ebf5b6f209": {
+        "group": "air",
+        "v4_logit": -2.044842318618068,
+        "v5_logit": -1.4289118864032397,
+        "v5_review_decision": 0
+      },
+      "61dd06d0-1b95-471e-87ee-dc92111f4203": {
+        "group": "person_proxy",
+        "v4_logit": -1.4207081260383938,
+        "v5_logit": -0.8269288083151473,
+        "v5_review_decision": 0
+      },
+      "976f08b4-5254-48bd-8eb2-e0860eef88ae": {
+        "group": "person_proxy",
+        "v4_logit": -0.752805725871758,
+        "v5_logit": -0.7710661644460505,
+        "v5_review_decision": 0
+      },
+      "4d7bd16b-c290-497d-9d57-26798c315fce": {
+        "group": "person_proxy",
+        "v4_logit": -1.678787756668289,
+        "v5_logit": -1.4674530601873375,
+        "v5_review_decision": 0
+      },
+      "a8a0257e-42de-4586-bd48-c5336e39d89c": {
+        "group": "person_proxy",
+        "v4_logit": -1.9786690812126175,
+        "v5_logit": -1.1976537420441047,
+        "v5_review_decision": 0
+      },
+      "50652fcd-9757-4da6-aa35-a8d5630291da": {
+        "group": "person_proxy",
+        "v4_logit": -2.5011873112455336,
+        "v5_logit": -2.3285651731480184,
+        "v5_review_decision": 0
+      },
+      "8e380a7e-749f-445b-a5a2-057e91941b6b": {
+        "group": "person_proxy",
+        "v4_logit": -2.276160024506413,
+        "v5_logit": -1.8626444012292023,
+        "v5_review_decision": 0
+      },
+      "b0024797-130c-44a8-a82b-1735ea7894ae": {
+        "group": "person_proxy",
+        "v4_logit": -2.2439567702941132,
+        "v5_logit": -1.934936426277136,
+        "v5_review_decision": 0
+      },
+      "0d415c2a-f6e2-410e-9243-5df53e2690a0": {
+        "group": "person_proxy",
+        "v4_logit": -2.8862510970470563,
+        "v5_logit": -2.256881038340651,
+        "v5_review_decision": 0
+      },
+      "619aa027-ec47-4c3d-a75f-391461a941f9": {
+        "group": "person_coffee",
+        "v4_logit": -1.9550630443933175,
+        "v5_logit": -1.6368789317637993,
+        "v5_review_decision": 0
+      },
+      "a0a71a45-f7da-47e2-a3a2-3998ab5c4141": {
+        "group": "coffee",
+        "v4_logit": -1.8097141859929828,
+        "v5_logit": -1.9210669543388235,
+        "v5_review_decision": 0
+      },
+      "265a41c2-bc88-46ec-8dd3-97500d67881b": {
+        "group": "coffee",
+        "v4_logit": 0.38416380751496937,
+        "v5_logit": 0.15328853830491962,
+        "v5_review_decision": 1
+      },
+      "92fe16cf-4077-4e42-8aee-2cb42648cdae": {
+        "group": "person_proxy",
+        "v4_logit": -0.16147031624776786,
+        "v5_logit": 0.07401531704067943,
+        "v5_review_decision": 1
+      },
+      "87f1f870-e847-4098-9914-2f1ec0b5b1af": {
+        "group": "person_proxy",
+        "v4_logit": -0.22187426568390334,
+        "v5_logit": -0.2774199415256528,
+        "v5_review_decision": 0
+      },
+      "6f528f4d-a0b7-49e0-bd72-6fda3c735075": {
+        "group": "person_proxy",
+        "v4_logit": -0.7286738705289936,
+        "v5_logit": -0.4469429127380995,
+        "v5_review_decision": -1
+      },
+      "d978a7ab-1d40-4ad0-afdd-08bb47d24e39": {
+        "group": "person_proxy",
+        "v4_logit": -1.0171380940206156,
+        "v5_logit": -1.0604071763593277,
+        "v5_review_decision": 0
+      },
+      "bace2132-b785-4669-acb2-fb1f729b3cb3": {
+        "group": "person_proxy",
+        "v4_logit": -0.20116100626233024,
+        "v5_logit": -0.5017128930937211,
+        "v5_review_decision": 0
+      },
+      "d77eb735-e689-46b3-aa2f-c850249a329a": {
+        "group": "person_proxy",
+        "v4_logit": -0.10046382469028448,
+        "v5_logit": -0.6773737158269255,
+        "v5_review_decision": 0
+      },
+      "99bb8009-ab91-4770-bbd4-7215bf2521d8": {
+        "group": "person_proxy",
+        "v4_logit": -3.7477858660835235,
+        "v5_logit": -1.5491189512903996,
+        "v5_review_decision": 0
+      },
+      "629baaad-8b80-4475-a7e5-e3d4cd759745": {
+        "group": "person_proxy",
+        "v4_logit": -1.5821655706137314,
+        "v5_logit": -1.250645334745791,
+        "v5_review_decision": 0
+      },
+      "b83752c9-1aec-4c45-94bf-e438ebe1b90e": {
+        "group": "person_proxy",
+        "v4_logit": -1.6525627595902244,
+        "v5_logit": -1.2645218056469583,
+        "v5_review_decision": 0
+      },
+      "56cb403e-0162-4a03-b715-5d2951138aa4": {
+        "group": "person_proxy",
+        "v4_logit": -1.4835782112197946,
+        "v5_logit": -1.2570959969420283,
+        "v5_review_decision": 0
+      },
+      "9951c7b6-510b-4426-9e57-c40f3f951b04": {
+        "group": "person_proxy",
+        "v4_logit": -0.5257163344429542,
+        "v5_logit": -0.7711502191475332,
+        "v5_review_decision": 0
+      },
+      "b5e3358a-2043-4d6a-9cea-9636e6d24dff": {
+        "group": "person_proxy",
+        "v4_logit": 0.09063331098968919,
+        "v5_logit": -0.19713389892798105,
+        "v5_review_decision": 0
+      },
+      "896e8214-b8b7-4ccd-9242-1551acf6ae3f": {
+        "group": "person_proxy",
+        "v4_logit": 0.19594256893287232,
+        "v5_logit": -0.30309503905524365,
+        "v5_review_decision": 0
+      },
+      "baeda884-f06d-4e20-8638-449a8b5f7f8b": {
+        "group": "person_proxy",
+        "v4_logit": -2.126008171746015,
+        "v5_logit": -1.1871806366200381,
+        "v5_review_decision": 0
+      },
+      "78514f22-723e-4f1a-ac78-a220cf9fb095": {
+        "group": "person_proxy",
+        "v4_logit": -2.8834968601997293,
+        "v5_logit": -1.4345882665438026,
+        "v5_review_decision": 0
+      },
+      "6e897d14-485c-40c9-9c3b-568fe2600c3f": {
+        "group": "person_proxy",
+        "v4_logit": -1.1845804114222018,
+        "v5_logit": -1.0147155217285082,
+        "v5_review_decision": -1
+      },
+      "52ac7fdd-ba1f-4e99-b876-77631a43174b": {
+        "group": "person_proxy",
+        "v4_logit": -0.6725744743089912,
+        "v5_logit": -0.7496077321839527,
+        "v5_review_decision": 0
+      },
+      "c8a2007b-6d38-40b1-ae00-ce9190a4f771": {
+        "group": "person_proxy",
+        "v4_logit": -0.23482120396159573,
+        "v5_logit": -0.6262679276798088,
+        "v5_review_decision": 0
+      },
+      "8b531818-86f1-4ec5-a727-736eb25ce551": {
+        "group": "person_proxy",
+        "v4_logit": -2.9579143218195854,
+        "v5_logit": -1.6629876979075586,
+        "v5_review_decision": 0
+      },
+      "d9586af0-c003-409e-96c0-59a04e2abb05": {
+        "group": "person_proxy",
+        "v4_logit": -1.5738295139161482,
+        "v5_logit": -1.6390298594496744,
+        "v5_review_decision": 0
+      },
+      "1757e823-8752-4413-b3f4-67a877c31b8c": {
+        "group": "coffee",
+        "v4_logit": 1.7501098916556788,
+        "v5_logit": 0.5435668491032367,
+        "v5_review_decision": 1
+      },
+      "83ad1c1b-35a8-4194-b477-697b247734ec": {
+        "group": "person_proxy",
+        "v4_logit": -1.1189169533211891,
+        "v5_logit": -1.0022372465459108,
+        "v5_review_decision": 0
+      },
+      "47781bf5-5f05-4416-8332-8d0daaa6b4e6": {
+        "group": "person_proxy",
+        "v4_logit": -1.6329986236428495,
+        "v5_logit": -1.196157106740985,
+        "v5_review_decision": 0
+      },
+      "6ad6a2c2-3577-408a-806b-25244f9cdf65": {
+        "group": "person_proxy",
+        "v4_logit": -1.776691455688866,
+        "v5_logit": -1.4147646444869781,
+        "v5_review_decision": 0
+      },
+      "f55453d6-aaab-4914-8003-d68f72e4e928": {
+        "group": "person_proxy",
+        "v4_logit": -0.6431345430449653,
+        "v5_logit": -0.5034183601514901,
+        "v5_review_decision": -1
+      },
+      "4ed827a5-ccb2-44bb-9231-40f26cae60e2": {
+        "group": "person_proxy",
+        "v4_logit": -1.3332697210557043,
+        "v5_logit": -1.2832579506970605,
+        "v5_review_decision": 0
+      },
+      "d3618888-3b39-4c74-b9fe-877b5bbc8f1a": {
+        "group": "person_proxy",
+        "v4_logit": -0.7905867588941778,
+        "v5_logit": -0.7433138150954346,
+        "v5_review_decision": 0
+      },
+      "fbe083f7-f0be-4fe4-b820-d72db452a32b": {
+        "group": "person_proxy",
+        "v4_logit": 1.5449648248671894,
+        "v5_logit": 0.5571872131998535,
+        "v5_review_decision": 1
+      },
+      "a831857e-d092-4e99-801a-44f823e5f0d2": {
+        "group": "person_coffee",
+        "v4_logit": 1.8981651701699076,
+        "v5_logit": 1.042652140247791,
+        "v5_review_decision": 1
+      },
+      "d04e6b15-6bbf-4c05-bce3-7b57b96dba37": {
+        "group": "person_proxy",
+        "v4_logit": -2.151669290751353,
+        "v5_logit": -1.1051513563720543,
+        "v5_review_decision": 0
+      },
+      "1088d9b9-321d-4a05-9ff1-b97fc5793bd2": {
+        "group": "person_proxy",
+        "v4_logit": -3.2825140740346943,
+        "v5_logit": -1.3402024169714073,
+        "v5_review_decision": 0
+      },
+      "d5235d9d-c50b-4db6-94fa-196f000c6102": {
+        "group": "person_proxy",
+        "v4_logit": -2.834978893253979,
+        "v5_logit": -0.7016540907076008,
+        "v5_review_decision": -1
+      },
+      "7e174545-a7ff-463b-9bb3-0b27e3a625fc": {
+        "group": "person_proxy",
+        "v4_logit": -3.08814190355879,
+        "v5_logit": -1.2004575517121625,
+        "v5_review_decision": 0
+      },
+      "71b6fde2-3b80-4725-aec9-0ca554ce3e90": {
+        "group": "person_coffee",
+        "v4_logit": -2.001116739918332,
+        "v5_logit": 0.21312849347117258,
+        "v5_review_decision": 1
+      },
+      "64c2db31-077f-4bdf-94db-0b305638b727": {
+        "group": "person_coffee",
+        "v4_logit": 3.7680403531204716,
+        "v5_logit": 3.621865442109038,
+        "v5_review_decision": 1
+      },
+      "b6a36294-9786-442b-9bd9-07e2560188c0": {
+        "group": "person_proxy",
+        "v4_logit": -3.827358827028528,
+        "v5_logit": -1.6154708768521908,
+        "v5_review_decision": 0
+      },
+      "20f8e038-1ec3-485f-8238-dc0682dd98f2": {
+        "group": "person_proxy",
+        "v4_logit": -1.3470856366347719,
+        "v5_logit": -1.358708912042431,
+        "v5_review_decision": 0
+      },
+      "c7188e5e-900f-4329-8598-950c28253383": {
+        "group": "person_proxy",
+        "v4_logit": -1.9294983859527048,
+        "v5_logit": -1.1240839043957112,
+        "v5_review_decision": 0
+      },
+      "1e82c692-3a4f-448c-83b1-812594ad5014": {
+        "group": "person_proxy",
+        "v4_logit": -0.9769694809457418,
+        "v5_logit": -1.0833285605696277,
+        "v5_review_decision": 0
+      },
+      "912b40f6-a327-485d-b79b-1a36b3f7d993": {
+        "group": "person_proxy",
+        "v4_logit": -2.024135326784412,
+        "v5_logit": -1.4447112176829262,
+        "v5_review_decision": 0
+      },
+      "d7eaa1dc-f1dc-41f6-b332-d9d1d9f38e17": {
+        "group": "person_proxy",
+        "v4_logit": -1.3607475922884993,
+        "v5_logit": -0.5584272752550349,
+        "v5_review_decision": -1
+      },
+      "533aa57e-7657-4ead-8458-152fd5265bae": {
+        "group": "person_proxy",
+        "v4_logit": -1.2626376908208443,
+        "v5_logit": -1.3383316743380804,
+        "v5_review_decision": 0
+      },
+      "e2fa1697-d43e-4120-8842-148b0138cfea": {
+        "group": "person_proxy",
+        "v4_logit": -0.9568085894181063,
+        "v5_logit": -0.41641456764580115,
+        "v5_review_decision": -1
+      },
+      "a1e3e398-66c0-4d6b-b118-1bbec6ae6fb8": {
+        "group": "person_proxy",
+        "v4_logit": -1.3884691893071537,
+        "v5_logit": -0.9683947620247657,
+        "v5_review_decision": 0
+      }
+    }
+  },
+  "stress_binary": {
+    "2026-11-10+2026-11-17": {
+      "v4": {
+        "n": 41,
+        "tp": 6,
+        "fn": 3,
+        "fp_air": 0,
+        "fp_proxy": 0,
+        "tn": 32,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5": {
+        "n": 41,
+        "tp": 7,
+        "fn": 2,
+        "fp_air": 0,
+        "fp_proxy": 1,
+        "tn": 31,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      }
+    },
+    "2026-11-10+2026-11-18": {
+      "v4": {
+        "n": 31,
+        "tp": 7,
+        "fn": 3,
+        "fp_air": 1,
+        "fp_proxy": 1,
+        "tn": 19,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5": {
+        "n": 31,
+        "tp": 9,
+        "fn": 1,
+        "fp_air": 1,
+        "fp_proxy": 1,
+        "tn": 19,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      }
+    },
+    "2026-11-17+2026-11-18": {
+      "v4": {
+        "n": 42,
+        "tp": 0,
+        "fn": 7,
+        "fp_air": 0,
+        "fp_proxy": 0,
+        "tn": 35,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      },
+      "v5": {
+        "n": 42,
+        "tp": 3,
+        "fn": 4,
+        "fp_air": 0,
+        "fp_proxy": 0,
+        "tn": 35,
+        "uncertain_positive": 0,
+        "uncertain_negative": 0,
+        "uncertain_unlabeled": 0,
+        "coverage": 1.0
+      }
+    }
+  },
+  "nov07": {
+    "binary": {
+      "n": 16,
+      "tp": 1,
+      "fn": 8,
+      "fp_air": 0,
+      "fp_proxy": 0,
+      "tn": 0,
+      "uncertain_positive": 0,
+      "uncertain_negative": 0,
+      "uncertain_unlabeled": 0,
+      "coverage": 1.0
+    },
+    "review": {
+      "n": 16,
+      "tp": 1,
+      "fn": 2,
+      "fp_air": 0,
+      "fp_proxy": 0,
+      "tn": 0,
+      "uncertain_positive": 6,
+      "uncertain_negative": 0,
+      "uncertain_unlabeled": 0,
+      "coverage": 0.625
+    },
+    "trials": {
+      "dc9ba10c-1b9d-4843-b7e7-03cba846d677": {
+        "group": "unknown",
+        "logit": -1.5822378569240896,
+        "decision": 0
+      },
+      "02bdd2ff-e1f8-4ab9-a659-dede13e570ef": {
+        "group": "unknown",
+        "logit": -2.040739975013741,
+        "decision": 0
+      },
+      "ee56cde0-b0cd-4a7e-9010-8508c136e378": {
+        "group": "unknown",
+        "logit": -1.230625089037202,
+        "decision": 0
+      },
+      "5a6a71ca-c7f3-4bbb-8575-d0117d918698": {
+        "group": "unknown",
+        "logit": -1.4799245810201818,
+        "decision": 0
+      },
+      "3597e89a-cd3c-45de-9a29-26d7a3986013": {
+        "group": "unknown",
+        "logit": -1.3691630309045784,
+        "decision": 0
+      },
+      "9424e67e-e9a1-45ff-9dc9-4fee94684798": {
+        "group": "unknown",
+        "logit": -1.181728670002999,
+        "decision": 0
+      },
+      "aa150e05-3fe1-48c7-882a-367d7bdb1e2f": {
+        "group": "coffee",
+        "logit": 0.34864047636762663,
+        "decision": 1
+      },
+      "aeba65a8-ea56-4fc4-9dc9-f761838de7ec": {
+        "group": "person_coffee",
+        "logit": -1.0476343185993764,
+        "decision": -1
+      },
+      "a730e8b7-9cda-4b3b-b53b-09344b903e62": {
+        "group": "ambient",
+        "logit": -1.1644119600532483,
+        "decision": 0
+      },
+      "0500f321-0624-4270-9cda-4df2a0ad4864": {
+        "group": "person_coffee",
+        "logit": -1.1847241602737535,
+        "decision": 0
+      },
+      "23ca2bb5-4ba6-4758-8022-fa1d0779bacc": {
+        "group": "person_coffee",
+        "logit": -0.8143880934313682,
+        "decision": -1
+      },
+      "104fd3f0-8eea-4289-a572-d33178c21517": {
+        "group": "person_coffee",
+        "logit": -0.8837012928828705,
+        "decision": -1
+      },
+      "2ab3b414-e11c-4fa4-be8a-b9a30f8a21ba": {
+        "group": "coffee",
+        "logit": -0.3918307975641355,
+        "decision": -1
+      },
+      "8240f075-b39f-461a-80c8-4972d52425ef": {
+        "group": "coffee",
+        "logit": -0.8472535199792701,
+        "decision": -1
+      },
+      "b7d8323e-aa8f-4f0a-8727-0033b5ab1108": {
+        "group": "coffee",
+        "logit": -0.9465823407907686,
+        "decision": 0
+      },
+      "7ab1c386-561c-48db-9340-73616b7298ad": {
+        "group": "coffee",
+        "logit": -0.8225908965266893,
+        "decision": -1
+      }
+    }
+  }
+}

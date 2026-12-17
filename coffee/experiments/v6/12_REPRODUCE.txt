@@ -1,0 +1,21 @@
+From the repository root with Python 3.11 and NumPy (tested with NumPy 2.3.5):
+
+  python -B -m coffee.benchmark_v6 --data-root data
+  python -B -m coffee.analyze_errors_v6
+  python -B -m coffee.export_models_v6
+  python -B -m unittest coffee.test_predict coffee.test_predict_v2 coffee.test_predict_v3 coffee.test_predict_v6 -q
+
+Inference and exporter use the Python standard library. The benchmark uses
+the existing deterministic L2 Newton solver (C=0.1 and balanced classes).
+There is no stochastic sampling or seed. Input UUIDs and SHA-256 hashes are
+locked by coffee/manifest.json. The report and frozen artifact both carry
+the source manifest hash. Algorithm version is robonose.coffee.fixed.v6.
+Leave-two-positive-days-out is a fixed-configuration stress test because the
+remaining set can have only one day with positives, preventing inner day tuning.
+
+Use the current repository scripts in coffee/; the portable copy contains
+SHA256SUMS.json for version verification. Run this to score a single trial:
+
+  python -B -m coffee.predict_v6 path/to/raw.csv
+
+For the isolated bundle run the same command from coffee/models_v6.

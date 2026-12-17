@@ -427,3 +427,43 @@ Benchmark tái lập **222 quyết định V4** và xuất **216 bản ghi** the
 
 - [Mã benchmark hai ngưỡng](scripts/benchmark_cross_session_two_thresholds.py) · [Unit tests](tests/test_cross_session_two_thresholds.py)
 - [CSV kết quả](runtime/ensemble/cross_session_next/two_threshold_results.csv) · [JSON ngưỡng, quyết định theo UUID và stress test](runtime/ensemble/cross_session_next/two_threshold_results.json)
+
+## 13. Verifier học hai ngưỡng trên cả năm selector và thử PCA
+
+**Đã chạy Gallery Z + BME, Fixed Z + BME, V3, V4 và Features36.** Các verifier học được chưa cứu thêm lượt quen nào trên gallery gốc. Biến thể chặn ở MIDDLE giúp Gallery Z giảm từ **`4 · 1 · 0` xuống `3 · 0 · 0`**, nhưng đồng thời mất một lượt đúng và đưa nhầm một lượt quen vào vùng lạ. Bản hai ngưỡng có quy tắc đổi ứng viên BME ở mục 12 vẫn có kết quả cao nhất trên gallery gốc tại **`4 · 0 · 0`**. Kết quả đó chưa lặp lại khi đổi gallery.
+
+### Model và cách chia dữ liệu
+
+1. Dùng front C0, giữ nguyên thứ hạng của từng selector. Với ứng viên Top-1, tạo vector gồm điểm tuyệt đối và signed margin từ capped, Radius, Features36 bỏ A1, V3, V4 và Features36. Thêm điểm capped cao nhất toàn gallery và dấu BME có đổi reference. Margin được tính giữa các danh tính phân biệt. Mỗi selector có **một logistic regression L2** (`C=0,3`) học phân biệt ứng viên đúng với ứng viên sai, gồm cả lạ giả lập. Fit chuẩn hóa và hệ số trên archive tháng 11, cân bằng trọng số theo người–phiên và theo hai lớp. Điểm đầu ra là điểm xếp hạng độ tin cậy, chưa hiệu chuẩn thành xác suất thực tế.
+2. **PCA trên phần biến thiên cùng người.** Với mỗi người, lấy centroid Features36 mỗi phiên, rồi lấy hiệu giữa các centroid khác ngày. Chia mỗi nhóm hiệu cho căn số cặp của người đó để giảm ưu thế của người có nhiều phiên. Fit SVD trên **25 cặp phiên của 5 người**. Ba trục đầu chiếm **75,5%** năng lượng của các hiệu. Giảm một nửa biên độ dọc theo ba trục, giữ các chiều trực giao. Sau đó thêm hai feature là độ gần tuyệt đối và margin của chính ứng viên trên khoảng cách PCA đã giảm trục. Chạy thêm chẩn đoán xếp hạng riêng bằng metric PCA để thấy tác động nếu đưa PCA lên tầng chọn người.
+3. Chọn hai ngưỡng **L/H** từ các ngày calibration còn lại trong từng fold tháng 12. LOW chỉ dự đoán lạ khi score học dưới L **và** điểm capped tốt nhất toàn gallery dưới ngưỡng tuyệt đối. HIGH chỉ có thể xác nhận ứng viên hiện tại nếu score đạt H và ứng viên đạt điều kiện tuyệt đối capped. MIDDLE mặc định chạy verifier cũ của selector. Biến thể **chặn MIDDLE** dùng thêm L để trả `UNCERTAIN` nếu verifier cũ pass nhưng score học còn thấp. Không có chuyển tên giữa các selector trong vòng này.
+4. Calibration yêu cầu 0 lượt quen bị đẩy vào LOW, 0 lạ lọt HIGH, 0 quen sai tên và giới hạn FPIR toàn luồng. Nếu vùng không có lượt hỗ trợ thì tắt vùng đó. Nếu cả policy không khả thi thì dùng lại selector + verifier cũ và vẫn tính số lỗi của fallback. Giá trị 0% trên calibration không bảo đảm cùng tỷ lệ trên ngày test.
+
+### Kết quả gallery gốc ngày 1–4/12
+
+Mốc calibration 25%. Mỗi ô theo thứ tự **quen đúng · lạ bị gán tên · quen sai tên** trên **11 cặp khác phiên**.
+
+| Selector và verifier chính | Verifier cũ | Học hai ngưỡng | Học + PCA | Học + chặn MIDDLE | Học + PCA + chặn MIDDLE |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Gallery Z + BME / Radius + Margin | 4 · 1 · 0 | 4 · 1 · 0 | 4 · 1 · 0 | **3 · 0 · 0** | **3 · 0 · 0** |
+| Fixed Z + BME / Radius + Margin | 4 · 1 · 0 | 4 · 1 · 0 | 4 · 1 · 0 | 2 · 1 · 0 | 1 · 0 · 0 |
+| V3 / capped + margin | 0 · 0 · 0 | 0 · 0 · 0 | 0 · 0 · 0 | 0 · 0 · 0 | 0 · 0 · 0 |
+| V4 / capped + margin | **3 · 0 · 0** | 3 · 0 · 0 | 3 · 0 · 0 | 3 · 0 · 0 | 3 · 0 · 0 |
+| Features36 / bỏ A1 + margin | 3 · 4 · 1 | 3 · 4 · 1 | 3 · 4 · 1 | 3 · 4 · 1 | 3 · 4 · 1 |
+
+- **Gallery Z.** Hai bản chặn MIDDLE đều chặn được lượt lạ `6eb8bd81` nhưng cũng chặn lượt Tài `711de148` mà chính Radius trước đó nhận đúng. Toàn `35cef7b6` bị đưa nhầm vào LOW. Gallery giữ `3 · 0 · 0` ở cả bốn target, nhưng đã nhận mất một lượt so với Radius cũ.
+- **Fixed Z.** Bản chặn MIDDLE không PCA nhận đúng 2 lượt. Ở target 25%, nó chặn được ca lạ cũ `6eb8bd81` nhưng làm lọt ca khác `72e8f501` lạ giả lập, được gán Huy ở HIGH. Thêm PCA chặn cả hai lượt lạ đó và chỉ còn **1/11 quen đúng**. Cả hai bản đưa **3/11 lượt quen** vào LOW. Bản không PCA đạt `2 · 0 · 0` ở target 0% và 10%.
+- **V4 và V3.** V4 giữ 3 lượt đúng, nhưng bản chặn MIDDLE còn đưa nhầm Tài `379c91a7` vào LOW. V3 chỉ đề cử đúng **1/11** ở gallery gốc. Verifier chỉ kiểm tra tên hiện tại nên không sửa được ca V3 đã xếp sai người. Features36 ở target 25% dùng lại verifier cũ cho cả 22 lượt vì không chọn được cấu hình học thỏa điều kiện.
+- **Nhóm cùng phiên / ngoài gallery.** Ở target 25%, V4 vẫn đúng **1/4** người quen cùng phiên. Bốn selector còn lại đúng **0/4**. Features36 gán tên **1/7** lượt Huy ngoài gallery, bốn selector kia **0/7**. Số đếm này giữ nguyên giữa verifier cũ và bản có PCA, chặn MIDDLE.
+
+### Giá trị của PCA và độ nhạy khi đổi gallery
+
+- Nếu dùng riêng khoảng cách sau PCA để chọn người, Top-1 trên 11 lượt quen từ **6/11 của Features36 Euclid xuống 3/11**. Thêm PCA vào model xác minh cũng không làm tăng số người quen được xác nhận ở bất kỳ selector nào tại target 25% trên gallery gốc. Điểm học của Gallery tiếp tục cho ca lạ `6eb8bd81` cao hơn ca Tài `711de148`, khoảng **0,166 so với 0,081** sau khi thêm PCA. Ba trục trong archive có thể chứa cả khác biệt hữu ích để nhận diện, nên giảm biên độ trên các trục này chưa tách được hai ca khó.
+- **Tối đa 2 reference/người**, Gallery, Fixed và V4 đều đạt `2 · 0 · 0` với verifier cũ và bản chặn MIDDLE. **Tối đa 4 người × 2 reference**, bản chặn MIDDLE làm Gallery giảm từ `2 · 0 · 0` xuống `0 · 0 · 0`, và V4 từ `3 · 1 · 0` xuống `0 · 1 · 0`. Với Features36 ở gallery nhỏ này, thêm PCA cùng chặn MIDDLE cho `0 · 3 · 3`, so với `0 · 0 · 0` ở verifier cũ. Kết quả ủng hộ giữ đối chứng V4 và kiểm chứng nhánh đổi ứng viên ở mục 12 trước khi chọn model học mới.
+
+### Kiểm thử và artifact
+
+Đã chạy **900 bản ghi theo fold/nhóm/selector**, đối chiếu **450 quyết định baseline** với trace Open-set trước, gồm trạng thái và danh tính đã xác nhận. **14 unit test liên quan đã qua**, gồm PCA chỉ lấy thay đổi cùng người trong archive, điều kiện tuyệt đối của LOW/HIGH và cách chặn MIDDLE mà vẫn trả `UNCERTAIN`. Các hệ số logistic, PCA, L/H, trạng thái fallback và trace theo UUID có trong JSON. Không thay mặc định web.
+
+- [Benchmark tất cả selector](scripts/benchmark_cross_session_learned_verifier.py) · [Unit tests](tests/test_cross_session_learned_verifier.py)
+- [CSV tổng hợp](runtime/ensemble/cross_session_next/learned_verifier_results.csv) · [Model, fold và trace kết quả](runtime/ensemble/cross_session_next/learned_verifier_results.json)

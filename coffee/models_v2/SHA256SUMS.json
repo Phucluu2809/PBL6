@@ -1,0 +1,13 @@
+{
+  "README.md": "9e49758762569f52c0818eed4a7680e0555bf3bed63ef8f8e9b9edcc276c28dd",
+  "predict.py": "23669a64b8a1a4af17a2d35aeee3e756f325fd845f8415d689104dc48abb975a",
+  "_engine/coffee/__init__.py": "4e529ad22c772ae64f0b3f819c78f7fe68beed18a2c85f2e218e410349a9df1b",
+  "_engine/coffee/features.py": "d3418fd25e0d8e3715e07d044be5fa9a84794d6a18f5ec06210618325bee6dc1",
+  "_engine/coffee/predict.py": "13c057bcab08fb075e014ed72d2b1d405ca6ca4587fdadd4f0698080225bcb1e",
+  "_engine/coffee/predict_v2.py": "9d59bcae34bdbf2520749168c2b28d34747aa09b2d63dcc9f620d6c39a2163cc",
+  "_engine/coffee/fixed_model_v2.json": "f7927653f3b245dd1f3014142bac5cbb0b9702a7148418a22bfcb6da4a375f21",
+  "_engine/robonose_s3/__init__.py": "b9d515a250fb74c63d181c45b2f54ed9995e0c13a54a6701d93ac4988d8de791",
+  "_engine/robonose_s3/config.py": "78fef96fbe1a23fd1a19b96dfd1f16ed546e5cc4ef6235dd9514464ab928b081",
+  "_engine/robonose_s3/schema.py": "fb7f739e969cc833b126d397be38b4afc16da489b0100d71082e0ec9c37b9bd4",
+  "_engine/robonose_s3/coffee_detection/__init__.py": "8b0ad6dc88ca10a877ec8adb1a99671ebdb81c0e8ce26f51b599d53540c0eef5"
+}

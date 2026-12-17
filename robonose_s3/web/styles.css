@@ -204,6 +204,8 @@ h2 { font-size: 1.15rem; letter-spacing: -.015em; }
 .ranking-list { flex: 1; min-height: 0; display: grid; align-content: start; gap: .75rem; margin-top: .6rem; }
 .rank-item { display: grid; grid-template-columns: 38px minmax(0,.7fr) minmax(0,1fr); gap: .8rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid rgba(36,56,65,.7); }
 .rank-item:last-of-type { border-bottom: 0; }
+.pair-result { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid rgba(36,56,65,.7); }
+.pair-result:last-of-type { border-bottom: 0; }
 .rank-number { width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal); font-weight: 700; }
 .rank-identity { min-width: 0; display: grid; gap: .3rem; }
 .rank-identity strong { color: var(--text); }
@@ -311,6 +313,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; color: #60757
   .bme-metric, .bme-metric:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); padding: .65rem 0 0; }
   .bme-metric:first-child { border-top: 0; padding-top: 0; }
   .rank-item { grid-template-columns: 34px 1fr; }
+  .pair-result { grid-template-columns: 1fr; }
   .identity-rank-item { grid-template-columns: 34px 1fr; }
   .identity-rank-item .score-scale { grid-column: 1 / -1; }
   .identity-ranking-head { align-items: flex-start; flex-direction: column; }

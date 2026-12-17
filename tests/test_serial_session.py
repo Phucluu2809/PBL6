@@ -207,6 +207,38 @@ def test_hardware_duration_configuration_is_sent_and_acknowledged(tmp_path):
         session.request_stop("test"); assert session.finished.wait(4)
 
 
+def test_placement_marker_and_start_quality_are_persisted(tmp_path):
+    clock = FakeClock()
+    session, _ = make_session(tmp_path, clock)
+
+    def command(text, phase=None):
+        assert session.post(text)
+        wait_until(lambda: session.commands.unfinished_tasks == 0 and session.engine.pending is None
+                   and (phase is None or session.snapshot()["phase"] == phase))
+
+    try:
+        ready(session)
+        command("configure 1,2,1")
+        command("start", "BASELINE")
+        trial_id = session.snapshot()["trial_id"]
+        clock.advance(1.1)
+        wait_until(lambda: session.snapshot()["phase"] == "WAIT_EXPOSURE")
+        command("mark sample_placed")
+        clock.advance(.2)
+        command("expose", "EXPOSURE")
+        trial = session.engine.trials[trial_id]
+        assert trial["start_provenance"]["quality"]["version"] == "quality.v1"
+        assert trial["sample_placement_marker"]["air_path_commanded"] == "SAMPLE"
+        assert trial["exposure_provenance"]["placement_to_expose_s"] == pytest.approx(.2)
+    finally:
+        session.request_stop("test")
+        assert session.finished.wait(4)
+    folder = trial_directory(session.engine.recorder.path, trial_id)
+    recorded = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
+    assert recorded["sample_placement_marker"] == trial["sample_placement_marker"]
+    assert recorded["start_provenance"] == trial["start_provenance"]
+
+
 def test_emulated_two_trials_feed_existing_qt_and_recorder(qapp,tmp_path):
     from robonose_s3.dashboard import Dashboard
     clock=FakeClock(); session,transport=make_session(tmp_path,clock)

@@ -38,6 +38,7 @@ class HardwareEngine:
         self.events=deque(maxlen=100)
         self.messages=deque(maxlen=128)
         self.trials={}; self.finalizations={}
+        self.start_provenance={}
         self.last_event_epoch=0; self.highest_ingested=0; self.anchor=None
         self.hardware_config_hash=None; self.pending=None; self.pending_text=''
         self.startup='HANDSHAKE'; self.preflight_seq=None; self.started=clock.now()
@@ -146,8 +147,19 @@ class HardwareEngine:
                 self.trials[trial_id]={'trial_id':trial_id,'index':packet['trial_index'],
                     'started_mono_s':effective,'status':'ACTIVE','name':None,'notes':None,
                     'finished_mono_s':None,'intervals':[]}
+                provenance = self.start_provenance.pop(trial_id, None)
+                if provenance is not None:
+                    self.trials[trial_id]['start_provenance'] = provenance
             trial=self.trials[trial_id]
             trial['status']=packet['trial_status']
+            if phase == 'EXPOSURE':
+                marker = trial.get('sample_placement_marker')
+                trial['exposure_provenance'] = {
+                    'effective_mcu_mono_s': effective,
+                    'placement_to_expose_s': effective - marker['applied_mcu_mono_s'] if marker else None,
+                    'air_path_commanded': packet['air_path_commanded'],
+                    'pump_pwm_pct': packet['pump_pwm_pct'],
+                }
             if phase=='WAIT_NAME':
                 trial['finished_mono_s']=effective
             deadline=packet.get('deadline_ms')
@@ -250,8 +262,20 @@ class HardwareEngine:
                         raise ProtocolError('BEGIN rejected: '+result['reason'])
                     self.startup='ACTIVE'
                 if result['accepted'] and self.pending.verb=='MARK':
+                    text = self.pending_text.partition(' ')[2]
                     self._event('marker',effective_mono_s=result['applied_ms']/1000,
-                                text=self.pending_text.partition(' ')[2],request_id=self.pending.request_id)
+                                text=text,request_id=self.pending.request_id)
+                    trial = self.trials.get(result.get('trial_id'))
+                    if text.strip().casefold() == 'sample_placed' and trial and result['phase'] == 'WAIT_EXPOSURE':
+                        trial['sample_placement_marker'] = {
+                            'applied_mcu_mono_s': result['applied_ms']/1000,
+                            'request_id': self.pending.request_id,
+                            'air_path_commanded': result['air_path_commanded'],
+                            'pump_pwm_pct': result['pump_pwm_pct'],
+                        }
+                        self._save_trial(trial)
+                if not result['accepted'] and self.pending.verb == 'START':
+                    self.start_provenance.pop(self.pending.argument, None)
                 if result['accepted'] and self.pending.verb=='START' and self.quality['overall']!='STABLE':
                     self._event('baseline_started_without_stability',effective_mono_s=result['applied_ms']/1000,quality=self.quality)
                 self.messages.append(f"ACK {self.pending_text}: {result['accepted']} {result['reason']}")
@@ -307,8 +331,13 @@ class HardwareEngine:
             if command not in verbs or (command not in ('extend','mark','configure') and argument):
                 return result
             wire_argument=''
+            start_snapshot = None
             if command=='start':
                 wire_argument=str(uuid.uuid4())
+                start_snapshot = {'host_monotonic_s': self.clock.now(),
+                                  'estimated_mcu_mono_s': self.device_now(), 'quality': deepcopy(self.quality),
+                                  'air_path_commanded': self.context.get('air_path_commanded'),
+                                  'pump_pwm_pct': self.context.get('pump_pwm_pct')}
             elif command=='extend':
                 try:
                     seconds=float(argument)
@@ -330,6 +359,8 @@ class HardwareEngine:
             elif command=='mark' and not argument:
                 return result
             self.pending=self.device.request('CONFIG' if command=='configure' else command.upper(),wire_argument,verbs[command])
+            if start_snapshot is not None:
+                self.start_provenance[wire_argument] = {**start_snapshot, 'request_id': self.pending.request_id}
             self.pending_text=text
             return {**result,'accepted':None,'reason':f'queued request {self.pending.request_id}; awaiting MCU ACK'}
         except Exception as error:

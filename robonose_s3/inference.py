@@ -25,10 +25,12 @@ from models_v4.coffee import predict_trial as predict_fused_coffee
 
 
 PREDICTION_SCHEMA = "robonose.prediction.v1"
+FIXED_PAIR_ARTIFACT = Path(__file__).resolve().parents[1] / "models/ensemble/gallery_fixed_bme/fixed_z_bme.pt"
 COMPARISON_METHODS = {"default": "compare", "baseline_v2": "compare_baseline_v2",
                       "learned_baseline_v2": "compare_learned_baseline_v2",
-                      "smoothed_v3": "compare_smoothed_v3", "fusion_v4": "compare_fusion_v4"}
-COMPARISON_ARTIFACTS = {"smoothed_v3": IDENTITY_V3, "fusion_v4": IDENTITY_V4}
+                      "smoothed_v3": "compare_smoothed_v3", "fusion_v4": "compare_fusion_v4",
+                      "fixed_pairwise": "compare_fixed_pairwise"}
+COMPARISON_ARTIFACTS = {"smoothed_v3": IDENTITY_V3, "fusion_v4": IDENTITY_V4, "fixed_pairwise": FIXED_PAIR_ARTIFACT}
 COFFEE_EXPERIMENTS = {
     **{name: (artifact_path(name), partial(predict_ml_coffee, model=name)) for name in MODEL_IDS},
     "smoothed_v3": (COFFEE_V3, predict_smoothed_coffee),
@@ -218,7 +220,7 @@ class InferenceCoordinator:
         }
         for name, path in COMPARISON_ARTIFACTS.items():
             info[name] = {
-                "coffee": COFFEE_EXPERIMENTS[name][0].is_file(),
+                "coffee": name in COFFEE_EXPERIMENTS and COFFEE_EXPERIMENTS[name][0].is_file(),
                 "comparison": path.is_file() and hasattr(self.predictor, COMPARISON_METHODS[name]),
             }
         return info

@@ -121,6 +121,41 @@ def test_transport_fault_finalize_does_not_mix_host_uptime_and_mcu_boot_time(tmp
     assert metadata['finished_time_source']=='host_shutdown_clock_estimate'
 
 
+@pytest.mark.parametrize("failure", [False, True])
+def test_finalized_metadata_follows_raw_close(tmp_path, monkeypatch, failure):
+    import robonose_s3.recorder as storage
+
+    recorder = Recorder(tmp_path / "hardware", Config(), FakeClock(), mode="HARDWARE")
+    uid = str(uuid.uuid4())
+    trial = {"trial_id": uid, "index": 1, "name": "Test", "status": "ABORTED", "started_mono_s": 0,
+             "finished_mono_s": 1, "intervals": [{"phase": "BASELINE", "start_mono_s": 0, "end_mono_s": 1}]}
+    recorder.submit("trial", {"trial": trial})
+    recorder.queue.join()
+    item = recorder.trials[uid]
+    metadata = item["directory"] / "metadata.json"
+    raw_fd = item["handle"].fileno()
+    write_json, fsync = storage.write_json, storage.os.fsync
+    observed = []
+
+    def checked_write(path, value):
+        if path == metadata and value["export_finalized"]:
+            assert item["handle"].closed
+            observed.append(True)
+        write_json(path, value)
+
+    def sync(fd):
+        if failure and fd == raw_fd:
+            raise OSError("injected raw fsync failure")
+        return fsync(fd)
+
+    monkeypatch.setattr(storage, "write_json", checked_write)
+    monkeypatch.setattr(storage.os, "fsync", sync)
+    recorder.submit("trial", {"trial": trial, "finalize": True})
+    recorder.close()
+    assert json.loads(metadata.read_text(encoding="utf-8"))["export_finalized"] is not failure
+    assert observed == ([] if failure else [True])
+
+
 def historical(data, status='CLOSED', name='Tai'):
     session_id=str(uuid.uuid4()); trial_id=str(uuid.uuid4())
     session=data/'hardware'/'2026-11-06'/session_id

@@ -145,23 +145,25 @@ class Recorder:
             item['handle'] = (item['directory'] / 'raw.csv').open('a', encoding='utf-8', newline='')
             item['writer'] = csv.DictWriter(item['handle'], COLUMNS, extrasaction='raise')
         item["metadata"] = deepcopy(trial)
+        newly_finalized = finalize and not item["finalized"]
+        if newly_finalized:
+            item["handle"].flush()
+            os.fsync(item["handle"].fileno())
+            item["handle"].close()
+            item["finalized"] = True
         metadata = {**trial, "schema": SCHEMA, "mode": self.mode, "session_id": self.session_id,
                     "started_at": item['started_at'], "folder": item['directory'].name,
                     "storage_layout_version": LAYOUT_VERSION,
                     "source_raw": "../../session/raw.csv", "is_export_of_session": True,
                     "config_hash": self.metadata["config_hash"], "config": self.metadata["config"],
                     "first_seq": item["first_seq"], "last_seq": item["last_seq"], "rows": item["rows"],
-                    "export_finalized": finalize}
+                    "export_finalized": item["finalized"]}
         write_json(item["directory"] / "metadata.json", metadata)
         write_json(self.path / "trials/index.json", [
             {"trial_id": key, "index": val["metadata"]["index"], "status": val["metadata"]["status"],
              "name": val["metadata"]["name"], "folder": val['directory'].name,
              "started_at": val['started_at']} for key, val in self.trials.items()])
-        if finalize and not item["finalized"]:
-            item["handle"].flush()
-            os.fsync(item["handle"].fileno())
-            item["handle"].close()
-            item["finalized"] = True
+        if newly_finalized:
             self._collect_analysis()
             if len(self.futures) >= 4:
                 raise RecorderError("Analysis backlog full")

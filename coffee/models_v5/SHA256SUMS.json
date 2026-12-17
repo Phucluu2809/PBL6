@@ -1,0 +1,14 @@
+{
+  "coffee/__init__.py": "4e529ad22c772ae64f0b3f819c78f7fe68beed18a2c85f2e218e410349a9df1b",
+  "coffee/features.py": "d3418fd25e0d8e3715e07d044be5fa9a84794d6a18f5ec06210618325bee6dc1",
+  "coffee/predict.py": "13c057bcab08fb075e014ed72d2b1d405ca6ca4587fdadd4f0698080225bcb1e",
+  "coffee/predict_v2.py": "9d59bcae34bdbf2520749168c2b28d34747aa09b2d63dcc9f620d6c39a2163cc",
+  "robonose_s3/__init__.py": "b9d515a250fb74c63d181c45b2f54ed9995e0c13a54a6701d93ac4988d8de791",
+  "robonose_s3/config.py": "78fef96fbe1a23fd1a19b96dfd1f16ed546e5cc4ef6235dd9514464ab928b081",
+  "robonose_s3/schema.py": "fb7f739e969cc833b126d397be38b4afc16da489b0100d71082e0ec9c37b9bd4",
+  "robonose_s3/coffee_detection/__init__.py": "8b0ad6dc88ca10a877ec8adb1a99671ebdb81c0e8ce26f51b599d53540c0eef5",
+  "coffee/predict_v5.py": "93b6b580d6e9aff45e6e866a2a763fc6e60e365f4bc5ebe207259df16770d1de",
+  "coffee/fixed_model_v5.json": "a1a16002194a410ab89935b3fb11780dcdd08b29b7aac0cea9debf67fb386808",
+  "verify.py": "aef0f8c56268a083034b058dc8490a5c598aaf19bd9ba72b44470a771c039590",
+  "README.md": "c4e9309412f99f216e5cc2ca02058a4193e163f227c2bb7084075255950fde82"
+}

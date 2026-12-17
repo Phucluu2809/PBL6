@@ -47,17 +47,23 @@ class ResCNNWorker:
     def compare_fusion_v4(self, reference_id, candidate_ids):
         return self._call("compare_fusion_v4", reference_id, candidate_ids)
 
+    def compare_fixed_pairwise(self, reference_id, candidate_ids):
+        return self._call("compare_fixed_pairwise", reference_id, candidate_ids)
+
 
 def main():
     from .rescnn64 import ResCNN64Predictor
 
     options, method, args = json.load(sys.stdin)
     predictor = ResCNN64Predictor(**options)
+    if method == "compare_fixed_pairwise":
+        predictor.torch.set_num_threads(1)
     methods = {"describe": predictor.describe, "predict_identity": predictor.predict_identity,
                "compare": predictor.compare, "compare_baseline_v2": predictor.compare_baseline_v2,
                "compare_learned_baseline_v2": predictor.compare_learned_baseline_v2,
                "compare_smoothed_v3": predictor.compare_smoothed_v3,
-               "compare_fusion_v4": predictor.compare_fusion_v4}
+               "compare_fusion_v4": predictor.compare_fusion_v4,
+               "compare_fixed_pairwise": predictor.compare_fixed_pairwise}
     print(json.dumps(methods[method](*args), allow_nan=False))
 
 

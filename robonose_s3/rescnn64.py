@@ -14,7 +14,7 @@ import uuid
 
 import numpy as np
 
-from .inference import PREDICTION_SCHEMA
+from .inference import FIXED_PAIR_ARTIFACT, PREDICTION_SCHEMA
 from .signals import CHANNELS, flag as _flag, validity
 
 
@@ -393,6 +393,14 @@ class ResCNN64Predictor:
         from models_v4.identity import compare
 
         return compare(self, reference_id, candidate_ids)
+
+    def compare_fixed_pairwise(self, reference_id, candidate_ids):
+        from scripts.compare_ensemble_trials import compare_fixed_pairs
+
+        result = compare_fixed_pairs(FIXED_PAIR_ARTIFACT, reference_id, candidate_ids, self)
+        return {**result, "schema": PREDICTION_SCHEMA, "task": "reference_comparison", "mode": "pairwise",
+                "model_id": "fixed_z_pairwise", "model_backend": self.backend, "synthetic_prediction": False,
+                "created_at": _timestamp()}
 
     def predict_identity(self, sample_id):
         if self.references is None:

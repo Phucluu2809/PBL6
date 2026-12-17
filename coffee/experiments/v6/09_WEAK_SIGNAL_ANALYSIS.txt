@@ -1,0 +1,69 @@
+Positive trials by day. Weak = median A3 < 2% or BME log drop < 3 points.
+Response units: analog percentage, BME 100 ln ratio, RH percentage points, T Celsius.
+Numbers per signal are median(response), median(robust SNR*) and median(abs baseline slope/min).
+
+07/11: 9 positive, 8 weak.
+  A0: 3.259, 12.500, 0.405
+  A1: 0.540, 5.000, 0.059
+  A2: 0.067, 0.500, 0.028
+  A3: 1.208, 7.195, 0.301
+  BME: -1.241, 8.182, 0.192
+  RH: 0.369, 6.434, 0.118
+  T: -0.103, 2.067, 0.033
+  aa150e05 coffee weak=False COFFEE logit=0.286 A3 delta≈38.81 mV BME delta≈-2936.9 ohm peak gap=4 aligned signed windows=6/6 longest run=6 agreement={'q': 1.8047033954272398, 'a3_window': 5, 'bme_window': 5, 'adjacent_strength': 1.7289412593678497}
+  aeba65a8 person_coffee weak=True UNCERTAIN logit=-1.855 A3 delta≈4.97 mV BME delta≈-909.2 ohm peak gap=4 aligned signed windows=6/6 longest run=6 agreement={'q': 0.5207710714303291, 'a3_window': 3, 'bme_window': 3, 'adjacent_strength': 0.4951134823569371}
+  0500f321 person_coffee weak=True NO_COFFEE logit=-2.896 A3 delta≈-0.38 mV BME delta≈-592.2 ohm peak gap=0 aligned signed windows=2/6 longest run=2 agreement={'q': 0.21391533128221216, 'a3_window': 5, 'bme_window': 5, 'adjacent_strength': 0.12223733216126474}
+  23ca2bb5 person_coffee weak=True UNCERTAIN logit=-1.141 A3 delta≈11.06 mV BME delta≈-1565.8 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 1.2355369260465072, 'a3_window': 3, 'bme_window': 3, 'adjacent_strength': 1.1084029185835806}
+  104fd3f0 person_coffee weak=True UNCERTAIN logit=-1.678 A3 delta≈9.00 mV BME delta≈-1816.8 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 0.9418972512426214, 'a3_window': 6, 'bme_window': 6, 'adjacent_strength': 0.8740806491531501}
+  2ab3b414 coffee weak=True UNCERTAIN logit=-1.634 A3 delta≈16.69 mV BME delta≈-828.6 ohm peak gap=1 aligned signed windows=6/6 longest run=6 agreement={'q': 0.8561113139639001, 'a3_window': 2, 'bme_window': 2, 'adjacent_strength': 0.8474681630030307}
+  8240f075 coffee weak=True UNCERTAIN logit=-1.750 A3 delta≈3.38 mV BME delta≈-1101.1 ohm peak gap=5 aligned signed windows=6/6 longest run=6 agreement={'q': 0.5643278930997123, 'a3_window': 1, 'bme_window': 1, 'adjacent_strength': 0.4902598571303759}
+  b7d8323e coffee weak=True NO_COFFEE logit=-2.018 A3 delta≈2.34 mV BME delta≈-554.2 ohm peak gap=1 aligned signed windows=4/6 longest run=4 agreement={'q': 0.43469110909521236, 'a3_window': 1, 'bme_window': 1, 'adjacent_strength': 0.42283459914590815}
+  7ab1c386 coffee weak=True UNCERTAIN logit=-2.909 A3 delta≈8.25 mV BME delta≈-938.4 ohm peak gap=2 aligned signed windows=6/6 longest run=6 agreement={'q': 0.7743500574040488, 'a3_window': 3, 'bme_window': 3, 'adjacent_strength': 0.6870139918212441}
+
+10/11: 6 positive, 0 weak.
+  A0: 3.971, 15.750, 0.310
+  A1: 1.488, 15.500, 0.131
+  A2: -0.033, 2.250, 0.041
+  A3: 11.432, 70.037, 0.526
+  BME: -15.498, 48.203, 0.399
+  RH: 0.039, 8.062, 0.134
+  T: 0.123, 3.381, 0.076
+  6660d4a2 coffee weak=False COFFEE logit=7.545 A3 delta≈121.50 mV BME delta≈-19916.7 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 12.758042863760545, 'a3_window': 4, 'bme_window': 4, 'adjacent_strength': 12.205973415770906}
+  8ab84c34 coffee weak=False COFFEE logit=3.174 A3 delta≈75.28 mV BME delta≈-10967.1 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 6.707303232451115, 'a3_window': 1, 'bme_window': 1, 'adjacent_strength': 6.666130242229346}
+  9d7d07d4 coffee weak=False COFFEE logit=4.427 A3 delta≈74.72 mV BME delta≈-13175.3 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 6.4964355948869175, 'a3_window': 4, 'bme_window': 4, 'adjacent_strength': 6.421591866835224}
+  b2be8095 coffee weak=False COFFEE logit=1.434 A3 delta≈14.44 mV BME delta≈-6422.3 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 1.8553548118164644, 'a3_window': 3, 'bme_window': 3, 'adjacent_strength': 1.6907668849617772}
+  ed319df2 coffee weak=False COFFEE logit=4.685 A3 delta≈95.53 mV BME delta≈-14958.9 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 9.26258678711845, 'a3_window': 3, 'bme_window': 3, 'adjacent_strength': 9.166017680736678}
+  ac2cf6e1 person_coffee weak=False COFFEE logit=1.322 A3 delta≈16.97 mV BME delta≈-5105.3 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 2.6117325481671103, 'a3_window': 1, 'bme_window': 1, 'adjacent_strength': 2.2520328559045755}
+
+17/11: 3 positive, 2 weak.
+  A0: 1.546, 5.000, 0.481
+  A1: 0.329, 2.750, 0.105
+  A2: 0.068, 0.500, 0.212
+  A3: 0.623, 7.500, 0.087
+  BME: -1.443, 4.683, 0.502
+  RH: 0.204, 1.937, 0.225
+  T: 0.020, 0.612, 0.019
+  619aa027 person_coffee weak=True NO_COFFEE logit=-1.210 A3 delta≈4.03 mV BME delta≈-1218.8 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 0.6559273578847675, 'a3_window': 1, 'bme_window': 1, 'adjacent_strength': 0.5227935872249871}
+  a0a71a45 coffee weak=True NO_COFFEE logit=-1.471 A3 delta≈2.81 mV BME delta≈-1268.9 ohm peak gap=5 aligned signed windows=6/6 longest run=6 agreement={'q': 0.2811694732256666, 'a3_window': 6, 'bme_window': 6, 'adjacent_strength': 0.26809182330819337}
+  265a41c2 coffee weak=False COFFEE logit=0.164 A3 delta≈15.19 mV BME delta≈-5971.7 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 1.8395764671431012, 'a3_window': 5, 'bme_window': 5, 'adjacent_strength': 1.612961974813878}
+
+18/11: 4 positive, 0 weak.
+  A0: 3.391, 8.878, 0.285
+  A1: 0.803, 6.630, 0.085
+  A2: 0.476, 3.500, 0.034
+  A3: 5.765, 19.959, 0.430
+  BME: -6.703, 17.634, 0.244
+  RH: 0.739, 13.315, 0.169
+  T: -0.004, 0.255, 0.017
+  1757e823 coffee weak=False COFFEE logit=0.751 A3 delta≈22.87 mV BME delta≈-5258.4 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 2.8238852562067933, 'a3_window': 4, 'bme_window': 4, 'adjacent_strength': 2.6076417906414098}
+  a831857e person_coffee weak=False COFFEE logit=1.034 A3 delta≈38.16 mV BME delta≈-6023.5 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 4.8312897707683655, 'a3_window': 6, 'bme_window': 6, 'adjacent_strength': 4.6464189887236556}
+  71b6fde2 person_coffee weak=False COFFEE logit=0.428 A3 delta≈40.50 mV BME delta≈-3969.3 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 4.221327844387099, 'a3_window': 6, 'bme_window': 6, 'adjacent_strength': 3.4559428362211646}
+  64c2db31 person_coffee weak=False COFFEE logit=2.973 A3 delta≈73.12 mV BME delta≈-15742.3 ohm peak gap=0 aligned signed windows=6/6 longest run=6 agreement={'q': 8.456881065068025, 'a3_window': 6, 'bme_window': 6, 'adjacent_strength': 7.761246145417729}
+
+Named positive followed by another group in the same session, within the locked manifest only:
+  aeba65a8 -> a730e8b7 (ambient); previous BME recovery residual=-0.6561177640573443
+
+E1: Low measured response can still exceed baseline noise, e.g. a0a71a45 A3 SNR* 7.5.
+E3: fbe083f7 shows paired strong responses; the signal and proxy label require separate checks.
+RH/T differed across days but these observations alone do not show that either variable caused errors.
+Recovery residual includes valve/route changes. Carryover is not identifiable from these trials alone.

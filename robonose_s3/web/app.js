@@ -12,6 +12,7 @@ const coffeeModels = [
 let autoPredictedTrial;
 let comparisonJob;
 let comparisonBusy = false;
+let comparisonModelChosen = false;
 let defaultModel = {};
 let trialCatalogJson;
 const selectionKey = "robonose.comparison-selection.v1";
@@ -98,12 +99,16 @@ function renderModelStatus(model = {}) {
   const backend = model.model_backend || "UNKNOWN";
   const selector = byId("comparison-model");
   for (const option of selector.options) {
-    if (option.value === "smoothed_v3" || option.value === "fusion_v4") {
+    if (["smoothed_v3", "fusion_v4", "fixed_pairwise"].includes(option.value)) {
       option.disabled = !model[option.value]?.comparison;
     }
     else if (option.value !== "default") option.disabled = backend !== "RESCNN64_TORCH";
   }
   if (selector.selectedOptions[0]?.disabled) selector.value = "default";
+  if (!comparisonModelChosen && model.fixed_pairwise?.comparison) {
+    selector.value = "fixed_pairwise";
+    comparisonModelChosen = true;
+  }
   const title = mock ? "MODEL GIẢ LẬP" : `MODEL THẬT · ${backend}`;
   const detail = mock
     ? "Chỉ kiểm tra UI/API; kết quả không có giá trị nhận diện."
@@ -113,6 +118,11 @@ function renderModelStatus(model = {}) {
   ["identity-model-banner", "comparison-model-banner"].forEach(id => {
     const banner = byId(id);
     if (!banner) return;
+    if (id === "comparison-model-banner" && selector.value === "fixed_pairwise") {
+      banner.classList.add("real");
+      banner.innerHTML = "<strong>ĐIỂM KHỚP TỪNG CẶP</strong><span>Thang điểm Fixed Z dùng tham số cố định. Điểm cao hơn biểu thị độ khớp cao hơn.</span>";
+      return;
+    }
     if (id === "comparison-model-banner" && selector.value === "fusion_v4") {
       banner.classList.remove("real");
       banner.innerHTML = "<strong>RESCNN64 V4 · THỬ NGHIỆM</strong><span>Kết hợp điểm cosine của ba nhánh gốc, hiệu chỉnh baseline và làm mịn.</span>";
@@ -564,6 +574,26 @@ async function runCoffee() {
 
 function renderComparison(result) {
   const names = new Map(state.trials.map(item => [item.trial_id, item.name || "Chưa đặt tên"]));
+  const target = byId("comparison-result");
+  const skipped = (result.skipped_candidates || []).map(item => `<li>
+    <strong>${escapeHtml(names.get(item.candidate_id) || item.candidate_id)}</strong>
+    <code>${escapeHtml(item.candidate_id)}</code> · ${escapeHtml(item.reason)}
+  </li>`).join("");
+  if (result.mode === "pairwise") {
+    byId("comparison-ranking-title").textContent = "Điểm khớp từng cặp";
+    const reference = names.get(result.reference_id) || result.reference_id;
+    const pairs = result.pairs.map(item => `<div class="pair-result">
+      <div class="rank-identity"><strong>${escapeHtml(reference)} ↔ ${escapeHtml(names.get(item.candidate_id) || item.candidate_id)}</strong>
+        <code>${escapeHtml(item.candidate_id)}</code></div>
+      <div class="score-scale"><div class="score-scale-head"><span>Điểm Fixed Z</span><strong>${formatNumber(item.score, 6)}</strong></div>
+        <small>V3 ${formatNumber(item.components.v3, 4)} · V4 ${formatNumber(item.components.v4, 4)} · F36 (−Euclid) ${formatNumber(item.components.features36, 4)}</small></div>
+    </div>`).join("");
+    target.innerHTML = `${pairs || '<div class="empty-state">Không có cặp đủ dữ liệu để tính điểm.</div>'}
+      ${skipped ? `<div class="result-trace"><strong>Mẫu chưa đối sánh được</strong><ul>${skipped}</ul></div>` : ""}`;
+    target.scrollTop = 0;
+    return;
+  }
+  byId("comparison-ranking-title").textContent = "Xếp hạng tương đồng";
   const ranking = result.ranking.map(item => {
     const score = Number(item.similarity);
     const direction = score < 0 ? "negative" : "positive";
@@ -578,10 +608,6 @@ function renderComparison(result) {
       </div>
     </div>`;
   }).join("");
-  const skipped = (result.skipped_candidates || []).map(item => `<li>
-    <strong>${escapeHtml(names.get(item.candidate_id) || item.candidate_id)}</strong>
-    <code>${escapeHtml(item.candidate_id)}</code> · ${escapeHtml(item.reason)}
-  </li>`).join("");
   const warnings = (result.reference_warnings || []).length + result.ranking.reduce((total, item) => total + (item.warnings || []).length, 0);
   const preprocessing = result.preprocessing_mode === "fusion_v4"
     ? `V4 thử nghiệm · Trọng số cosine V1 / V2 / V3: ${result.fusion_weights.map(weight => formatNumber(weight * 100, 0) + "%").join(" / ")}.`
@@ -592,7 +618,6 @@ function renderComparison(result) {
     : result.preprocessing_mode === "matched_blank"
     ? `Trừ đường blank cùng phiên. Blank của mẫu tham chiếu: ${names.get(result.reference_blank_id) || result.reference_blank_id}.`
     : "Chưa có blank phù hợp cho tất cả các phiên trong lần chạy này. V2 bù xu hướng baseline có giới hạn.";
-  const target = byId("comparison-result");
   target.innerHTML = `${result.experimental ? `<div class="result-trace">${escapeHtml(preprocessing)}</div>` : ""}
     ${ranking || '<div class="empty-state">Không có mẫu đủ dữ liệu để xếp hạng.</div>'}
     ${skipped ? `<div class="result-trace"><strong>Mẫu chưa xếp hạng</strong><ul>${skipped}</ul></div>` : ""}
@@ -843,7 +868,10 @@ function initControls() {
   byId("identity-button").addEventListener("click", () => runIdentity(byId("identity-sample").value.trim()));
   byId("coffee-button").addEventListener("click", runCoffee);
   byId("reference-id").addEventListener("input", renderComparisonSelection);
-  byId("comparison-model").addEventListener("change", () => renderModelStatus(defaultModel));
+  byId("comparison-model").addEventListener("change", () => {
+    comparisonModelChosen = true;
+    renderModelStatus(defaultModel);
+  });
   byId("open-comparison-selection").addEventListener("click", () => {
     document.querySelector('[data-page="library"]').click();
   });
@@ -859,7 +887,7 @@ function initControls() {
     comparisonBusy = true;
     byId("comparison-model").disabled = true;
     renderComparisonSelection();
-    target.innerHTML = '<div class="empty-state">Đang mã hóa và xếp hạng.</div>';
+    target.textContent = "Đang đối sánh mẫu…";
     try {
       const job = await api("/api/inference/compare", {method: "POST", body: JSON.stringify({
         reference_id: referenceId, candidate_ids: candidates, model: byId("comparison-model").value
