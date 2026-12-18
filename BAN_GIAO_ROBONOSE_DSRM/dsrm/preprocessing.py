@@ -30,6 +30,9 @@ class Trial:
     pre30: tuple
     exposure: tuple
     pre30_fallback: str | None
+    baseline: tuple = ()
+    session: str | None = None
+    started_at: str | None = None
 
     def response(self, anchor_name, scale):
         if anchor_name == "mean30":
@@ -146,4 +149,5 @@ def load_trial(folder):
         reason = str(error)
         pre = last30
     return Trial(uid, digest, tuple(math.fsum(c) / len(c) for c in last30),
-                 tuple(map(median, pre)), exposure, reason)
+                 tuple(map(median, pre)), exposure, reason, baseline,
+                 metadata.get("session_id"), metadata.get("started_at"))
