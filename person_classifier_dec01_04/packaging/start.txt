@@ -1,0 +1,29 @@
+ROBONOSE  |  PHÂN LOẠI 9 NGƯỜI  |  01–04/12/2026
+
+1. Giải nén toàn bộ ZIP bằng Extract All.
+2. Nhấp đúp 01_MO_DEMO.html để mở bằng Chrome hoặc Edge.
+3. Bấm “Chạy 10 lượt” để so sánh M15 với M25.
+4. Bấm “Kiểm thử model” để đối chiếu 180 điểm với bản Python.
+5. Mở “Báo cáo” để đọc kiến trúc, cách chia dữ liệu, kết quả và lỗi.
+   Mở “Xếp hạng” để xem 30 cấu hình theo ba vòng.
+
+Không cần Python, mạng hay ESP32 để chạy file HTML. Không mở trực tiếp bên trong ZIP.
+
+Chạy mẫu mới
+Trong phần “Dự đoán một lượt mới”, chọn M25 hoặc M15. Bấm chọn tệp,
+giữ Ctrl để chọn cùng lúc raw.csv và metadata.json của một lượt hoàn chỉnh.
+Bấm “Dự đoán”. Tệp chỉ được đọc trên máy. Mẫu mới cần đúng schema v1,
+đủ 60/120/60 giây, 1 Hz, PWM 80% và cấu hình cảm biến như trong báo cáo.
+
+Các mẫu trong data đã được dùng cho cả hai bản học 44 lượt, nên nếu chọn
+lại ở mục mẫu mới sẽ có cảnh báo. Dùng “Chạy 10 lượt” để thử dữ liệu đi kèm
+bằng hai bản chỉ học 34 lượt.
+
+M15 đúng 6/10 trên tập để riêng. M25 đúng 7/10 khi chấm lại sau khi xem lỗi.
+Cả hai đúng 0/14 khi đánh giá khác ngày. Chỉ sử dụng để nghiên cứu, không dùng
+để xác thực. Hệ thống luôn chọn một trong chín người, kể cả khi là người lạ.
+
+Thư mục classifier chứa mã nguồn Python, model, kết quả và 7 kiểm thử.
+Xem classifier/README.md nếu cần chạy lại bằng Python hoặc huấn luyện lại.
+Thư mục data có 44 lượt đo gốc đã chọn, chia theo số trong manifest.json.
+Gói chứa tên và dữ liệu đo cá nhân. Chỉ chia sẻ với người được phép tiếp cận.

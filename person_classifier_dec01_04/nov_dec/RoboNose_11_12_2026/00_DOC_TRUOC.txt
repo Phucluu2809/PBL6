@@ -1,0 +1,24 @@
+﻿ROBONOSE  |  13 NGƯỜI  |  THÁNG 11 VÀ 01–04/12/2026
+
+1. Giải nén toàn bộ gói ZIP bằng Extract All.
+2. Nhấp đúp 01_MO_DEMO.html để mở bằng Chrome hoặc Edge.
+3. Bấm “Chạy 13 lượt” để so sánh M15E và M25.
+4. Bấm “Kiểm thử model” để kiểm tra 338 điểm so với Python.
+5. Xem “Báo cáo” và “Xếp hạng” ngay trên thanh đầu trang.
+
+Bản HTML không cần cài đặt, Internet, mã nguồn bên ngoài hay ESP32.
+
+Dự đoán mẫu mới
+Chọn M15E hoặc M25. Giữ Ctrl để chọn cùng lúc raw.csv và metadata.json
+của một lượt mới, sau đó bấm Dự đoán. Dữ liệu chỉ xử lý trên máy.
+Yêu cầu bản xuất phần cứng đã chốt, có 60 điểm nền và 120 điểm tiếp xúc.
+Mẫu đã dùng huấn luyện bị chặn. Dùng phần demo cho ví dụ đi kèm.
+
+Hai model cho mẫu mới đã học tất cả 152 lượt có nhãn người hợp lệ.
+Bản demo học 139 lượt. M15E đúng 11/13 và M25 đúng 9/13 ở demo.
+Có 12/13 lượt thử có mẫu cùng người trong cùng phiên ở tập học.
+Kết quả khác ngày thấp, chưa đủ để xác thực hay phát hiện người lạ.
+
+Thư mục classifier có mã nguồn, model, báo cáo Markdown và 7 kiểm thử.
+Thư mục data gồm 152 lượt đo gốc, có tên và dữ liệu cá nhân.
+Chỉ chuyển cho người có quyền sử dụng dữ liệu này.

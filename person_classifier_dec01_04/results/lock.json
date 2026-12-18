@@ -1,0 +1,20 @@
+{
+  "config": {
+    "key": "M15",
+    "method": "nn",
+    "parts": [
+      [
+        "level",
+        "01234",
+        0.95
+      ],
+      [
+        "rise",
+        "13",
+        0.05
+      ]
+    ]
+  },
+  "manifest": "dbeea7134f7ca974bdb6cfeb4207e87f3493d38a4508c453bf1a56a726302052",
+  "development": "ed4ba43a5e9ee43fe823cb3750a751e598804bd4ed4f867a3cf9b45f659a7137"
+}

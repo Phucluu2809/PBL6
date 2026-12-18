@@ -1,0 +1,19 @@
+# Aliases from scripts/clean_with_v3.py and models_v2/improve.py.
+GROUPS = {
+    "Anh": "anh_phongtai", "Huy": "huy_phongtai", "Cúc": "cuc cuc_phongtai", "Quốc": "quoc_f209",
+    "Dương": "duong aduong duong_ktx duong_phongtai duong_e205 anhduong_warn_phongtai duong_cf_ktx",
+    "Phúc": "phucluu phucluu_e304 phuc_f209 phuc_phongtai phuc_cf_phongtai",
+    "Tài": "tai tai&cf taivscf tai_cf tai_phongtai tai_e205 tai_e304 tai_f209",
+    "Châu": "chau chau_phongtai", "Lam": "lam lam_phongtai", "Sơn": "son son_phongtai",
+    "Tan": "tan tan_phongtai tan_cf_phongtai", "Tuấn": "tuan tuan_phongtai",
+    "Toàn": "toan toan_phongtai toan_cf_phongtai toan_muikhakila_phongtai",
+}
+ALIASES = {alias: who for who, names in GROUPS.items() for alias in names.split()}
+
+
+def label(name):
+    key = name.strip().casefold()
+    reg = re.fullmatch(r"(duong|phuc|tai)_(?:dangky|xacminh)_\d+", key)
+    if reg:
+        return {"duong":"Dương", "phuc":"Phúc", "tai":"Tài"}[reg[1]]
+    return ALIASES[key]

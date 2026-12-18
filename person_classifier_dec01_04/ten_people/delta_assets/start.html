@@ -1,0 +1,104 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Phân loại người</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><!--START-->
+<small>07/11 – 04/12/2026 &nbsp; · &nbsp; CHẠY NGOẠI TUYẾN</small>
+<h1>Trừ nền và nhận diện 10 người</h1>
+<p class="muted">Dữ liệu được xử lý trong trình duyệt trên máy này. Không cần cài đặt hay kết nối thiết bị.</p>
+<section><h2>Thử 3 người ngoài danh sách</h2>
+<p>Quốc (1 lượt), Cúc (2 lượt) và Anh (3 lượt) được giữ riêng. Cả hai model đã học 146 lượt từ 10 người khác. Mỗi tên dưới đây chỉ cho biết ai có tín hiệu gần nhất. Model luôn chọn trong 10 người đã học.</p>
+<div class="row"><select id="outsideWho" aria-label="Người cần thử"><option value="all">Cả 6 lượt</option><option>Quốc</option><option>Cúc</option><option>Anh</option></select>
+<button class="primary" id="outsideRun">Chạy thử người ngoài</button></div>
+<div id="outsideTable" class="scroll" aria-live="polite"></div></section>
+<section><h2>Đối chiếu 11 lượt của người đã đăng ký</h2>
+<p>M15E và M25 học từ 135 lượt. Chạy lại để xem dự đoán từng người, hoặc kiểm thử cả 220 điểm so với bản Python.</p>
+<div class="row"><button id="run" class="primary">Chạy 11 lượt</button><button id="test">Kiểm thử model</button></div>
+<div aria-live="polite" id="status"></div><div id="score"></div><div class="scroll" id="table"></div>
+</section>
+<section><h2>Dự đoán một lượt mới</h2>
+<p>Chọn cùng lúc <b>metadata.json</b> và <b>raw.csv</b> của một lượt mới đã chốt. Bản học đủ 146 lượt sẽ từ chối mẫu đã dùng để huấn luyện.</p>
+<div class="row"><select aria-label="Chọn model" id="choice"><option>M15E</option><option>M25</option></select><input type="file" multiple accept=".json,.csv" id="files" aria-label="Chọn hai tệp"><button id="predict" class="primary">Dự đoán</button></div>
+<div aria-live="polite" id="result" class="scroll"></div></section>
+<footer><b>Giới hạn sử dụng</b><br>Cả 11 lượt demo đều có mẫu cùng người, cùng phiên trong tập học. Khi bỏ cả ngày, M15E đúng 14/134 và M25 đúng 17/134. Đây là bộ xếp hạng trong 10 người, chưa có ngưỡng phát hiện người lạ.</footer>
+<noscript>Hãy bật JavaScript để chạy demo hoặc mở trang báo cáo để đọc kết quả.</noscript>
+<script id="payload" type="application/json">@@DATA@@</script>
+<script id="engine">@@ENGINE@@</script>
+<script id="ui">
+const data=JSON.parse(document.getElementById("payload").textContent);
+const el=id=>document.getElementById(id);
+function message(id,text,bad=false){el(id).textContent=text;el(id).className=bad?"bad":"good"}
+function grid(id,columns,rows) {
+  const t=document.createElement("table");
+  [columns,...rows].forEach((row,i)=>{
+    const tr=t.insertRow();
+    row.forEach(value=>{
+      const cell=document.createElement(i?"td":"th");
+      if(Array.isArray(value)){cell.className=value[1];value=value[0]}
+      cell.textContent=value;tr.append(cell);
+    });
+  });el(id).append(t);
+}
+el("outsideWho").onchange=()=>el("outsideTable").replaceChildren();
+el("outsideRun").onclick=()=>{
+  const out=el("outsideTable");out.replaceChildren();
+  try {
+    const who=el("outsideWho").value;
+    const rows=data.outside.filter(t=>who==="all" || t.label===who).map(t=>{
+      const v=trial(t.raw,t.meta);
+      return [t.label,t.meta.trial_id.slice(0,8),...["M15E","M25"].flatMap(id=>{
+        const a=classify(data.models[id],v,t.meta,t.sha);
+        return [a[0].name,a[0].score.toFixed(4)];
+      })];
+    });
+    grid("outsideTable",["Người ngoài","UUID đầu","Gần nhất · M15E","Điểm","Gần nhất · M25","Điểm"],rows);
+    const p=document.createElement("p");p.textContent="Điểm cao hơn là gần hơn trong cùng model. Không so sánh trực tiếp điểm giữa hai model. Không có kết luận xác nhận danh tính.";out.append(p);
+  } catch(e){message("outsideTable",e.message,true)}
+};
+el("run").onclick=()=>{
+  for(const id of ["score","table","status"])el(id).replaceChildren();
+  try {
+    const rows=demo(data);
+    ["M15E","M25"].forEach((name,j)=>{
+      const b=document.createElement("b");
+      const hits=rows.filter(r=>r.truth===r.results[j][0].name).length;
+      b.textContent=name+" · "+hits+"/11";el("score").append(b);
+    });
+    grid("table",["Lượt","UUID đầu","Người đo","M15E","M25"],rows.map((r,i)=>[i+1,r.uuid.slice(0,8),r.truth,...r.results.map(x=>{
+      const ok=x[0].name===r.truth;return [x[0].name+(ok?" ✓":" ✕"),ok?"good":"bad"];
+    })]));
+  } catch(e){message("status",e.message,true)}
+};
+el("test").onclick=()=>{
+  try{const z=verify(data);message("status","Đạt · "+z.n+"/220 điểm và thứ hạng khớp bản Python trong sai số 10⁻⁹. Đây là kiểm tra phần mềm.");}
+  catch(e){message("status",e.message,true)}
+};
+el("files").onchange=el("choice").onchange=()=>el("result").replaceChildren();
+el("predict").onclick=async()=>{
+  try{
+    const files=Array.from(el("files").files), model=data.models[el("choice").value];
+    const raw=files.find(f=>f.name==="raw.csv"), meta=files.find(f=>f.name==="metadata.json");
+    check(raw && meta && files.length===2,"Chọn đúng hai tệp raw.csv và metadata.json của cùng lượt.");
+    check(raw.size<15000000 && meta.size<2000000,"Tệp vượt kích thước cho phép.");
+    const buf=await raw.arrayBuffer(), m=JSON.parse(await meta.text());
+    const sha=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",buf)),b=>b.toString(16).padStart(2,"0")).join("");
+    check(!m.raw_sha256 || m.raw_sha256===sha,"Hash raw không khớp metadata.");
+    const top=classify(model,trial(new TextDecoder("utf-8",{fatal:true}).decode(buf),m),m,sha);
+    message("result","Đứng đầu · "+top[0].name+"   —   Điểm càng cao càng gần, không phải xác suất.");
+    grid("result",["Hạng","Người","Điểm"],top.map((x,i)=>[i+1,x.name,x.score.toFixed(5)]));
+  }catch(e){message("result",e.message,true)}
+};
+</script><!--END--></main></html>

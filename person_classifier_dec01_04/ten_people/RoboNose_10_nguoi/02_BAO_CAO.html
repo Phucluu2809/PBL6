@@ -1,0 +1,49 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Báo cáo</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>RoboNose · 10 người huấn luyện, 3 người để thử riêng</h1>
+<p><strong>Đã loại toàn bộ 6 lượt của Quốc, Cúc và Anh khỏi dữ liệu học.</strong> Hai model M15E và M25 đã học lại trên 146 lượt từ ngày 07/11 đến 04/12/2026, gồm 105 lượt tháng 11 và 41 lượt tháng 12. Gói này giữ nguyên kiến trúc hai model trước đó và tính lại toàn bộ tham số chuẩn hóa cùng kho tham chiếu.</p>
+<p><a href="00_DOC_TRUOC.txt">Hướng dẫn</a> · <a href="03_XEP_HANG.html">Xếp hạng</a> · <a href="classifier/manifest.json">Manifest 10 người</a> · <a href="classifier/results/evaluation.json">Kết quả chi tiết</a></p>
+<h2>1. Ba người có ít lượt hợp lệ nhất</h2>
+<div class="scroll"><table>
+<tr><th>Người</th><th>Lượt</th><th>Ngày</th><th>Thư mục trong TEST_3_NGUOI</th></tr>
+<tr><td>Quốc</td><td>1</td><td>25/11</td><td>Quoc/Luot_01</td></tr>
+<tr><td>Cúc</td><td>2</td><td>17/11 và 30/11</td><td>Cuc/Luot_01 và Luot_02</td></tr>
+<tr><td>Anh</td><td>3</td><td>02/12</td><td>Anh/Luot_01 đến Luot_03</td></tr>
+</table></div>
+<p>Trong file 01_MO_DEMO.html, chọn từng người hoặc cả sáu lượt rồi bấm <strong>Chạy thử người ngoài</strong>. Hai model full sẽ chấm trực tiếp khi bạn bấm. Một tên xuất hiện ở đầu bảng chỉ có nghĩa là tín hiệu gần người ấy nhất trong 10 lớp. Hai model chưa có ngưỡng từ chối người lạ. Không tính accuracy phân loại 10 lớp trên 6 lượt này vì nhãn thật đều nằm ngoài danh sách. Không dùng 6 lượt để đặt ngưỡng rồi đánh giá lại trên chính chúng.</p>
+<p>Các lượt này từng thuộc gói 13 người. Trong bản mới, cả tên lớp, UUID và SHA-256 raw đều được kiểm tra không trùng với danh sách học của 4 file model. Các bước lựa chọn trên dữ liệu cũ vẫn khiến đây là phép thử hồi cứu. Tách theo người không bảo đảm tách theo phiên. Điểm giữa M15E và M25 không cùng thang xác suất.</p>
+<h2>2. Dữ liệu và kiến trúc</h2>
+<p>Có 273 bản xuất, 72 bản sao cùng UUID. Trong 201 lượt riêng biệt, loại 49 lượt không khí, cà phê riêng, thiếu nhãn, lỗi, hủy hoặc chưa chốt. Trong 152 lượt người hợp lệ, tách 6 lượt nói trên. Kho huấn luyện gồm Tài 28, Dương 19, Phúc 18, Toàn 16, Tan 15, Sơn 15, Châu 12, Tuấn 11, Huy 7 và Lam 5. Hai tên Tan và Lam giữ theo dữ liệu gốc. Bản full dùng đủ 146 lượt. Bản dev chỉ dùng 135 lượt và dành 11 lượt cho demo người đã biết.</p>
+<p>1. Đọc metadata và CSV. Kiểm tra schema v1, UUID, trạng thái HARDWARE đã chốt, ánh xạ cảm biến, cờ hợp lệ, PWM 80%, đường SAMPLE, 1 Hz và 60 điểm BASELINE, 120 điểm EXPOSURE. Không dùng phần WAIT và RECOVERY. Có 34 lượt người đăng ký thiếu thời lượng RECOVERY chuẩn.</p>
+<p>2. Dùng điện áp A0–A3, log tự nhiên điện trở khí BME688 và RH. Chia EXPOSURE thành tám đoạn 15 giây. Khối mức tuyệt đối gồm 40 trung bình từ A0–A3 và log gas. Mỗi lượt tạo một vector. Không dùng tên, ngày giờ, địa chỉ tệp hay UUID làm đặc trưng.</p>
+<p>3. M15E có 48 chiều. Khối mức tuyệt đối chiếm 95%. Phần 5% còn lại dùng hai kênh MQ3. Tính 30 giây đầu, 60 giây giữa và 30 giây cuối so với trung vị nửa cuối nền, thêm chênh lệch cuối trừ đầu.</p>
+<p>4. M25 có 88 chiều. Khối mức tuyệt đối chiếm 75%. Phần 25% còn lại dùng tám đoạn trên cả sáu kênh trừ trung bình 30 giây cuối nền.</p>
+<p>5. Chuẩn hóa từng chiều bằng trung bình và độ lệch chuẩn của tập học trong mỗi lần chia. Điểm của một người là âm khoảng cách nhỏ nhất tới các ví dụ của người đó. Khoảng cách là tổng có trọng số của sai số bình phương trung bình theo khối. B00 là đối chứng chỉ dùng trung vị 30 giây cuối nền.</p>
+<h2>3. Kết quả trên người đã đăng ký</h2>
+<div class="scroll"><table>
+<tr><th>Phép đánh giá</th><th>M15E</th><th>M25</th></tr>
+<tr><td>11 lượt demo</td><td>10/11 · 90,91%</td><td>9/11 · 81,82%</td></tr>
+<tr><td>Bỏ từng lượt</td><td>109/146 · 74,66%</td><td>106/146 · 72,60%</td></tr>
+<tr><td>Bỏ cả phiên</td><td>34/141 · 24,11%</td><td>29/141 · 20,57%</td></tr>
+<tr><td>Bỏ cả ngày</td><td>14/134 · 10,45%</td><td>17/134 · 12,69%</td></tr>
+<tr><td>Học tháng 11 rồi chấm tháng 12</td><td>7/34 · 20,59%</td><td>9/34 · 26,47%</td></tr>
+</table></div>
+<p>Demo giữ lượt cuối mỗi người và hai lượt xác minh Tài. Cả 11 lượt đều có mẫu cùng người và cùng phiên trong tập học. M15E nhầm Toàn thành Huy. M25 còn nhầm Lam thành Châu. Macro F1 lần lượt đạt 86,67% và 73,33%. Các số này không đo khả năng từ chối người lạ. Bản full chưa có bộ người quen mới để kiểm chứng riêng.</p>
+<p>Chỉ chấm người có ví dụ còn lại trong tập học. Khi giữ phiên, thiếu Lam. Khi giữ ngày, thiếu Lam và Huy. Khi học tháng 11, chưa có Huy. Kết quả khác ngày thấp, trong khi đối chứng chỉ dùng nền đã đúng 106/146 khi bỏ từng lượt. Model có thể dựa nhiều vào điều kiện phiên. Nên thu xen kẽ các người trong nhiều ngày, ghi mẫu không khí và dùng thêm một nhóm người ngoài độc lập để hiệu chuẩn khả năng từ chối.</p>
+<h2>4. Kiểm tra gói</h2>
+<p>Bản HTML đối chiếu 11 lượt × 2 model × 10 điểm với Python. Bộ kiểm thử Python kiểm tra nhóm người tách riêng, thứ tự chia, mã băm, khả năng tái lập model và lỗi đầu vào. Xem <a href="classifier/test_classifier.py">mã kiểm thử</a>, <a href="classifier/models/M15E_full.json">M15E</a> và <a href="classifier/models/M25_full.json">M25</a>.</p></article></main></html>

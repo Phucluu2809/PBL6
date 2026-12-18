@@ -11,7 +11,29 @@ from .preprocessing import CHANNELS, METHODS, load_trial
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACT = ROOT / "artifacts" / "response720.json"
 MODEL_DIR = ROOT / "models"
-SLOTS = ("A", "B", "C")
+SLOTS = ("A", "B", "C")  # Bundled demo and legacy CLI only.
+
+
+def validate_gallery(refs):
+    if not refs:
+        raise ValueError("At least one reference is required")
+    for key in refs:
+        if not isinstance(key, str) or not key.strip() or key != key.strip() or key == "query":
+            raise ValueError("Use nonempty person IDs without surrounding spaces; query is reserved")
+
+
+def validate_trials(trials):
+    if (len({t.uuid for t in trials}) != len(trials)
+            or len({t.raw_sha256 for t in trials}) != len(trials)):
+        raise ValueError("Each trial must have a distinct UUID and raw hash")
+
+
+def top_gap(ranking, field):
+    if len(ranking) == 1:
+        return None, False
+    best, second = (row[field] for row in ranking[:2])
+    margin = best - second
+    return margin, margin <= 1e-7 + 1e-6 * max(abs(best), abs(second))
 
 
 def negative_rms(a, b):
@@ -48,23 +70,18 @@ class Matcher:
         return self.models[method]
 
     def rank(self, query, references, method):
-        """Rank prepared Trial objects on exactly one reference per A/B/C slot."""
-        if set(references) != set(SLOTS):
-            raise ValueError("Provide exactly the A, B and C reference slots")
-        trials = [query, *(references[slot] for slot in SLOTS)]
-        if len({t.uuid for t in trials}) != 4 or len({t.raw_sha256 for t in trials}) != 4:
-            raise ValueError("Query and references must be four distinct trials")
+        """Rank one prepared reference per enrolled person."""
+        validate_gallery(references)
+        validate_trials([query, *references.values()])
         anchor, model_hash = self._model(method)
         query_response = query.response(anchor, self.scale)
         ranking = []
-        for slot in SLOTS:
-            reference = references[slot]
+        for slot, reference in references.items():
             score = negative_rms(query_response, reference.response(anchor, self.scale))
             ranking.append({"slot": slot, "reference_id": reference.uuid, "score": score})
         ranking.sort(key=lambda row: -row["score"])
-        best, second = (r["score"] for r in ranking[:2])
-        margin = best - second
-        tied = margin <= 1e-7 + 1e-6 * max(abs(best), abs(second))
+        best = ranking[0]["score"]
+        margin, tied = top_gap(ranking, "score")
         return {
             "model_sha256": model_hash,
             "candidate": None if tied else ranking[0]["slot"],

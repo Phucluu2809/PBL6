@@ -1,6 +1,50 @@
 # Bàn giao RoboNose DSRM · D1, D3 và F2
+## Bản hai kết quả
 
-Gói đối sánh offline theo quy trình **ba người đăng ký × một mẫu mỗi người, một lượt query**. Ba cấu hình cùng dùng Response720 và negative RMS. **F2** được bàn giao để kiểm chứng tổng thể, **D3** để kiểm chứng khác phiên và **D1** làm đối chứng cùng phiên. Cả ba trả điểm từng cặp và ứng viên A/B/C. Trạng thái hiện tại là **`RESEARCH_ONLY_UNCALIBRATED`** và kết quả `decision` luôn là `null` cho đến khi có bộ quyết định người lạ đã kiểm chứng độc lập.
+Dùng `verify` cho giao diện. Khi qua xác minh, trả `KNOWN` (người quen) và ID. Các lượt đã chấm còn lại trả `UNKNOWN` (người lạ) và ID trống. Quy tắc này ưu tiên tránh gán nhầm tên. Điểm yếu, hòa điểm hoặc thiếu đồng thuận có thể khiến người quen bị từ chối. Các lỗi đầu vào không phải kết quả nhận diện.
+
+Chạy `demo-session` để kiểm tra hai chiều hiệu chuẩn. Cả hai chiều nhận đúng 3/4 lượt quen và từ chối nhầm query_02. Chiều đầu từ chối đúng 4/4 lượt lạ, chiều đảo 3/3. Bảy lượt lạ đều của một người. Trường research_decision trong file chẩn đoán vẫn giữ ba trạng thái để phân tích.
+
+## Kiểm tra người lạ trên máy nhận
+
+Giải nén toàn bộ, mở PowerShell tại thư mục có run.py. Dùng Python 3.11. Chạy lệnh sau với các mẫu demo đi kèm.
+
+```powershell
+python -B run.py verify --query demo/query_08 --a demo/A --b demo/B --c demo/C --outside demo/query_05 demo/query_06 demo/query_07
+```
+
+Kết quả mong đợi là `decision = UNKNOWN`, `person_id = null`. Chỉ thay query_08 bằng query_04 sẽ cho KNOWN và C. Thay bằng query_02 sẽ cho UNKNOWN dù đây là người quen bị từ chối nhầm. Đây là ba ca kiểm tra bản cài, chưa đánh giá khả năng tổng quát hóa.
+
+- Khi dùng dữ liệu thật, thay toàn bộ đường dẫn, bao gồm cả đối chứng. Dùng một `--ref ID THU_MUC` cho mỗi người thay cho các cờ A/B/C. Cần mẫu đối chứng độc lập từ người ngoài danh sách, cùng quy trình đo. Không dùng chính lượt cần kiểm tra làm đối chứng. Lệnh verify bắt buộc có --outside. Nếu thiếu, lệnh báo lỗi cấu hình để tránh gán mọi người thành người lạ.
+- Khi gặp lỗi, thêm `--diagnostics lan_test_01.json` vào cuối lệnh. Mỗi lần dùng tên file mới. File có ID, điểm, ngưỡng và phiếu từng đoạn, không chứa raw. Kiểm tra ID trước khi chia sẻ. Ghi kèm kết quả thực tế mong đợi.
+- Giao diện demo dùng `verify` và chỉ hiển thị tên khi `decision == "KNOWN"`, lấy tên từ `person_id`. Nếu gọi SessionMatcher.match hoặc lệnh `match-session` cũ, đọc `display.decision`, `display.person_id`, `display.message`. Trường decision cấp ngoài của API nghiên cứu cũ vẫn null. Không dùng candidate để điền tên khi chưa xác minh. Các kết quả này chỉ dành cho thử nghiệm offline.
+
+## Chấm điểm và phân tích
+
+Gói đối sánh offline theo quy trình **từ một người đăng ký trở lên, một mẫu mỗi người, một lượt query**. Ba cấu hình cùng dùng Response720 và negative RMS. **F2** được bàn giao để kiểm chứng tổng thể, **D3** để kiểm chứng khác phiên và **D1** làm đối chứng cùng phiên. Cả ba trả điểm từng cặp và ID ứng viên. Riêng lệnh `match` có trạng thái **`RESEARCH_ONLY_UNCALIBRATED`** và kết quả `decision` luôn là `null` cho đến khi có bộ quyết định người lạ đã kiểm chứng độc lập.
+## Nhận diện hai tầng với danh sách tùy chọn
+
+Giải nén, mở terminal ở thư mục chứa run.py. Dùng Python 3.11 và thư viện chuẩn. Ví dụ lần lượt với một người, hai người và demo ba người.
+
+```powershell
+python -B run.py match-session --query demo/query_01 --ref Duong demo/A --outside demo/query_05 demo/query_06 demo/query_07
+python -B run.py match-session --query demo/query_01 --ref Duong demo/A --ref Phuc demo/B --outside demo/query_05 demo/query_06 demo/query_07
+python -B run.py demo-session
+```
+
+Hai ví dụ đầu trả `KNOWN_Duong`. Thêm một `--ref ID THU_MUC` cho mỗi người. ID phải duy nhất, không rỗng, không có khoảng trắng ở hai đầu và không dùng tên `query`. Đặt đường dẫn có dấu cách trong nháy kép. Các cờ cũ `--a`, `--b`, `--c` vẫn dùng được. Mỗi thư mục chứa metadata.json và raw.csv. Với API Python, truyền dict ID → Trial cho `SessionMatcher(refs, outsiders)` trong dsrm.session_match rồi gọi `.match(query_trial)`. Tạo lại SessionMatcher sau mỗi lần đổi danh sách.
+
+- `match-session` xếp hạng bằng F2. Ngưỡng mỗi phương pháp là điểm lớn nhất giữa các mẫu người ngoài và toàn bộ danh sách hiện tại. Chỉ dùng đối chứng từ người ngoài danh sách, tách khỏi query. Thiếu đối chứng thì trả `UNCERTAIN`. UUID và hash giúp phát hiện trùng lượt, người vận hành cần kiểm tra danh tính đối chứng.
+- Để xác nhận, F2 và D1 phải cùng chọn ứng viên và vượt ngưỡng tương ứng, hoặc Mahalanobis phải chọn ứng viên F2 và vượt ngưỡng riêng. F2 và D1 còn phải đồng thuận ở ít nhất 3/4 đoạn 30 giây. Với một người, mỗi phương pháp phải vượt điểm cao nhất của đối chứng tại đoạn tương ứng mới được tính phiếu.
+- Đọc `research_decision` để xem `KNOWN_<ID>`, `UNKNOWN` hoặc `UNCERTAIN`. `candidate` chỉ là người gần nhất. `decision` vẫn là null vì đây là bản nghiên cứu offline.
+- `match` chỉ xếp hạng. `match-v2` là nhánh thử nghiệm riêng, vẫn chấm điểm mọi số lượng người và trả `UNCERTAIN` khi số người khác ba vì ngưỡng cũ chưa được kiểm chứng ở quy mô đó.
+
+### Phạm vi kiểm thử
+
+Kết quả nghiên cứu ba trạng thái trước khi áp dụng quy tắc hai kết quả dưới đây dùng demo gốc có ba người. Cả hai chiều hiệu chuẩn đều xếp đúng 4/4 lượt quen, xác nhận đúng 3/4. Chiều đầu có 4/4 lượt người ngoài là UNKNOWN, chiều đảo có 1 UNKNOWN và 2 UNCERTAIN. Các lượt người ngoài trong demo thuộc cùng một người. Khi thử thêm 21 lượt ngoài danh sách khác ngày, hai chiều gán nhầm lần lượt 4 và 5 lượt. Bộ 21 lượt này không nằm trong ZIP. Các kiểm thử một và hai người dùng lại dữ liệu demo. Kiểm thử 33 hồ sơ dùng dữ liệu mô phỏng để kiểm tra xử lý danh sách, chưa đo độ chính xác trên 33 người thật.
+
+## Các phương pháp xếp hạng
+
 
 | File model | Kiến trúc riêng | Cách chạy test riêng | Kết quả chính |
 | --- | --- | --- | --- |
@@ -28,7 +72,7 @@ Ba lệnh test riêng ở bảng đầu mỗi lệnh kiểm **33 điểm cặp**
 python -B run.py match --query demo/query_03 --a demo/A --b demo/B --c demo/C --method F2
 ```
 
-Đưa dữ liệu riêng vào lệnh bằng cách thay bốn đường dẫn bằng bốn thư mục lượt đo chứa `raw.csv` và `metadata.json`. A, B, C là nhãn do người tích hợp ánh xạ với ba người khác nhau. Ví dụ với đường dẫn có dấu cách:
+Với ví dụ ba người, thay bốn đường dẫn bằng bốn thư mục lượt đo chứa `raw.csv` và `metadata.json`. A, B, C là nhãn do người tích hợp ánh xạ với ba người khác nhau. Ví dụ với đường dẫn có dấu cách:
 
 ```powershell
 python -B run.py match --query "D:/Thu mau/Query" --a "D:/Thu mau/Dang ky A" --b "D:/Thu mau/Dang ky B" --c "D:/Thu mau/Dang ky C"
@@ -63,7 +107,7 @@ flowchart LR
 | BME688 gas | `gas_resistance_ohm` | ln(Ω) |
 | BME688 RH | `humidity_pct` | %RH |
 
-1. Đọc export `robonose.dataset.v1` có `metadata.status = COMPLETE`, `metadata.trial_id` là UUID và các dòng raw cùng schema/UUID. `raw_sha256` trong metadata là tùy chọn. Khi có trường này, chương trình kiểm tra hash trước khi xử lý. Query và ba reference phải có UUID cùng hash riêng biệt.
+1. Đọc export `robonose.dataset.v1` có `metadata.status = COMPLETE`, `metadata.trial_id` là UUID và các dòng raw cùng schema/UUID. `raw_sha256` trong metadata là tùy chọn. Khi có trường này, chương trình kiểm tra hash trước khi xử lý. Query và mọi reference phải có UUID cùng hash riêng biệt.
 2. Giữ đúng `BASELINE` **60** điểm và `EXPOSURE` **120** điểm, kiểm `mono_s` với bước 1 giây ± 0,1 giây trong từng pha. Cả hai pha phải có `air_path_commanded = SAMPLE` và BASELINE kết thúc trước EXPOSURE. Mỗi kênh phải có trạng thái `OK`, `fresh`, `valid`; BME gas cần thêm `gas_valid`, `heater_stable`, `new_data`. Cờ `NEGATIVE` hoặc `ADC_LIMIT`, nếu xuất hiện trong cột quality tương ứng, làm kênh mất hợp lệ. Giá trị phải hữu hạn, bốn điện áp và gas phải dương, RH trong `[0, 100]`.
 3. Gọi \(g_c(x)\) là tín hiệu miền tính toán. Với BME gas, \(g_c(x)=\ln x\), nên **lấy log trước khi tính mốc và trước khi trừ mốc**. Các kênh khác giữ tuyến tính. `RECOVERY`, nhiệt độ, áp suất và các pha chờ khác nằm ngoài vector. Pipeline tính trực tiếp trên lưới 1 Hz, không có smoothing, MLP Guard, PCA hay CNN.
 4. Tính mốc nền cho từng lượt và từng kênh như bảng bên dưới. Cửa sổ D3 lấy tối đa 30 điểm cuối từ `BASELINE` và `WAIT_EXPOSURE` trong 30 giây trước mẫu `EXPOSURE` đầu tiên. Cần đủ 30 điểm hợp lệ, cùng đường khí `SAMPLE`, cadence 1 giây ± 0,1 giây và điểm cuối cách EXPOSURE 1 giây ± 0,1 giây. Nếu cửa sổ không đạt, D3 dùng median của 30 điểm BASELINE cuối và API ghi lý do vào `pre30_fallback`. F2 sử dụng mốc D3 sau fallback. D1 dùng riêng BASELINE.
@@ -83,14 +127,14 @@ Mỗi cấu hình so query \(q\) với từng reference \(r\) theo \(s(q,r)=-\sq
 | --- | --- |
 | `status` / `decision` | Chế độ nghiên cứu chưa hiệu chuẩn; `null` nghĩa là chưa có quyết định danh tính hay người lạ |
 | `methods.D1`, `methods.D3`, `methods.F2` | Kết quả độc lập của từng cấu hình được yêu cầu |
-| `ranking` | Ba dòng `slot`, `reference_id`, `score`, từ điểm cao đến thấp |
+| `ranking` | Mỗi người một dòng gồm `slot`, `reference_id`, `score`, từ điểm cao đến thấp |
 | `candidate` | Ứng viên Top-1; `null` nếu hai điểm đầu bằng nhau trong dung sai số `1e-7 + 1e-6 × max(abs(s1), abs(s2))` |
-| `maximum`, `margin` | Điểm cao nhất và hiệu với điểm nhì để chẩn đoán; chưa dùng làm ngưỡng vận hành |
+| `maximum`, `margin` | Điểm cao nhất và hiệu với điểm nhì (`null` khi chỉ có một người) để chẩn đoán; chưa dùng làm ngưỡng vận hành |
 | `methods.<model>.model_sha256` | SHA-256 của file model riêng đã nạp |
-| `pre30_fallback` | Lý do fallback từng lượt query/A/B/C; `null` nghĩa là cửa sổ trước EXPOSURE đạt QC |
+| `pre30_fallback` | Lý do fallback query và từng ID; `null` nghĩa là cửa sổ trước EXPOSURE đạt QC |
 | `artifact_sha256` | Hash cấu hình scale để tái lập lần chạy |
 
-Điểm là negative RMS trên từng cặp. Đọc `−0,21` là gần hơn `−0,31` trong cùng cấu hình và cùng artifact; các điểm này chưa hiệu chuẩn thành xác suất hay phần trăm nhận dạng. Khi tích hợp UI, hiển thị `candidate` là **ứng viên gần nhất**, lấy `decision` để điều khiển trạng thái xác minh. Với gói này, `decision = null` nên hiển thị trạng thái chưa xác minh.
+Điểm là negative RMS trên từng cặp. Đọc `−0,21` là gần hơn `−0,31` trong cùng cấu hình và cùng artifact; các điểm này chưa hiệu chuẩn thành xác suất hay phần trăm nhận dạng. Lệnh `match` chỉ xếp hạng. Để hiển thị người quen hoặc người lạ, dùng `verify` theo hướng dẫn đầu trang.
 
 Từ mã Python chạy trong thư mục bàn giao:
 
@@ -106,7 +150,7 @@ result = matcher.match(
 print(result["methods"]["F2"]["ranking"])
 ```
 
-Khi chạy nhiều query với cùng gallery, dùng `load_trial` cho ba reference một lần rồi truyền các đối tượng đã đọc vào `Matcher.rank(query_trial, reference_trials, method)`. Nếu đổi reference hoặc artifact, nạp lại trước khi chạy. Người tích hợp cần đối chiếu cấu hình thiết bị với nguồn benchmark (A0 TGS2602, A1 MQ3 #1, A2 MQ135 #2, A3 MQ3 #2, BME688, 1 Hz). Gói xác thực tín hiệu/schema và đường khí ghi trong raw; độ tương thích của một cấu hình thiết bị khác cần kiểm chứng riêng.
+Khi chạy nhiều query với cùng gallery, dùng `load_trial` cho các reference một lần rồi truyền các đối tượng đã đọc vào `Matcher.rank(query_trial, reference_trials, method)`. Nếu đổi reference hoặc artifact, nạp lại trước khi chạy. Người tích hợp cần đối chiếu cấu hình thiết bị với nguồn benchmark (A0 TGS2602, A1 MQ3 #1, A2 MQ135 #2, A3 MQ3 #2, BME688, 1 Hz). Gói xác thực tín hiệu/schema và đường khí ghi trong raw; độ tương thích của một cấu hình thiết bị khác cần kiểm chứng riêng.
 
 ## 4. Kết quả thực nghiệm
 
@@ -129,7 +173,7 @@ D3 tốt nhất khác phiên theo OSCR và Gallery AUROC. F2 có OSCR demo cao n
 | [run.py](run.py) | CLI demo và đối sánh một lượt |
 | [D1.json](models/D1.json), [D3.json](models/D3.json), [F2.json](models/F2.json) | Ba file model mà CLI/API nạp riêng theo cấu hình được chọn |
 | [dsrm/preprocessing.py](dsrm/preprocessing.py) | Adapter raw, QC, mốc nền và Response720 |
-| [dsrm/__init__.py](dsrm/__init__.py) | Nạp artifact, negative RMS, xếp hạng A/B/C và API |
+| [dsrm/__init__.py](dsrm/__init__.py) | Nạp artifact, negative RMS, xếp hạng theo ID và API |
 | [artifacts/response720.json](artifacts/response720.json) | Cấu hình sáu kênh và scale cố định |
 | [artifacts/benchmark.json](artifacts/benchmark.json) | Số liệu gốc rút gọn và kết quả đối chiếu bản đóng gói |
 | [demo/](demo/) | Dữ liệu mẫu, metadata và điểm đối chứng |

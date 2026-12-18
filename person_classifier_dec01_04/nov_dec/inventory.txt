@@ -1,0 +1,13 @@
+def validate(doc):
+    items = doc['included']
+    if any(len(set(i[k] for i in items)) != len(items) for k in ('uuid','sha256')):
+        raise ValueError('Duplicate trials')
+    for i, row in enumerate(items, 1):
+        if row['source'] != f'{i:03d}' or not '2026-11-01' <= row['day'] <= '2026-12-04':
+            raise ValueError('Invalid source or date')
+        meta = (DATA / row['source'] / 'metadata.json').read_bytes()
+        m = json.loads(meta)
+        if (digest(meta) != row['metadata_sha256'] or m['trial_id'] != row['uuid']
+                or m['started_at'] != row['time'] or m['session_id'] != row['session']
+                or label(m['name']) != row['person']):
+            raise ValueError('Metadata mismatch')

@@ -1,0 +1,82 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Báo cáo</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>RoboNose · Phân loại 13 người từ dữ liệu tháng 11–12/2026</h1>
+<p><strong>Hai model dùng thử đã học đủ 152 lượt của 13 người trong 34 phiên.</strong> M15E đúng 11/13 lượt demo (84,62%) khi học từ 139 lượt còn lại. Có 12/13 lượt demo có ví dụ cùng người trong cùng phiên học. Nếu giữ lại toàn bộ ngày của mẫu cần đoán, M15E chỉ đúng 12/136 và M25 đúng 16/136. Chưa đủ bằng chứng để dùng xác thực danh tính trên phiên mới.</p>
+<p><a href="00_DOC_TRUOC.txt">Hướng dẫn</a> · <a href="03_XEP_HANG.html">Xếp hạng</a> · <a href="classifier/manifest.json">Danh mục và mã băm</a> · <a href="classifier/results/evaluation.json">Điểm từng người theo từng lượt</a></p>
+<h2>1. Dữ liệu đã học</h2>
+<p>Đọc theo ngày bắt đầu trong metadata từ 01/11 đến hết 04/12/2026. Ngày sớm nhất có dữ liệu là 07/11. Có 273 bản xuất, trong đó 72 bản trùng UUID đã được đối chiếu metadata và SHA-256 raw. Hai ZIP lưu trữ trong data không có thêm UUID lượt mới. Trong 201 lượt riêng biệt, loại 16 mẫu không khí, 13 mẫu cà phê riêng, 8 lượt thiếu nhãn người, 8 lượt hủy, 3 lượt lỗi và 1 lượt chưa chốt. Các bản sao và lý do loại nằm trong manifest.</p>
+<p>Giữ cả 9 lượt có tên người kèm cà phê theo nhãn dự án. Hợp nhất bí danh theo bảng trong dataset.py, bao gồm PhucLuu vào Phúc, aDuong vào Dương. Giữ cách viết Tan và Lam từ dữ liệu gốc. Tên chỉ dùng để gán nhãn. Model không dùng đường dẫn, thời gian, độ dài WAIT, UUID hay thứ tự thu để dự đoán.</p>
+<div class="scroll"><table>
+<tr><th>Người</th><th>Tháng 11</th><th>01–04/12</th><th>Tổng</th><th>Số ngày</th><th>Số phiên</th></tr>
+<tr><td>Anh</td><td>0</td><td>3</td><td>3</td><td>1</td><td>1</td></tr>
+<tr><td>Châu</td><td>7</td><td>5</td><td>12</td><td>2</td><td>3</td></tr>
+<tr><td>Cúc</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Dương</td><td>17</td><td>2</td><td>19</td><td>7</td><td>9</td></tr>
+<tr><td>Huy</td><td>0</td><td>7</td><td>7</td><td>1</td><td>2</td></tr>
+<tr><td>Lam</td><td>5</td><td>0</td><td>5</td><td>1</td><td>1</td></tr>
+<tr><td>Phúc</td><td>16</td><td>2</td><td>18</td><td>4</td><td>6</td></tr>
+<tr><td>Quốc</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Sơn</td><td>10</td><td>5</td><td>15</td><td>3</td><td>3</td></tr>
+<tr><td>Tan</td><td>15</td><td>0</td><td>15</td><td>3</td><td>3</td></tr>
+<tr><td>Toàn</td><td>9</td><td>7</td><td>16</td><td>4</td><td>4</td></tr>
+<tr><td>Tuấn</td><td>5</td><td>6</td><td>11</td><td>2</td><td>2</td></tr>
+<tr><td>Tài</td><td>21</td><td>7</td><td>28</td><td>8</td><td>12</td></tr>
+<tr><td><strong>Tổng</strong></td><td><strong>108</strong></td><td><strong>44</strong></td><td><strong>152</strong></td><td><strong>15</strong></td><td><strong>34</strong></td></tr>
+</table></div>
+<h2>2. Kiến trúc và thay đổi so với bản tháng 12</h2>
+<p><strong>Lý do điều chỉnh M15.</strong> Có 35 lượt người chỉ ghi được 3, 5 hoặc 30 điểm RECOVERY. M15 cũ cần đủ 60 điểm để tính đặc trưng cuối. M15E thay đặc trưng ấy bằng chênh lệch cuối và đầu EXPOSURE. Cả hai model mới chỉ dùng 60 giây BASELINE và 120 giây EXPOSURE. Không bù dữ liệu thiếu, không sửa raw và không thay quy trình thu phần cứng.</p>
+<p>1. Kiểm tra bản xuất HARDWARE đã hoàn thành, schema v1, UUID khớp, thứ tự pha, 1 Hz với sai số 0,1 giây, PWM 80%, đường SAMPLE, ánh xạ ADC, profile BME, cờ mới và hợp lệ. Đọc A0 TGS2602, A1 MQ3 số 1, A2 MQ135 số 2, A3 MQ3 số 2, log tự nhiên điện trở khí BME688 và độ ẩm tương đối.</p>
+<p>2. Chia EXPOSURE thành 8 cửa sổ 15 giây. Khối mức tuyệt đối gồm 8 × 5 giá trị trung bình của bốn kênh analog và log gas. Mỗi lượt tạo một vector duy nhất.</p>
+<p>3. <strong>M15E, 48 chiều</strong> dùng 95% khối mức tuyệt đối và 5% khối 8 đặc trưng MQ3. Trên A1 và A3, tính trung bình 30 giây đầu, 60 giây giữa và 30 giây cuối so với trung vị 30 giây cuối nền, rồi thêm mức cuối trừ mức đầu.</p>
+<p>4. <strong>M25, 88 chiều</strong> giữ kiến trúc cũ, học lại tham số. Dùng 75% khối mức tuyệt đối và 25% từ 8 × 6 trung bình sau khi trừ trung bình 30 giây nền cuối trên từng kênh. Khối này có thêm RH.</p>
+<p>5. Trong từng lần chia, học trung bình và độ lệch chuẩn từng chiều bằng các lượt train. Khoảng cách là tổng có trọng số của sai số bình phương trung bình từng khối sau chuẩn hóa. Điểm một người bằng âm khoảng cách nhỏ nhất tới các mẫu của người đó. Điểm cao nhất thắng. Không diễn giải điểm như xác suất. B00 chỉ dùng trung vị 30 giây nền cuối để kiểm tra mức phụ thuộc vào môi trường.</p>
+<h2>3. Kiểm thử và ý nghĩa kết quả</h2>
+<div class="scroll"><table>
+<tr><th>Cách chấm</th><th>M15E</th><th>M25</th><th>Đối chứng B00</th></tr>
+<tr><td>Bỏ phiên trong 139 lượt phát triển</td><td>29/131</td><td>26/131</td><td>29/131</td></tr>
+<tr><td>13 lượt demo</td><td>11/13 · 84,62%</td><td>9/13 · 69,23%</td><td>7/13 · 53,85%</td></tr>
+<tr><td>Bỏ từng lượt</td><td>110/151 · 72,85%</td><td>108/151 · 71,52%</td><td>108/151 · 71,52%</td></tr>
+<tr><td>Bỏ toàn bộ phiên</td><td>30/143 · 20,98%</td><td>29/143 · 20,28%</td><td>27/143 · 18,88%</td></tr>
+<tr><td>Bỏ toàn bộ ngày</td><td>12/136 · 8,82%</td><td>16/136 · 11,76%</td><td>13/136 · 9,56%</td></tr>
+<tr><td>Học tháng 11 rồi thử tháng 12</td><td>3/34 · 8,82%</td><td>7/34 · 20,59%</td><td>3/34 · 8,82%</td></tr>
+</table></div>
+<p><strong>Tách bản demo và bản cuối.</strong> Hai bản dev học 139 lượt. Giữ lượt cuối từng người có ít nhất hai lượt cùng tất cả lượt xác minh. Tài có hai lượt xác minh. Quốc chỉ có một lượt nên luôn ở tập học. Chia theo thứ tự của từng người, các người khác có thể có mẫu học muộn hơn thời điểm query. Mười lượt tháng 12 đã từng được phân tích trong phiên bản trước. Đây là đánh giá hồi cứu. Hai bản full học cả 152 lượt và chưa có tập mới độc lập để chấm.</p>
+<p>Chỉ chấm khi người cần đoán có ví dụ trong phần học. Mọi người có trong phần học đều được cạnh tranh. Bỏ từng lượt không chấm được Quốc. Bỏ phiên thiếu Anh, Lam và Quốc. Bỏ ngày thiếu thêm Huy. Khi huấn luyện bằng 108 lượt tháng 11, Huy và Anh chưa xuất hiện nên 10 lượt của họ không được tính vào 34 lượt tháng 12 chấm được. M25 đúng 5 lượt Tài và 2 lượt Phúc. M15E chỉ đúng 3 lượt Tài.</p>
+<h2>4. Từng lượt demo và nguyên nhân sai</h2>
+<div class="scroll"><table>
+<tr><th>Lượt</th><th>Nhãn thật</th><th>M15E</th><th>M25</th></tr>
+<tr><td>17/11 18:29</td><td>Lam</td><td>Lam</td><td><strong>Châu</strong></td></tr>
+<tr><td>30/11 16:06</td><td>Tan</td><td>Tan</td><td>Tan</td></tr>
+<tr><td>30/11 16:37</td><td>Cúc</td><td><strong>Toàn</strong></td><td><strong>Tan</strong></td></tr>
+<tr><td>01/12 11:18</td><td>Châu</td><td>Châu</td><td><strong>Tài</strong></td></tr>
+<tr><td>01/12 19:04</td><td>Sơn</td><td>Sơn</td><td>Sơn</td></tr>
+<tr><td>02/12 10:05</td><td>Anh</td><td>Anh</td><td>Anh</td></tr>
+<tr><td>02/12 10:17</td><td>Toàn</td><td><strong>Anh</strong></td><td><strong>Huy</strong></td></tr>
+<tr><td>03/12 10:53</td><td>Tuấn</td><td>Tuấn</td><td>Tuấn</td></tr>
+<tr><td>04/12 13:24</td><td>Huy</td><td>Huy</td><td>Huy</td></tr>
+<tr><td>04/12 16:11</td><td>Dương</td><td>Dương</td><td>Dương</td></tr>
+<tr><td>04/12 16:20</td><td>Phúc</td><td>Phúc</td><td>Phúc</td></tr>
+<tr><td>04/12 16:27</td><td>Tài</td><td>Tài</td><td>Tài</td></tr>
+<tr><td>04/12 16:39</td><td>Tài</td><td>Tài</td><td>Tài</td></tr>
+</table></div>
+<p>Trên demo, macro recall của M15E là 83,33% và macro F1 là 80,56%. M25 lần lượt đạt 66,67% và 59,44%. Tính trung bình trên 12 người có lượt thử.</p>
+<p>• <strong>Cúc</strong> có hai lượt cách nhau 13 ngày và là người duy nhất trong demo không có mẫu cùng phiên ở tập học. Cả hai model đều sai. <strong>Toàn</strong> có một lượt cùng phiên nhưng biên độ A1 thay đổi mạnh. Lúc 09:57 mức A1 khi tiếp xúc giảm khoảng 4 mV so với nền, lúc 10:17 lại tăng khoảng 16 mV.</p>
+<p>• <strong>Môi trường và trôi nền.</strong> Chỉ dùng nền cũng đúng 108/151 khi bỏ từng lượt. Khi bỏ phiên, kết quả giảm mạnh ngay cả với M15E. Nhiều lượt gần nhau có thể giống nhau do điều kiện đo. Chưa xác định được nguyên nhân vật lý từ dữ liệu này.</p>
+<p>• <strong>Hướng cải thiện.</strong> Đo thêm Quốc và Cúc, thu xen kẽ người trong nhiều phiên, có mẫu không khí trước và giữa phiên. Tách điều kiện có cà phê và không cà phê để đo ảnh hưởng. Khóa một ngày kiểm tra hoàn toàn mới trước khi chọn trọng số hoặc thử bù trôi theo blank. Hệ thống luôn chọn một trong 13 lớp và chưa có cơ chế xác minh người lạ.</p>
+<h2>5. Tệp bàn giao</h2>
+<p><a href="classifier/models/M15E_full.json">Model M15E đủ 152 lượt</a> · <a href="classifier/models/M25_full.json">Model M25 đủ 152 lượt</a> · <a href="classifier/predict.py">Mã dự đoán</a> · <a href="classifier/train.py">Mã huấn luyện</a> · <a href="classifier/test_classifier.py">Bộ kiểm thử</a>. Bản Python có 7 kiểm thử. Bản HTML đối chiếu 13 lượt × 13 điểm × 2 model với kết quả Python.</p></article></main></html>

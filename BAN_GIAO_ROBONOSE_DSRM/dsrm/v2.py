@@ -1,4 +1,4 @@
-"""Experimental three-reference DSRM verifier, using only the Python standard library."""
+"""Experimental variable-gallery DSRM verifier, using only the Python standard library."""
 from dataclasses import dataclass
 from datetime import datetime
 import json
@@ -6,7 +6,7 @@ import math
 from pathlib import Path
 import statistics
 
-from . import Matcher, MODEL_DIR, SLOTS, load_trial, negative_rms
+from . import Matcher, MODEL_DIR, load_trial, negative_rms, top_gap, validate_gallery, validate_trials
 from .preprocessing import CHANNELS, Trial
 
 
@@ -122,27 +122,22 @@ def prepare(trial, scale, factor, blank=None):
 
 
 def compare(query, references):
-    if set(references) != set(SLOTS):
-        raise ValueError("Expected three slots A/B/C")
+    validate_gallery(references)
     samples = [query, *references.values()]
     ids = {sample.trial.uuid for sample in samples}
-    hashes = {sample.trial.raw_sha256 for sample in samples}
-    if len(ids) != 4 or len(hashes) != 4:
-        raise ValueError("Expected four distinct trials")
+    validate_trials([sample.trial for sample in samples])
     blanks = {sample.blank_id for sample in samples}
     if ids & blanks or (None in blanks and len(blanks) > 1):
         raise ValueError("Inconsistent blank controls")
     ranking = []
-    for slot in SLOTS:
-        ref = references[slot]
+    for slot, ref in references.items():
         ranking.append({"slot": slot, "reference_id": ref.trial.uuid,
                         "rms": negative_rms(query.response, ref.response),
                         "mahalanobis": negative_rms(query.whitened, ref.whitened),
                         "kinetic": negative_rms(query.kinetic, ref.kinetic)})
     ranking.sort(key=lambda r: -r["rms"])
-    first, second = ranking[:2]
-    margin = first["rms"] - second["rms"]
-    tied = margin <= 1e-7 + 1e-6 * max(abs(first["rms"]), abs(second["rms"]))
+    first = ranking[0]
+    margin, tied = top_gap(ranking, "rms")
     reasons = []
     if tied:
         reasons.append("TIED")
@@ -216,6 +211,7 @@ def load_verifier(matcher):
 
 
 def match_v2(query, references, *, kinetic=False, pilot_check=None, data=None):
+    validate_gallery(references)
     matcher = Matcher()
     model = load_verifier(matcher)
     factor = model["factor"]
@@ -228,7 +224,9 @@ def match_v2(query, references, *, kinetic=False, pilot_check=None, data=None):
     metric = "combined" if kinetic else "mahalanobis"
     if blanks:
         result["reasons"].append("BLANK_THRESHOLD_UNAVAILABLE")
-    thresholds = None if blanks else model["thresholds"][metric]
+    if len(references) != 3:
+        result["reasons"].append("GALLERY_THRESHOLD_UNAVAILABLE")
+    thresholds = None if blanks or len(references) != 3 else model["thresholds"][metric]
     return {**result, "status": "RESEARCH_ONLY_UNCALIBRATED", "decision": None,
             "metric": metric, "score": result[metric], "thresholds": thresholds,
             "research_decision": research_decision(result, result[metric], thresholds),

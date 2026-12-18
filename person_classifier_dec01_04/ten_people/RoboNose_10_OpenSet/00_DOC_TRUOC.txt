@@ -1,0 +1,15 @@
+﻿ROBONOSE · 10 NGƯỜI · KIỂM TRA NGÀY 18/12/2026
+
+Giải nén toàn bộ và nhấp đúp 01_MO_DEMO.html trong Chrome hoặc Edge.
+Chạy được ngoại tuyến, không cần cài Python, không kết nối thiết bị.
+
+1. Bấm “Chạy 7 lượt ngày 18/12” để chấm Dương, Phúc và Tài.
+2. Bấm “Chạy thử người ngoài” để chấm Quốc, Cúc và Anh.
+3. Thử lượt khác bằng cách chọn đồng thời raw.csv và metadata.json.
+4. Đọc 02_BAO_CAO.html để xem các ca sai và cách chọn ngưỡng.
+
+Cả hai model đều trả Người lạ cho cả 6 lượt ngoài danh sách và từ chối
+nhầm cả 7 lượt người quen ngày 18/12. Chưa dùng được để xác thực danh tính.
+Tập demo 11 lượt là dữ liệu cũ, dùng model riêng học 135 lượt.
+
+Gói có tên và dữ liệu cá nhân. Chỉ chuyển cho người có quyền tiếp cận.

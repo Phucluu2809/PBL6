@@ -1,0 +1,3344 @@
+{
+  "rows": [
+    {
+      "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+      "started_at": "2026-11-17T19:52:01.033472+07:00",
+      "group": "outside",
+      "truth": "Cúc",
+      "sha256": "286afc063628917d3b80a925ac38ff47d0ecdb48260c7c5720215b5811ba506c",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 0.03993962380378557,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 0.1718362246168474
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.13189660081306182
+            },
+            {
+              "person": "Sơn",
+              "score": 0.1291474167449248
+            },
+            {
+              "person": "Phúc",
+              "score": 0.12399477950464047
+            },
+            {
+              "person": "Dương",
+              "score": 0.1108502453158281
+            },
+            {
+              "person": "Tài",
+              "score": 0.10647361789918501
+            },
+            {
+              "person": "Tan",
+              "score": 0.10565007781625195
+            },
+            {
+              "person": "Toàn",
+              "score": 0.055008509507168124
+            },
+            {
+              "person": "Huy",
+              "score": 0.03912805944055944
+            },
+            {
+              "person": "Lam",
+              "score": 0.02601446834153291
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 0.08708489464093096,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 0.17430593608321865
+            },
+            {
+              "person": "Sơn",
+              "score": 0.08722104144228769
+            },
+            {
+              "person": "Tài",
+              "score": 0.06401927979385345
+            },
+            {
+              "person": "Phúc",
+              "score": 0.05474683496724899
+            },
+            {
+              "person": "Tan",
+              "score": 0.05381548764756458
+            },
+            {
+              "person": "Dương",
+              "score": 0.023102452032808876
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.01753013381227908
+            },
+            {
+              "person": "Huy",
+              "score": 0.014024569133638747
+            },
+            {
+              "person": "Toàn",
+              "score": -0.017737445483561667
+            },
+            {
+              "person": "Lam",
+              "score": -0.03182490225064492
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 12.367580456129094,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 34.14636724281229
+            },
+            {
+              "person": "Lam",
+              "score": 21.778786786683195
+            },
+            {
+              "person": "Sơn",
+              "score": 15.852062821403315
+            },
+            {
+              "person": "Tài",
+              "score": 11.746697423069005
+            },
+            {
+              "person": "Tan",
+              "score": 9.507168594167048
+            },
+            {
+              "person": "Dương",
+              "score": 4.849205031795429
+            },
+            {
+              "person": "Phúc",
+              "score": 2.8396598740035373
+            },
+            {
+              "person": "Tuấn",
+              "score": 1.3858138628259038
+            },
+            {
+              "person": "Toàn",
+              "score": -4.5440413930246
+            },
+            {
+              "person": "Huy",
+              "score": -7.234834995687603
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 1.513177571393372,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 2.6998764417915817
+            },
+            {
+              "person": "Dương",
+              "score": 1.1866988703982098
+            },
+            {
+              "person": "Toàn",
+              "score": 0.7245601615206081
+            },
+            {
+              "person": "Tài",
+              "score": 0.670549500113385
+            },
+            {
+              "person": "Tan",
+              "score": 0.49222174569608196
+            },
+            {
+              "person": "Phúc",
+              "score": -0.8196671750298348
+            },
+            {
+              "person": "Huy",
+              "score": -1.239055642187772
+            },
+            {
+              "person": "Tuấn",
+              "score": -1.4765311037057915
+            },
+            {
+              "person": "Sơn",
+              "score": -2.147249925606886
+            },
+            {
+              "person": "Lam",
+              "score": -3.1242455017489252
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Dương",
+          "margin": 0.03508185501291661,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Dương",
+              "score": 0.6171749981275405
+            },
+            {
+              "person": "Sơn",
+              "score": 0.5820931431146239
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.574573344248321
+            },
+            {
+              "person": "Châu",
+              "score": 0.5740221030737376
+            },
+            {
+              "person": "Lam",
+              "score": 0.540003166245964
+            },
+            {
+              "person": "Toàn",
+              "score": 0.5276967544645652
+            },
+            {
+              "person": "Tan",
+              "score": 0.5274617428746955
+            },
+            {
+              "person": "Tài",
+              "score": 0.3564492956533701
+            },
+            {
+              "person": "Huy",
+              "score": 0.3204741451647956
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1498690004795901
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+      "started_at": "2026-11-25T16:33:57.941473+07:00",
+      "group": "outside",
+      "truth": "Quốc",
+      "sha256": "17b6323ed6f4f0ed52b1f022bfcbbb41bad2534f8acf77ab6d7a21a315ddda23",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.04206873334267483,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.22461556686170225
+            },
+            {
+              "person": "Huy",
+              "score": 0.18254683351902742
+            },
+            {
+              "person": "Dương",
+              "score": 0.12845246891840462
+            },
+            {
+              "person": "Sơn",
+              "score": 0.12685593605016537
+            },
+            {
+              "person": "Châu",
+              "score": 0.09032093480333622
+            },
+            {
+              "person": "Toàn",
+              "score": 0.06528782273263449
+            },
+            {
+              "person": "Phúc",
+              "score": 0.05972946034058023
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.04833949561427399
+            },
+            {
+              "person": "Tan",
+              "score": 0.03692578140827526
+            },
+            {
+              "person": "Lam",
+              "score": 0.036925699751600094
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.002336919042845609,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.2648682064366508
+            },
+            {
+              "person": "Dương",
+              "score": 0.2625312873938052
+            },
+            {
+              "person": "Lam",
+              "score": 0.16865980742550776
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.11725750341183787
+            },
+            {
+              "person": "Phúc",
+              "score": 0.11340143087947023
+            },
+            {
+              "person": "Sơn",
+              "score": 0.06357273786012486
+            },
+            {
+              "person": "Huy",
+              "score": 0.0383369947210533
+            },
+            {
+              "person": "Châu",
+              "score": 0.03377178186702012
+            },
+            {
+              "person": "Toàn",
+              "score": -0.04246904247037912
+            },
+            {
+              "person": "Tan",
+              "score": -0.053837620129495806
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 2.7192959511445167,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.9371543780989864
+            },
+            {
+              "person": "Sơn",
+              "score": -1.7821415730455303
+            },
+            {
+              "person": "Lam",
+              "score": -3.536757067955925
+            },
+            {
+              "person": "Châu",
+              "score": -5.672002257164092
+            },
+            {
+              "person": "Dương",
+              "score": -5.960657495572946
+            },
+            {
+              "person": "Toàn",
+              "score": -7.873987619798095
+            },
+            {
+              "person": "Huy",
+              "score": -9.055081337341543
+            },
+            {
+              "person": "Tuấn",
+              "score": -10.878314880883725
+            },
+            {
+              "person": "Phúc",
+              "score": -15.276348800637686
+            },
+            {
+              "person": "Tan",
+              "score": -24.07508077983232
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Dương",
+          "margin": 0.12700789449917393,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Dương",
+              "score": 2.052654804126803
+            },
+            {
+              "person": "Lam",
+              "score": 1.925646909627629
+            },
+            {
+              "person": "Phúc",
+              "score": 1.7450138311844676
+            },
+            {
+              "person": "Sơn",
+              "score": 1.430577812985364
+            },
+            {
+              "person": "Tài",
+              "score": 0.9419220042812417
+            },
+            {
+              "person": "Châu",
+              "score": -0.7888594933686541
+            },
+            {
+              "person": "Tan",
+              "score": -1.1891057409412726
+            },
+            {
+              "person": "Tuấn",
+              "score": -2.3583298658681304
+            },
+            {
+              "person": "Huy",
+              "score": -2.8320295904417288
+            },
+            {
+              "person": "Toàn",
+              "score": -3.1680151097337212
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tan",
+          "margin": 0.06136773804217471,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Tan",
+              "score": 0.4660360078915754
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.4046682698494007
+            },
+            {
+              "person": "Toàn",
+              "score": 0.3927068223597309
+            },
+            {
+              "person": "Tài",
+              "score": 0.30513954307783236
+            },
+            {
+              "person": "Huy",
+              "score": 0.2690579119506975
+            },
+            {
+              "person": "Dương",
+              "score": 0.20921367161359772
+            },
+            {
+              "person": "Châu",
+              "score": 0.20148742795399155
+            },
+            {
+              "person": "Sơn",
+              "score": 0.18324626269101826
+            },
+            {
+              "person": "Lam",
+              "score": 0.034545136551010866
+            },
+            {
+              "person": "Phúc",
+              "score": -0.17838552337170463
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+      "started_at": "2026-11-30T16:37:48.740727+07:00",
+      "group": "outside",
+      "truth": "Cúc",
+      "sha256": "1f1b0a18c63131a5f9cff519abd0b72875ab1c1a8144e9737dd163329a5e2f7e",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 0.02128920031476131,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 0.1938257824556289
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1725365821408676
+            },
+            {
+              "person": "Tài",
+              "score": 0.16996333656329013
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.1530905624117918
+            },
+            {
+              "person": "Tan",
+              "score": 0.1109568472443738
+            },
+            {
+              "person": "Dương",
+              "score": 0.08634349707748087
+            },
+            {
+              "person": "Huy",
+              "score": 0.050593668086500655
+            },
+            {
+              "person": "Châu",
+              "score": 0.03324976098438486
+            },
+            {
+              "person": "Sơn",
+              "score": 0.02818725657109735
+            },
+            {
+              "person": "Lam",
+              "score": 0.0012527064645839778
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.002846747691187562,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.19246483610046708
+            },
+            {
+              "person": "Toàn",
+              "score": 0.18961808840927952
+            },
+            {
+              "person": "Dương",
+              "score": 0.163217840472983
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1608703401909529
+            },
+            {
+              "person": "Tan",
+              "score": 0.15450413679168531
+            },
+            {
+              "person": "Tài",
+              "score": 0.01656696066217324
+            },
+            {
+              "person": "Châu",
+              "score": -0.0008970469713533592
+            },
+            {
+              "person": "Lam",
+              "score": -0.02263661690570968
+            },
+            {
+              "person": "Sơn",
+              "score": -0.03049565241960307
+            },
+            {
+              "person": "Huy",
+              "score": -0.08200423688974542
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "Tan",
+          "display": "Tan",
+          "top1": "Tan",
+          "margin": 13.676622184156635,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tan",
+              "score": 19.844142453803887
+            },
+            {
+              "person": "Dương",
+              "score": 6.167520269647253
+            },
+            {
+              "person": "Tài",
+              "score": 5.132287660551379
+            },
+            {
+              "person": "Tuấn",
+              "score": 4.474421516714976
+            },
+            {
+              "person": "Toàn",
+              "score": 2.7181111607710697
+            },
+            {
+              "person": "Phúc",
+              "score": -1.040587707301036
+            },
+            {
+              "person": "Châu",
+              "score": -5.373422327514673
+            },
+            {
+              "person": "Sơn",
+              "score": -6.746178643095086
+            },
+            {
+              "person": "Lam",
+              "score": -9.526254927542503
+            },
+            {
+              "person": "Huy",
+              "score": -13.958196108758845
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.9580293230357717,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 2.461161406348804
+            },
+            {
+              "person": "Toàn",
+              "score": 1.5031320833130324
+            },
+            {
+              "person": "Dương",
+              "score": 1.3357442048127293
+            },
+            {
+              "person": "Tan",
+              "score": 0.7942729956690725
+            },
+            {
+              "person": "Tài",
+              "score": 0.24742093333368048
+            },
+            {
+              "person": "Phúc",
+              "score": -1.1994110589543823
+            },
+            {
+              "person": "Sơn",
+              "score": -1.2606314745565839
+            },
+            {
+              "person": "Huy",
+              "score": -1.706269997247408
+            },
+            {
+              "person": "Châu",
+              "score": -2.134499213078337
+            },
+            {
+              "person": "Lam",
+              "score": -2.947060271848235
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 0.0012012004985042513,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 0.6335669927939092
+            },
+            {
+              "person": "Tan",
+              "score": 0.6323657922954049
+            },
+            {
+              "person": "Dương",
+              "score": 0.5477249006019754
+            },
+            {
+              "person": "Sơn",
+              "score": 0.5331967362519278
+            },
+            {
+              "person": "Lam",
+              "score": 0.496667312448245
+            },
+            {
+              "person": "Toàn",
+              "score": 0.39153278587946583
+            },
+            {
+              "person": "Tài",
+              "score": 0.3631067243657987
+            },
+            {
+              "person": "Phúc",
+              "score": 0.2998824234626002
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.26962123649359987
+            },
+            {
+              "person": "Huy",
+              "score": 0.15860637243355435
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+      "started_at": "2026-12-02T09:39:56.031433+07:00",
+      "group": "outside",
+      "truth": "Anh",
+      "sha256": "4804a52feab8bdaab607e3e9c0549c5c51321a800acf7cefec25443346bb420a",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.06694722812457213,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.25285400340413405
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.18590677527956193
+            },
+            {
+              "person": "Toàn",
+              "score": 0.1658531623904908
+            },
+            {
+              "person": "Tan",
+              "score": 0.0833871627294709
+            },
+            {
+              "person": "Huy",
+              "score": 0.08328280177891331
+            },
+            {
+              "person": "Dương",
+              "score": 0.0747881438120891
+            },
+            {
+              "person": "Châu",
+              "score": 0.07260416311010393
+            },
+            {
+              "person": "Sơn",
+              "score": 0.05576961617245797
+            },
+            {
+              "person": "Lam",
+              "score": 0.01680417132277804
+            },
+            {
+              "person": "Phúc",
+              "score": 0.008749999999999999
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.16748717467620963,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.31887432475505373
+            },
+            {
+              "person": "Tan",
+              "score": 0.1513871500788441
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.10101626618015104
+            },
+            {
+              "person": "Phúc",
+              "score": 0.09276317204196152
+            },
+            {
+              "person": "Toàn",
+              "score": 0.07838188261953583
+            },
+            {
+              "person": "Huy",
+              "score": 0.057927859335679455
+            },
+            {
+              "person": "Sơn",
+              "score": 0.03878631267631084
+            },
+            {
+              "person": "Dương",
+              "score": 0.01733627255310252
+            },
+            {
+              "person": "Lam",
+              "score": 0.002668085579424488
+            },
+            {
+              "person": "Châu",
+              "score": -0.022898109198679087
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 1.8141439381172972,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 8.830486325569108
+            },
+            {
+              "person": "Tuấn",
+              "score": 7.016342387451811
+            },
+            {
+              "person": "Toàn",
+              "score": 6.301559351894571
+            },
+            {
+              "person": "Sơn",
+              "score": 1.101034744824915
+            },
+            {
+              "person": "Tan",
+              "score": -0.6891089088903826
+            },
+            {
+              "person": "Châu",
+              "score": -2.9904926927483757
+            },
+            {
+              "person": "Lam",
+              "score": -4.075748884474384
+            },
+            {
+              "person": "Huy",
+              "score": -9.702534965651106
+            },
+            {
+              "person": "Dương",
+              "score": -13.476808372948454
+            },
+            {
+              "person": "Phúc",
+              "score": -42.41370367134577
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 0.1217063503637914,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 2.786129217418177
+            },
+            {
+              "person": "Tuấn",
+              "score": 2.6644228670543857
+            },
+            {
+              "person": "Tài",
+              "score": 2.1946085604334202
+            },
+            {
+              "person": "Châu",
+              "score": 1.9918599844265894
+            },
+            {
+              "person": "Huy",
+              "score": 1.510263018082533
+            },
+            {
+              "person": "Sơn",
+              "score": 0.4296953575387267
+            },
+            {
+              "person": "Tan",
+              "score": -0.2668841238326741
+            },
+            {
+              "person": "Lam",
+              "score": -2.162584465992089
+            },
+            {
+              "person": "Dương",
+              "score": -2.353753390723975
+            },
+            {
+              "person": "Phúc",
+              "score": -4.903350514500869
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 0.0069957342459979754,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 0.5016968512657394
+            },
+            {
+              "person": "Sơn",
+              "score": 0.4947011170197414
+            },
+            {
+              "person": "Tài",
+              "score": 0.33265630568800725
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.3287320646662883
+            },
+            {
+              "person": "Dương",
+              "score": 0.28120877789639936
+            },
+            {
+              "person": "Lam",
+              "score": 0.26425785034800003
+            },
+            {
+              "person": "Tan",
+              "score": 0.10999329430481153
+            },
+            {
+              "person": "Toàn",
+              "score": 0.07234939154430366
+            },
+            {
+              "person": "Huy",
+              "score": -0.44566597106490063
+            },
+            {
+              "person": "Phúc",
+              "score": -0.48344343880360857
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+      "started_at": "2026-12-02T09:49:14.506433+07:00",
+      "group": "outside",
+      "truth": "Anh",
+      "sha256": "b5861494f3661f84e2f1e01704658495ffceee4fae3294e552b52de8be86b91c",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.012432089927275708,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.19778532231151633
+            },
+            {
+              "person": "Toàn",
+              "score": 0.18535323238424062
+            },
+            {
+              "person": "Huy",
+              "score": 0.14336074927078818
+            },
+            {
+              "person": "Châu",
+              "score": 0.13868585094537775
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.1122669874028545
+            },
+            {
+              "person": "Tan",
+              "score": 0.06931709115683211
+            },
+            {
+              "person": "Dương",
+              "score": 0.06487849346320673
+            },
+            {
+              "person": "Sơn",
+              "score": 0.05367403184115856
+            },
+            {
+              "person": "Phúc",
+              "score": 0.027175534759441223
+            },
+            {
+              "person": "Lam",
+              "score": 0.007502706464583978
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.05074657611511013,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.25189649638123174
+            },
+            {
+              "person": "Toàn",
+              "score": 0.2011499202661216
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.1895609744165547
+            },
+            {
+              "person": "Sơn",
+              "score": 0.08417456341753313
+            },
+            {
+              "person": "Huy",
+              "score": 0.07551657304494633
+            },
+            {
+              "person": "Châu",
+              "score": 0.06829038186773849
+            },
+            {
+              "person": "Tan",
+              "score": 0.05236482191472443
+            },
+            {
+              "person": "Phúc",
+              "score": 0.04458070043675341
+            },
+            {
+              "person": "Lam",
+              "score": 0.033746677236251015
+            },
+            {
+              "person": "Dương",
+              "score": 0.014044060393226115
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 0.08807288273789027,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 4.053322712855479
+            },
+            {
+              "person": "Tuấn",
+              "score": 3.965249830117589
+            },
+            {
+              "person": "Tài",
+              "score": 1.4575809991780702
+            },
+            {
+              "person": "Lam",
+              "score": -1.8282174873886792
+            },
+            {
+              "person": "Châu",
+              "score": -4.857724386938477
+            },
+            {
+              "person": "Tan",
+              "score": -5.71479549381591
+            },
+            {
+              "person": "Dương",
+              "score": -7.4061928461430115
+            },
+            {
+              "person": "Huy",
+              "score": -14.454375803996356
+            },
+            {
+              "person": "Sơn",
+              "score": -15.02042192409516
+            },
+            {
+              "person": "Phúc",
+              "score": -19.295567746381256
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 2.4619881755779707,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 2.9030710635205463
+            },
+            {
+              "person": "Tan",
+              "score": 0.4410828879425758
+            },
+            {
+              "person": "Tài",
+              "score": 0.3885289662169298
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.28401023416777815
+            },
+            {
+              "person": "Phúc",
+              "score": -0.3186825481160316
+            },
+            {
+              "person": "Dương",
+              "score": -0.6049219732257061
+            },
+            {
+              "person": "Châu",
+              "score": -0.660454041965753
+            },
+            {
+              "person": "Huy",
+              "score": -0.9715448480976696
+            },
+            {
+              "person": "Sơn",
+              "score": -1.1548052700746927
+            },
+            {
+              "person": "Lam",
+              "score": -2.973472611482882
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 0.04734209384247923,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 0.33157741583158334
+            },
+            {
+              "person": "Tan",
+              "score": 0.2842353219891041
+            },
+            {
+              "person": "Phúc",
+              "score": 0.23087009141577697
+            },
+            {
+              "person": "Lam",
+              "score": 0.20929123101710717
+            },
+            {
+              "person": "Dương",
+              "score": 0.1954254100985855
+            },
+            {
+              "person": "Tài",
+              "score": 0.17901546807648416
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.1253183901304093
+            },
+            {
+              "person": "Châu",
+              "score": 0.10771757775916627
+            },
+            {
+              "person": "Sơn",
+              "score": 0.07853765796049839
+            },
+            {
+              "person": "Huy",
+              "score": -0.14973518440178082
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+      "started_at": "2026-12-02T10:05:29.569433+07:00",
+      "group": "outside",
+      "truth": "Anh",
+      "sha256": "2f2671d6ef369bb8416b62eb06a238d1a6c9e53bacbeb49202e19b94c5b0374e",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Sơn",
+          "margin": 0.06125447539724485,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Sơn",
+              "score": 0.23532651446822944
+            },
+            {
+              "person": "Tài",
+              "score": 0.1740720390709846
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.14281886330782273
+            },
+            {
+              "person": "Toàn",
+              "score": 0.11593446951258675
+            },
+            {
+              "person": "Huy",
+              "score": 0.09732830886823772
+            },
+            {
+              "person": "Châu",
+              "score": 0.09135063722019167
+            },
+            {
+              "person": "Dương",
+              "score": 0.06342894877228877
+            },
+            {
+              "person": "Tan",
+              "score": 0.04701138659561914
+            },
+            {
+              "person": "Lam",
+              "score": 0.029653678809806006
+            },
+            {
+              "person": "Phúc",
+              "score": 0.0030751533742331286
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.041533332023130864,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.2729329308119926
+            },
+            {
+              "person": "Sơn",
+              "score": 0.23139959878886174
+            },
+            {
+              "person": "Dương",
+              "score": 0.16054501965031154
+            },
+            {
+              "person": "Châu",
+              "score": 0.08746527678229633
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.07460935604105151
+            },
+            {
+              "person": "Huy",
+              "score": 0.06468027463174121
+            },
+            {
+              "person": "Phúc",
+              "score": 0.05452238586581186
+            },
+            {
+              "person": "Toàn",
+              "score": 0.005288840914002876
+            },
+            {
+              "person": "Lam",
+              "score": -0.04178095711529088
+            },
+            {
+              "person": "Tan",
+              "score": -0.09007089164933779
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Sơn",
+          "margin": 3.197669527947401,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Sơn",
+              "score": 13.231626890571928
+            },
+            {
+              "person": "Tài",
+              "score": 10.033957362624527
+            },
+            {
+              "person": "Châu",
+              "score": 4.194727006075816
+            },
+            {
+              "person": "Dương",
+              "score": 2.434739940220017
+            },
+            {
+              "person": "Toàn",
+              "score": 1.9172519270988442
+            },
+            {
+              "person": "Huy",
+              "score": 0.649230102213032
+            },
+            {
+              "person": "Tuấn",
+              "score": -2.154115397692287
+            },
+            {
+              "person": "Lam",
+              "score": -3.1010038197525223
+            },
+            {
+              "person": "Tan",
+              "score": -18.15112975643749
+            },
+            {
+              "person": "Phúc",
+              "score": -31.22374318228209
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Châu",
+          "margin": 1.0212181905924957,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Châu",
+              "score": 4.7602463164926565
+            },
+            {
+              "person": "Sơn",
+              "score": 3.7390281259001608
+            },
+            {
+              "person": "Tài",
+              "score": 1.9687106017389913
+            },
+            {
+              "person": "Huy",
+              "score": 1.8413455686892957
+            },
+            {
+              "person": "Toàn",
+              "score": 0.1513038519589242
+            },
+            {
+              "person": "Dương",
+              "score": 0.11478861059130263
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.08626875155700964
+            },
+            {
+              "person": "Lam",
+              "score": -1.3968587848627545
+            },
+            {
+              "person": "Tan",
+              "score": -2.8466403281702926
+            },
+            {
+              "person": "Phúc",
+              "score": -4.884961688884442
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Sơn",
+          "margin": 0.03404143821222533,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Sơn",
+              "score": 0.2610854801082883
+            },
+            {
+              "person": "Châu",
+              "score": 0.22704404189606298
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.11477671400400413
+            },
+            {
+              "person": "Tài",
+              "score": 0.10260581939117039
+            },
+            {
+              "person": "Lam",
+              "score": 0.06411346958299667
+            },
+            {
+              "person": "Toàn",
+              "score": 0.02717297742135566
+            },
+            {
+              "person": "Dương",
+              "score": -0.031201431041292676
+            },
+            {
+              "person": "Tan",
+              "score": -0.044168749776631364
+            },
+            {
+              "person": "Huy",
+              "score": -0.37766370940430716
+            },
+            {
+              "person": "Phúc",
+              "score": -0.6610848426296283
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+      "started_at": "2026-12-18T16:04:11.780964+07:00",
+      "group": "known",
+      "truth": "Dương",
+      "sha256": "7449b5d722ade0bbedddb0d005ac7152cc6e2e1c47b2a739f9f7704cf4283e64",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.12869920898487985,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.3275676932059253
+            },
+            {
+              "person": "Tan",
+              "score": 0.19886848422104547
+            },
+            {
+              "person": "Tài",
+              "score": 0.18503733726174357
+            },
+            {
+              "person": "Toàn",
+              "score": 0.11060337453291849
+            },
+            {
+              "person": "Dương",
+              "score": 0.07869355554167709
+            },
+            {
+              "person": "Sơn",
+              "score": 0.039266230775577504
+            },
+            {
+              "person": "Huy",
+              "score": 0.030193744164332396
+            },
+            {
+              "person": "Châu",
+              "score": 0.018115078086091134
+            },
+            {
+              "person": "Phúc",
+              "score": 0.010370622039505017
+            },
+            {
+              "person": "Lam",
+              "score": 0.001283880171184023
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "Tuấn",
+          "display": "Tuấn",
+          "top1": "Tuấn",
+          "margin": 0.1989128180989195,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.42408915856640383
+            },
+            {
+              "person": "Dương",
+              "score": 0.22517634046748433
+            },
+            {
+              "person": "Phúc",
+              "score": 0.13663547124964617
+            },
+            {
+              "person": "Tài",
+              "score": 0.09188633262616606
+            },
+            {
+              "person": "Tan",
+              "score": 0.08622962808144578
+            },
+            {
+              "person": "Toàn",
+              "score": 0.07405797186179819
+            },
+            {
+              "person": "Lam",
+              "score": 0.02798145032461727
+            },
+            {
+              "person": "Huy",
+              "score": -0.06449091926796777
+            },
+            {
+              "person": "Châu",
+              "score": -0.07470713828027531
+            },
+            {
+              "person": "Sơn",
+              "score": -0.08141541042036142
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 6.4271869841831215,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 11.236036592835049
+            },
+            {
+              "person": "Tài",
+              "score": 4.8088496086519275
+            },
+            {
+              "person": "Toàn",
+              "score": -0.022688982958976922
+            },
+            {
+              "person": "Tan",
+              "score": -1.1387616070483286
+            },
+            {
+              "person": "Lam",
+              "score": -8.914446892786598
+            },
+            {
+              "person": "Dương",
+              "score": -10.734564034989102
+            },
+            {
+              "person": "Sơn",
+              "score": -15.96079410001041
+            },
+            {
+              "person": "Châu",
+              "score": -17.74320188565373
+            },
+            {
+              "person": "Huy",
+              "score": -18.571877865414713
+            },
+            {
+              "person": "Phúc",
+              "score": -52.86212659463236
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 1.6499702242441323,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 4.779431072552695
+            },
+            {
+              "person": "Tài",
+              "score": 3.129460848308563
+            },
+            {
+              "person": "Toàn",
+              "score": 1.9741778096344311
+            },
+            {
+              "person": "Châu",
+              "score": 1.046537502841597
+            },
+            {
+              "person": "Sơn",
+              "score": 1.0251954137300086
+            },
+            {
+              "person": "Dương",
+              "score": -0.6658170315208126
+            },
+            {
+              "person": "Tan",
+              "score": -0.7895359795528966
+            },
+            {
+              "person": "Huy",
+              "score": -0.8683910118541281
+            },
+            {
+              "person": "Lam",
+              "score": -2.0071578751890784
+            },
+            {
+              "person": "Phúc",
+              "score": -4.371520154390134
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.08745447084231855,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.4260307093563037
+            },
+            {
+              "person": "Sơn",
+              "score": 0.33857623851398516
+            },
+            {
+              "person": "Tài",
+              "score": 0.32088765628414256
+            },
+            {
+              "person": "Châu",
+              "score": 0.26068286889064457
+            },
+            {
+              "person": "Dương",
+              "score": 0.21610248958098582
+            },
+            {
+              "person": "Lam",
+              "score": 0.1962575806282256
+            },
+            {
+              "person": "Tan",
+              "score": 0.04440931337696087
+            },
+            {
+              "person": "Toàn",
+              "score": 0.024366469730463233
+            },
+            {
+              "person": "Phúc",
+              "score": -0.3977677825931236
+            },
+            {
+              "person": "Huy",
+              "score": -0.44513371221118203
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+      "started_at": "2026-12-18T16:12:34.211964+07:00",
+      "group": "known",
+      "truth": "Phúc",
+      "sha256": "46a7e6ee185c151aeb6263a41e76a10131546abec1281cf3074595a1566c0baa",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.06810081034553805,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.26776955170114786
+            },
+            {
+              "person": "Tan",
+              "score": 0.1996687413556098
+            },
+            {
+              "person": "Tài",
+              "score": 0.13402794915365798
+            },
+            {
+              "person": "Dương",
+              "score": 0.1143247838024057
+            },
+            {
+              "person": "Toàn",
+              "score": 0.10143482588905903
+            },
+            {
+              "person": "Huy",
+              "score": 0.07613639075180963
+            },
+            {
+              "person": "Châu",
+              "score": 0.050582212576415764
+            },
+            {
+              "person": "Sơn",
+              "score": 0.04612234298429554
+            },
+            {
+              "person": "Lam",
+              "score": 0.009018567639257295
+            },
+            {
+              "person": "Phúc",
+              "score": 0.0009146341463414634
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Dương",
+          "margin": 0.10209268605051383,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Dương",
+              "score": 0.2839480168588335
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.18185533080831964
+            },
+            {
+              "person": "Tan",
+              "score": 0.1248259920784798
+            },
+            {
+              "person": "Tài",
+              "score": 0.1225336913085451
+            },
+            {
+              "person": "Phúc",
+              "score": 0.11929058230668128
+            },
+            {
+              "person": "Châu",
+              "score": 0.03277994266491596
+            },
+            {
+              "person": "Huy",
+              "score": 0.03141757890404211
+            },
+            {
+              "person": "Lam",
+              "score": 0.018543069163996208
+            },
+            {
+              "person": "Toàn",
+              "score": -0.01159046812968648
+            },
+            {
+              "person": "Sơn",
+              "score": -0.05066273622676231
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 2.043814778637959,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 5.098619061449639
+            },
+            {
+              "person": "Lam",
+              "score": 3.0548042828116806
+            },
+            {
+              "person": "Tuấn",
+              "score": 1.8371176441229462
+            },
+            {
+              "person": "Toàn",
+              "score": -1.1159978136052269
+            },
+            {
+              "person": "Tan",
+              "score": -2.256712478351176
+            },
+            {
+              "person": "Châu",
+              "score": -3.0378364657763193
+            },
+            {
+              "person": "Dương",
+              "score": -8.538575188303351
+            },
+            {
+              "person": "Huy",
+              "score": -11.6879482508367
+            },
+            {
+              "person": "Sơn",
+              "score": -13.310879213082984
+            },
+            {
+              "person": "Phúc",
+              "score": -54.52158548067244
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.904464408219344,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 3.1390596979903354
+            },
+            {
+              "person": "Tài",
+              "score": 2.2345952897709913
+            },
+            {
+              "person": "Toàn",
+              "score": 1.6666339475543732
+            },
+            {
+              "person": "Châu",
+              "score": 1.0715382275931042
+            },
+            {
+              "person": "Huy",
+              "score": 1.0139139368513064
+            },
+            {
+              "person": "Tan",
+              "score": 0.06956401188611905
+            },
+            {
+              "person": "Sơn",
+              "score": -0.062214657486974606
+            },
+            {
+              "person": "Dương",
+              "score": -1.1153935668433985
+            },
+            {
+              "person": "Lam",
+              "score": -1.119496886351245
+            },
+            {
+              "person": "Phúc",
+              "score": -3.718169802487529
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Sơn",
+          "margin": 0.03543871466654383,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Sơn",
+              "score": 0.2376805239391662
+            },
+            {
+              "person": "Châu",
+              "score": 0.20224180927262236
+            },
+            {
+              "person": "Tài",
+              "score": 0.13303935877330572
+            },
+            {
+              "person": "Dương",
+              "score": 0.1319258818900807
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.12430141539986347
+            },
+            {
+              "person": "Lam",
+              "score": -0.03142705083844017
+            },
+            {
+              "person": "Tan",
+              "score": -0.08171487156409657
+            },
+            {
+              "person": "Toàn",
+              "score": -0.1582114154056793
+            },
+            {
+              "person": "Huy",
+              "score": -0.5215104104946463
+            },
+            {
+              "person": "Phúc",
+              "score": -0.6080728125083275
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+      "started_at": "2026-12-18T16:21:17.105964+07:00",
+      "group": "known",
+      "truth": "Phúc",
+      "sha256": "eccf62199228cb37d96a8946c9572212bb21b3de507458bf4a24edd2211b2096",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.06455056246902238,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.2791827880893879
+            },
+            {
+              "person": "Tan",
+              "score": 0.21463222562036552
+            },
+            {
+              "person": "Toàn",
+              "score": 0.14417710147857932
+            },
+            {
+              "person": "Tài",
+              "score": 0.13264393634418725
+            },
+            {
+              "person": "Dương",
+              "score": 0.11514707550911903
+            },
+            {
+              "person": "Châu",
+              "score": 0.0432672117227277
+            },
+            {
+              "person": "Sơn",
+              "score": 0.036519591914516016
+            },
+            {
+              "person": "Huy",
+              "score": 0.028769691962626742
+            },
+            {
+              "person": "Lam",
+              "score": 0.0056603773584905665
+            },
+            {
+              "person": "Phúc",
+              "score": 0.0
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.0663559956778269,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.280644055136305
+            },
+            {
+              "person": "Tan",
+              "score": 0.21428805945847812
+            },
+            {
+              "person": "Dương",
+              "score": 0.20706150473556126
+            },
+            {
+              "person": "Tài",
+              "score": 0.1099504821592399
+            },
+            {
+              "person": "Phúc",
+              "score": 0.10368108160240129
+            },
+            {
+              "person": "Toàn",
+              "score": 0.09376650781127352
+            },
+            {
+              "person": "Châu",
+              "score": 0.03983081223687715
+            },
+            {
+              "person": "Lam",
+              "score": -0.0045368759575229334
+            },
+            {
+              "person": "Sơn",
+              "score": -0.02371432751398204
+            },
+            {
+              "person": "Huy",
+              "score": -0.03501812134674584
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 3.0897992326653725,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 8.6455605488093
+            },
+            {
+              "person": "Tài",
+              "score": 5.555761316143927
+            },
+            {
+              "person": "Châu",
+              "score": -0.03926578187529195
+            },
+            {
+              "person": "Lam",
+              "score": -2.9850337779984866
+            },
+            {
+              "person": "Tan",
+              "score": -4.269251500697849
+            },
+            {
+              "person": "Dương",
+              "score": -8.990240348115734
+            },
+            {
+              "person": "Sơn",
+              "score": -9.027493029783002
+            },
+            {
+              "person": "Toàn",
+              "score": -11.274768435018862
+            },
+            {
+              "person": "Huy",
+              "score": -17.037528643984086
+            },
+            {
+              "person": "Phúc",
+              "score": -40.68574474815193
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 1.4192124513950422,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 3.861137744240251
+            },
+            {
+              "person": "Tài",
+              "score": 2.441925292845209
+            },
+            {
+              "person": "Toàn",
+              "score": 1.7596855911351832
+            },
+            {
+              "person": "Huy",
+              "score": 0.6444092508836743
+            },
+            {
+              "person": "Tan",
+              "score": 0.5665989810449682
+            },
+            {
+              "person": "Châu",
+              "score": -0.340866356374882
+            },
+            {
+              "person": "Sơn",
+              "score": -0.6066830930455811
+            },
+            {
+              "person": "Lam",
+              "score": -0.6821196698954284
+            },
+            {
+              "person": "Dương",
+              "score": -2.172404685659913
+            },
+            {
+              "person": "Phúc",
+              "score": -2.849699720248857
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Sơn",
+          "margin": 0.13951319249731353,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Sơn",
+              "score": 0.7102667363582847
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.5707535438609712
+            },
+            {
+              "person": "Dương",
+              "score": 0.49785339594349226
+            },
+            {
+              "person": "Châu",
+              "score": 0.3981856304982579
+            },
+            {
+              "person": "Tài",
+              "score": 0.34489531872039464
+            },
+            {
+              "person": "Lam",
+              "score": 0.33114834989633646
+            },
+            {
+              "person": "Tan",
+              "score": 0.3176849873597995
+            },
+            {
+              "person": "Toàn",
+              "score": 0.2572351434566548
+            },
+            {
+              "person": "Huy",
+              "score": -0.1751763010832416
+            },
+            {
+              "person": "Phúc",
+              "score": -0.2374741931981845
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+      "started_at": "2026-12-18T16:28:42.762964+07:00",
+      "group": "known",
+      "truth": "Tài",
+      "sha256": "e8ce48a1e6416f77b64ccdae36eafa946df884c1ba582260d14b20f177e8e0ae",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.016022349942175496,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.19375371847295744
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.17773136853078195
+            },
+            {
+              "person": "Tan",
+              "score": 0.14497589073692502
+            },
+            {
+              "person": "Huy",
+              "score": 0.13498816885519055
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1074323822399443
+            },
+            {
+              "person": "Toàn",
+              "score": 0.09690548108533258
+            },
+            {
+              "person": "Dương",
+              "score": 0.06619174594195093
+            },
+            {
+              "person": "Sơn",
+              "score": 0.028216756654841156
+            },
+            {
+              "person": "Châu",
+              "score": 0.02682053203066531
+            },
+            {
+              "person": "Lam",
+              "score": 0.02298395545141075
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.07492011835604015,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.25636793843919575
+            },
+            {
+              "person": "Huy",
+              "score": 0.1814478200831556
+            },
+            {
+              "person": "Tan",
+              "score": 0.12783677564236934
+            },
+            {
+              "person": "Phúc",
+              "score": 0.12255880378710696
+            },
+            {
+              "person": "Toàn",
+              "score": 0.11997188116239049
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.07297487861614613
+            },
+            {
+              "person": "Dương",
+              "score": 0.048985270036635595
+            },
+            {
+              "person": "Lam",
+              "score": 0.00543115994590161
+            },
+            {
+              "person": "Sơn",
+              "score": -0.047282673290130535
+            },
+            {
+              "person": "Châu",
+              "score": -0.0659612145871459
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 8.277983323156631,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 11.146593618238672
+            },
+            {
+              "person": "Tuấn",
+              "score": 2.868610295082041
+            },
+            {
+              "person": "Lam",
+              "score": -0.951539464696074
+            },
+            {
+              "person": "Toàn",
+              "score": -3.663066263962924
+            },
+            {
+              "person": "Châu",
+              "score": -4.542794220492999
+            },
+            {
+              "person": "Dương",
+              "score": -4.630897899316512
+            },
+            {
+              "person": "Huy",
+              "score": -5.475290368850509
+            },
+            {
+              "person": "Tan",
+              "score": -6.796974400888311
+            },
+            {
+              "person": "Sơn",
+              "score": -7.298054040093711
+            },
+            {
+              "person": "Phúc",
+              "score": -21.42476123272628
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.06661388334143936,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 2.6430679786935842
+            },
+            {
+              "person": "Tuấn",
+              "score": 2.576454095352145
+            },
+            {
+              "person": "Huy",
+              "score": 1.9522654468665275
+            },
+            {
+              "person": "Toàn",
+              "score": 0.974120334938573
+            },
+            {
+              "person": "Lam",
+              "score": -0.3328215616297271
+            },
+            {
+              "person": "Châu",
+              "score": -0.4551345033412681
+            },
+            {
+              "person": "Sơn",
+              "score": -0.45576883621532294
+            },
+            {
+              "person": "Tan",
+              "score": -0.5412800406113515
+            },
+            {
+              "person": "Phúc",
+              "score": -1.808396129841035
+            },
+            {
+              "person": "Dương",
+              "score": -2.5943029954918133
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Lam",
+          "margin": 0.0014642334403314194,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Lam",
+              "score": 0.5595594593430561
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.5580952259027246
+            },
+            {
+              "person": "Toàn",
+              "score": 0.513151423647652
+            },
+            {
+              "person": "Tan",
+              "score": 0.5092477971829048
+            },
+            {
+              "person": "Sơn",
+              "score": 0.4932097717775516
+            },
+            {
+              "person": "Dương",
+              "score": 0.4186806655947401
+            },
+            {
+              "person": "Phúc",
+              "score": 0.37821020488011725
+            },
+            {
+              "person": "Tài",
+              "score": 0.36819043208300745
+            },
+            {
+              "person": "Huy",
+              "score": 0.36802420808539776
+            },
+            {
+              "person": "Châu",
+              "score": 0.25387563789915546
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+      "started_at": "2026-12-18T16:37:10.458964+07:00",
+      "group": "known",
+      "truth": "Dương",
+      "sha256": "d43bb896cf16fab96bf42457d97bb8c53238eda34e9b3ac68f79eb933455a437",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.027503727183921023,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.17201257651707078
+            },
+            {
+              "person": "Tan",
+              "score": 0.14450884933314975
+            },
+            {
+              "person": "Toàn",
+              "score": 0.1194348885847392
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1074406703658524
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.10638154865787326
+            },
+            {
+              "person": "Châu",
+              "score": 0.10081110827094789
+            },
+            {
+              "person": "Sơn",
+              "score": 0.08221041918414973
+            },
+            {
+              "person": "Dương",
+              "score": 0.07382558265799286
+            },
+            {
+              "person": "Huy",
+              "score": 0.07337499959776365
+            },
+            {
+              "person": "Lam",
+              "score": 0.01999935683046051
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.009820727309955757,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.18162333115012386
+            },
+            {
+              "person": "Tan",
+              "score": 0.1718026038401681
+            },
+            {
+              "person": "Toàn",
+              "score": 0.1690916221840701
+            },
+            {
+              "person": "Châu",
+              "score": 0.11119266216076942
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.10973723340124844
+            },
+            {
+              "person": "Phúc",
+              "score": 0.10368514625733666
+            },
+            {
+              "person": "Sơn",
+              "score": 0.07280350880154762
+            },
+            {
+              "person": "Lam",
+              "score": 0.017141522322466372
+            },
+            {
+              "person": "Huy",
+              "score": -0.01301511136232103
+            },
+            {
+              "person": "Dương",
+              "score": -0.0136329953634549
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 3.6802126802082,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 10.933946357669608
+            },
+            {
+              "person": "Châu",
+              "score": 7.253733677461408
+            },
+            {
+              "person": "Tan",
+              "score": 2.352862504293137
+            },
+            {
+              "person": "Sơn",
+              "score": -1.2409273921946227
+            },
+            {
+              "person": "Tuấn",
+              "score": -2.350604089908831
+            },
+            {
+              "person": "Lam",
+              "score": -3.394248149029057
+            },
+            {
+              "person": "Dương",
+              "score": -11.070754313099089
+            },
+            {
+              "person": "Toàn",
+              "score": -12.973229523821207
+            },
+            {
+              "person": "Huy",
+              "score": -15.73220970248415
+            },
+            {
+              "person": "Phúc",
+              "score": -23.50067438966823
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Toàn",
+          "margin": 0.40146589444921177,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Toàn",
+              "score": 1.918796293435726
+            },
+            {
+              "person": "Tuấn",
+              "score": 1.5173303989865143
+            },
+            {
+              "person": "Tài",
+              "score": 1.3601511532126194
+            },
+            {
+              "person": "Sơn",
+              "score": 0.7346917586790425
+            },
+            {
+              "person": "Tan",
+              "score": 0.4325986040634938
+            },
+            {
+              "person": "Châu",
+              "score": 0.17558421231378357
+            },
+            {
+              "person": "Huy",
+              "score": -0.8187065875961952
+            },
+            {
+              "person": "Lam",
+              "score": -1.2205649413251274
+            },
+            {
+              "person": "Phúc",
+              "score": -1.8630601828540199
+            },
+            {
+              "person": "Dương",
+              "score": -2.112724408322567
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tan",
+          "margin": 0.034863287806835896,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Tan",
+              "score": 0.8160019019654604
+            },
+            {
+              "person": "Châu",
+              "score": 0.7811386141586245
+            },
+            {
+              "person": "Sơn",
+              "score": 0.7455764294706425
+            },
+            {
+              "person": "Toàn",
+              "score": 0.7426622975178202
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.7155788037200376
+            },
+            {
+              "person": "Tài",
+              "score": 0.6534509698118521
+            },
+            {
+              "person": "Dương",
+              "score": 0.5756077986766805
+            },
+            {
+              "person": "Lam",
+              "score": 0.5519583149808994
+            },
+            {
+              "person": "Huy",
+              "score": 0.3772888657267434
+            },
+            {
+              "person": "Phúc",
+              "score": 0.1585949868209865
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+      "started_at": "2026-12-18T16:47:46.285964+07:00",
+      "group": "known",
+      "truth": "Phúc",
+      "sha256": "2827d9a38c6a07e9485e6c0a462ba4ea6b63026f0484f7251aba5723a1be0926",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.01871678855703962,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.20684927706892914
+            },
+            {
+              "person": "Tan",
+              "score": 0.18813248851188952
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.18242122136178568
+            },
+            {
+              "person": "Huy",
+              "score": 0.12271019429450099
+            },
+            {
+              "person": "Toàn",
+              "score": 0.09324369052964478
+            },
+            {
+              "person": "Dương",
+              "score": 0.07995752756724134
+            },
+            {
+              "person": "Sơn",
+              "score": 0.06262704549053752
+            },
+            {
+              "person": "Châu",
+              "score": 0.03920043464724228
+            },
+            {
+              "person": "Phúc",
+              "score": 0.013435706735125341
+            },
+            {
+              "person": "Lam",
+              "score": 0.011422413793103447
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.011455424535215947,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.21213569044857303
+            },
+            {
+              "person": "Huy",
+              "score": 0.20068026591335708
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.19372288532549706
+            },
+            {
+              "person": "Tan",
+              "score": 0.1726331362190064
+            },
+            {
+              "person": "Toàn",
+              "score": 0.10013418206737926
+            },
+            {
+              "person": "Sơn",
+              "score": 0.08147436082208309
+            },
+            {
+              "person": "Dương",
+              "score": 0.012893530634071977
+            },
+            {
+              "person": "Lam",
+              "score": 0.01091715836464859
+            },
+            {
+              "person": "Phúc",
+              "score": 0.007268553929917286
+            },
+            {
+              "person": "Châu",
+              "score": -0.0264245154639555
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 2.9880855053997255,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 6.125952561394685
+            },
+            {
+              "person": "Tuấn",
+              "score": 3.1378670559949597
+            },
+            {
+              "person": "Lam",
+              "score": 1.3380779360518886
+            },
+            {
+              "person": "Huy",
+              "score": 0.9573854963724493
+            },
+            {
+              "person": "Tan",
+              "score": 0.8440325395830843
+            },
+            {
+              "person": "Sơn",
+              "score": 0.2449220388644484
+            },
+            {
+              "person": "Dương",
+              "score": -3.6635611357320332
+            },
+            {
+              "person": "Toàn",
+              "score": -4.314443903633773
+            },
+            {
+              "person": "Châu",
+              "score": -4.846251652105696
+            },
+            {
+              "person": "Phúc",
+              "score": -35.17912756168365
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.465918608390651,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 2.014519739369616
+            },
+            {
+              "person": "Huy",
+              "score": 1.5486011309789651
+            },
+            {
+              "person": "Tan",
+              "score": 1.1077906741073895
+            },
+            {
+              "person": "Tài",
+              "score": 0.8002700544699894
+            },
+            {
+              "person": "Sơn",
+              "score": 0.7022369182150454
+            },
+            {
+              "person": "Lam",
+              "score": -0.2517886454974744
+            },
+            {
+              "person": "Toàn",
+              "score": -0.2800766786426718
+            },
+            {
+              "person": "Phúc",
+              "score": -0.8870386096465463
+            },
+            {
+              "person": "Dương",
+              "score": -1.68217168485984
+            },
+            {
+              "person": "Châu",
+              "score": -1.757079976125719
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tan",
+          "margin": 0.0027076000109341747,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Tan",
+              "score": 0.5082627373357788
+            },
+            {
+              "person": "Châu",
+              "score": 0.5055551373248446
+            },
+            {
+              "person": "Sơn",
+              "score": 0.37292510506519416
+            },
+            {
+              "person": "Toàn",
+              "score": 0.35301139070558124
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.23286672121595903
+            },
+            {
+              "person": "Dương",
+              "score": 0.19224793446440724
+            },
+            {
+              "person": "Tài",
+              "score": 0.16103715558048548
+            },
+            {
+              "person": "Lam",
+              "score": 0.06847416372439694
+            },
+            {
+              "person": "Huy",
+              "score": 0.024145246196119054
+            },
+            {
+              "person": "Phúc",
+              "score": -0.13072997383155616
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+      "started_at": "2026-12-18T16:54:06.921964+07:00",
+      "group": "known",
+      "truth": "Tài",
+      "sha256": "451ca2016dc933e39a488e580bd87c06275467134b25a17aad256bf76b2c8adb",
+      "outputs": {
+        "Forest": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.13307006730998583,
+          "cutoff": 0.16909650175551186,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.27316483260990365
+            },
+            {
+              "person": "Huy",
+              "score": 0.14009476529991782
+            },
+            {
+              "person": "Toàn",
+              "score": 0.13557859459010496
+            },
+            {
+              "person": "Tan",
+              "score": 0.11337207252591011
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.108316951326296
+            },
+            {
+              "person": "Phúc",
+              "score": 0.06928238122171945
+            },
+            {
+              "person": "Châu",
+              "score": 0.056221091032052736
+            },
+            {
+              "person": "Dương",
+              "score": 0.05307242049199319
+            },
+            {
+              "person": "Sơn",
+              "score": 0.05089689090210214
+            },
+            {
+              "person": "Lam",
+              "score": 0.0
+            }
+          ]
+        },
+        "MKL": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.008594882058625047,
+          "cutoff": 0.19747433643666557,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 0.23305946062793093
+            },
+            {
+              "person": "Toàn",
+              "score": 0.22446457856930588
+            },
+            {
+              "person": "Tan",
+              "score": 0.16824962717736752
+            },
+            {
+              "person": "Tuấn",
+              "score": 0.11853831720271504
+            },
+            {
+              "person": "Huy",
+              "score": 0.09300180614605967
+            },
+            {
+              "person": "Phúc",
+              "score": 0.0662109032547082
+            },
+            {
+              "person": "Sơn",
+              "score": 0.02285544629019489
+            },
+            {
+              "person": "Dương",
+              "score": 0.02275237547604111
+            },
+            {
+              "person": "Châu",
+              "score": -0.045978547529450076
+            },
+            {
+              "person": "Lam",
+              "score": -0.06704319018890345
+            }
+          ]
+        },
+        "Fisher": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tài",
+          "margin": 0.2943394339467815,
+          "cutoff": 13.14684925197551,
+          "ranking": [
+            {
+              "person": "Tài",
+              "score": 13.192647924478774
+            },
+            {
+              "person": "Toàn",
+              "score": 12.898308490531992
+            },
+            {
+              "person": "Tan",
+              "score": -3.557856555054104
+            },
+            {
+              "person": "Tuấn",
+              "score": -4.074233248615748
+            },
+            {
+              "person": "Huy",
+              "score": -5.904070847814282
+            },
+            {
+              "person": "Châu",
+              "score": -12.224876536383064
+            },
+            {
+              "person": "Sơn",
+              "score": -13.372272136478259
+            },
+            {
+              "person": "Dương",
+              "score": -13.895558024112031
+            },
+            {
+              "person": "Lam",
+              "score": -14.71587804536494
+            },
+            {
+              "person": "Phúc",
+              "score": -17.689242996073382
+            }
+          ]
+        },
+        "TCN": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.4226153811896727,
+          "cutoff": 2.6121186123617717,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 2.9771202291528662
+            },
+            {
+              "person": "Toàn",
+              "score": 2.5545048479631935
+            },
+            {
+              "person": "Tài",
+              "score": 2.5241813911578386
+            },
+            {
+              "person": "Tan",
+              "score": 0.6395533188575544
+            },
+            {
+              "person": "Lam",
+              "score": -0.4232817359378178
+            },
+            {
+              "person": "Huy",
+              "score": -0.7112628601212749
+            },
+            {
+              "person": "Phúc",
+              "score": -0.8254916003545362
+            },
+            {
+              "person": "Sơn",
+              "score": -1.4193469141173645
+            },
+            {
+              "person": "Dương",
+              "score": -1.5348065440201724
+            },
+            {
+              "person": "Châu",
+              "score": -2.6989047625837133
+            }
+          ]
+        },
+        "Pair": {
+          "decision": "UNKNOWN",
+          "display": "Người lạ",
+          "top1": "Tuấn",
+          "margin": 0.02378219929732428,
+          "cutoff": 0.2660898362359069,
+          "ranking": [
+            {
+              "person": "Tuấn",
+              "score": 0.5083582784047603
+            },
+            {
+              "person": "Tan",
+              "score": 0.48457607910743605
+            },
+            {
+              "person": "Sơn",
+              "score": 0.4305956750366745
+            },
+            {
+              "person": "Lam",
+              "score": 0.4227459515836411
+            },
+            {
+              "person": "Toàn",
+              "score": 0.35871815095715953
+            },
+            {
+              "person": "Phúc",
+              "score": 0.32138288670188586
+            },
+            {
+              "person": "Tài",
+              "score": 0.3212340001597427
+            },
+            {
+              "person": "Dương",
+              "score": 0.2664214794233798
+            },
+            {
+              "person": "Huy",
+              "score": 0.09838312112614929
+            },
+            {
+              "person": "Châu",
+              "score": 0.08151588150314536
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "stats": {
+    "Forest": {
+      "top1": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6
+    },
+    "MKL": {
+      "top1": 2,
+      "correct": 0,
+      "wrong": 1,
+      "rejected": 6,
+      "outside": 6
+    },
+    "Fisher": {
+      "top1": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 5
+    },
+    "TCN": {
+      "top1": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6
+    },
+    "Pair": {
+      "top1": 0,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6
+    }
+  },
+  "selection_sha256": "016811bd1abcec91f4f370432293a142067f608ee2d2decf44bf6484fade3ec0"
+}

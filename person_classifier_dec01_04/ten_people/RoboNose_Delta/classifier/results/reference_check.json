@@ -1,0 +1,15 @@
+{
+  "trials": 159,
+  "max_abs_error": {
+    "PSTD": 3.810285420513537e-13,
+    "PMAD": 5.273559366969494e-13,
+    "MSTD": 4.689582056016661e-13,
+    "V1M": 9.939965517347105e-16,
+    "L3F36": 9.783840404509192e-16,
+    "LOG": 1.2325210296815214e-15
+  },
+  "sources": [
+    "scripts/benchmark_baseline_v5.py:response",
+    "models_v3/smoothing.py:smooth"
+  ]
+}

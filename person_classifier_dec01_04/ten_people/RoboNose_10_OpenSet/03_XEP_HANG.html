@@ -1,0 +1,27 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Xếp hạng</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>Xếp hạng phân loại tháng 11 và tháng 12</h1>
+<p><strong>Bảng chỉ tính Top-1 trước khi áp ngưỡng.</strong> <a href="02_BAO_CAO.html">Xem kết luận sau ngưỡng và kết quả ngày 18/12</a>.</p>
+<p>Xếp theo số đúng khi bỏ toàn bộ phiên trong 135 lượt phát triển. B00 là đối chứng chỉ dùng nền. Các cột khác để kiểm tra ảnh hưởng của cách chia. Mẫu số chỉ gồm người có ví dụ huấn luyện.</p>
+<div class="scroll"><table>
+<tr><th>Hạng</th><th>Model</th><th>Bỏ phiên trong tập phát triển</th><th>11 lượt để riêng</th><th>Bỏ lượt</th><th>Bỏ phiên</th><th>Bỏ ngày</th><th>Học tháng 11, thử tháng 12</th></tr>
+<tr><td>1</td><td>M15E</td><td>33/131 (25.2%)</td><td>10/11 (90.9%)</td><td>109/146 (74.7%)</td><td>34/141 (24.1%)</td><td>14/134 (10.4%)</td><td>7/34 (20.6%)</td></tr>
+<tr><td>2</td><td>B00</td><td>29/131 (22.1%)</td><td>6/11 (54.5%)</td><td>106/146 (72.6%)</td><td>27/141 (19.1%)</td><td>13/134 (9.7%)</td><td>6/34 (17.6%)</td></tr>
+<tr><td>3</td><td>M25</td><td>26/131 (19.8%)</td><td>9/11 (81.8%)</td><td>106/146 (72.6%)</td><td>29/141 (20.6%)</td><td>17/134 (12.7%)</td><td>9/34 (26.5%)</td></tr>
+</table></div>
+<p><a href="02_BAO_CAO.html">Báo cáo và cách đọc</a> · <a href="classifier/results/evaluation.json">Kết quả từng lượt</a></p></article></main></html>

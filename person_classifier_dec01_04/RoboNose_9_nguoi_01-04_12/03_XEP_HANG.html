@@ -1,0 +1,57 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Xếp hạng</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>Xếp hạng phát triển</h1>
+<p>Mỗi query là một lượt hoàn chỉnh. 32 lượt có thể làm query trong 34 lượt phát triển. Dương và Phúc có một lượt mỗi người nên chỉ xuất hiện trong phần huấn luyện. Sáu chữ số 0–5 lần lượt là A0, A1, A2, A3, log gas, RH. Kết quả mười lượt để riêng nằm trong báo cáo.</p>
+<div class="scroll"><table>
+<tr><th>Hạng</th><th>ID</th><th>Model và đặc trưng</th><th>Top-1</th><th>Accuracy</th><th>Macro recall</th><th>Macro F1</th><th>Top-2</th></tr>
+<tr><td>1</td><td>M15</td><td>nn level(01234)×0.95 + rise(13)×0.05</td><td>30/32</td><td>93.75%</td><td>94.76%</td><td>94.26%</td><td>30</td></tr>
+<tr><td>2</td><td>M16</td><td>nn level(012345)×0.95 + rise(1)×0.05</td><td>30/32</td><td>93.75%</td><td>94.76%</td><td>94.26%</td><td>30</td></tr>
+<tr><td>3</td><td>M11</td><td>nn level(012345)×0.97 + cycle(012345)×0.03</td><td>29/32</td><td>90.62%</td><td>87.62%</td><td>88.89%</td><td>30</td></tr>
+<tr><td>4</td><td>M12</td><td>nn level(0123)×0.98 + shape(01234)×0.02</td><td>29/32</td><td>90.62%</td><td>87.62%</td><td>88.89%</td><td>30</td></tr>
+<tr><td>5</td><td>M13</td><td>nn level(012345)×0.9 + cycle(012345)×0.1</td><td>29/32</td><td>90.62%</td><td>87.62%</td><td>88.89%</td><td>30</td></tr>
+<tr><td>6</td><td>M23</td><td>nn level(012345)×0.9 + rise(13)×0.05 + delta(012345)×0.05</td><td>29/32</td><td>90.62%</td><td>87.62%</td><td>88.89%</td><td>30</td></tr>
+<tr><td>7</td><td>M14</td><td>nn level(012345)×0.8 + delta(012345)×0.2</td><td>29/32</td><td>90.62%</td><td>87.62%</td><td>87.93%</td><td>29</td></tr>
+<tr><td>8</td><td>M05</td><td>nn level(012345)×1</td><td>28/32</td><td>87.50%</td><td>84.76%</td><td>85.32%</td><td>30</td></tr>
+<tr><td>9</td><td>M22</td><td>nn level(012345)×0.9 + rise(1345)×0.1</td><td>28/32</td><td>87.50%</td><td>84.76%</td><td>86.03%</td><td>30</td></tr>
+<tr><td>10</td><td>M09</td><td>nn level(01234)×0.95 + delta(012345)×0.05</td><td>28/32</td><td>87.50%</td><td>84.05%</td><td>85.58%</td><td>30</td></tr>
+<tr><td>11</td><td>M18</td><td>nn level(012345)×0.95 + early(012345)×0.05</td><td>28/32</td><td>87.50%</td><td>84.05%</td><td>85.58%</td><td>30</td></tr>
+<tr><td>12</td><td>M20</td><td>nn level(1234)×0.95 + rise(13)×0.05</td><td>27/32</td><td>84.38%</td><td>86.67%</td><td>85.08%</td><td>30</td></tr>
+<tr><td>13</td><td>M24</td><td>nn level(1234)×0.9 + rise(13)×0.05 + delta(012345)×0.05</td><td>27/32</td><td>84.38%</td><td>82.38%</td><td>82.47%</td><td>29</td></tr>
+<tr><td>14</td><td>M21</td><td>nn level(12345)×0.95 + cycle(012345)×0.05</td><td>27/32</td><td>84.38%</td><td>81.90%</td><td>82.54%</td><td>30</td></tr>
+<tr><td>15</td><td>M06</td><td>nn level(01234)×1</td><td>27/32</td><td>84.38%</td><td>81.19%</td><td>82.14%</td><td>30</td></tr>
+<tr><td>16</td><td>M08</td><td>nn level(0123)×1</td><td>27/32</td><td>84.38%</td><td>81.19%</td><td>82.14%</td><td>30</td></tr>
+<tr><td>17</td><td>M17</td><td>nn level(012345)×0.95 + slope(01234)×0.05</td><td>27/32</td><td>84.38%</td><td>78.10%</td><td>77.78%</td><td>30</td></tr>
+<tr><td>18</td><td>M07</td><td>ridge level(01234)×1</td><td>26/32</td><td>81.25%</td><td>79.52%</td><td>78.94%</td><td>30</td></tr>
+<tr><td>19</td><td>M19</td><td>nn level(1234)×0.95 + delta(012345)×0.05</td><td>26/32</td><td>81.25%</td><td>79.52%</td><td>79.75%</td><td>30</td></tr>
+<tr><td>20</td><td>M10</td><td>nn level(01234)×0.95 + contrast(01234)×0.05</td><td>25/32</td><td>78.12%</td><td>75.95%</td><td>76.90%</td><td>30</td></tr>
+<tr><td>21</td><td>M03</td><td>ridge cycle(012345)×1</td><td>17/32</td><td>53.12%</td><td>46.90%</td><td>42.55%</td><td>23</td></tr>
+<tr><td>22</td><td>M02</td><td>nn delta(012345)×1</td><td>16/32</td><td>50.00%</td><td>45.24%</td><td>39.12%</td><td>24</td></tr>
+<tr><td>23</td><td>M01</td><td>centroid delta(012345)×1</td><td>15/32</td><td>46.88%</td><td>41.67%</td><td>41.19%</td><td>19</td></tr>
+<tr><td>24</td><td>M04</td><td>nn shape(012345)×1</td><td>6/32</td><td>18.75%</td><td>15.71%</td><td>16.46%</td><td>7</td></tr>
+</table></div>
+<p>Đối chứng chỉ dùng nền được ghi riêng trong results/control_dev.json. Đồng hạng hoàn toàn thì giữ thứ tự thử. Chi tiết từng dự đoán nằm trong results/dev.json.</p><hr id="round3"><h1>Vòng 3 · Thăm dò sau khi xem lỗi</h1>
+<p>Xếp theo Top-1 phát triển, sau đó macro recall và Top-2. Cột 10 lượt chấm lại chỉ để phân tích. Cột này không tham gia chọn model. Các model dùng cả độ lớn tín hiệu và đáp ứng so với trung bình 30 giây cuối nền. Xem <a href="03_XEP_HANG.html">vòng 1–2</a> và <a href="02_BAO_CAO.html">báo cáo</a>.</p>
+<div class="scroll"><table>
+<tr><th>Hạng</th><th>ID</th><th>Phương pháp</th><th>Đúng phát triển</th><th>Macro F1</th><th>Chấm lại 10 lượt</th><th>LOO</th><th>Khác phiên</th><th>Khác ngày</th></tr>
+<tr><td>1</td><td>M25</td><td>nn level(01234)×0.75 + response(012345)×0.25</td><td>29/32</td><td>87.93%</td><td>7/10</td><td>38/44</td><td>4/21</td><td>0/14</td></tr>
+<tr><td>2</td><td>M26</td><td>nn level(01234)×0.5 + response(012345)×0.5</td><td>28/32</td><td>84.65%</td><td>6/10</td><td>39/44</td><td>7/21</td><td>0/14</td></tr>
+<tr><td>3</td><td>M28</td><td>robust level(01234)×0.75 + response(012345)×0.25</td><td>28/32</td><td>80.83%</td><td>7/10</td><td>37/44</td><td>4/21</td><td>2/14</td></tr>
+<tr><td>4</td><td>M29</td><td>robust level(01234)×0.5 + response(012345)×0.5</td><td>28/32</td><td>79.71%</td><td>5/10</td><td>38/44</td><td>5/21</td><td>2/14</td></tr>
+<tr><td>5</td><td>M27</td><td>nn level(01234)×0.25 + response(012345)×0.75</td><td>27/32</td><td>82.71%</td><td>6/10</td><td>38/44</td><td>5/21</td><td>1/14</td></tr>
+<tr><td>6</td><td>M30</td><td>robust level(01234)×0.25 + response(012345)×0.75</td><td>25/32</td><td>68.69%</td><td>6/10</td><td>38/44</td><td>4/21</td><td>2/14</td></tr>
+</table></div></article></main></html>

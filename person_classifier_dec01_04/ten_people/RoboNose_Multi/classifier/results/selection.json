@@ -1,0 +1,12 @@
+{
+  "order": [
+    "Forest",
+    "MKL",
+    "Fisher",
+    "TCN",
+    "Pair"
+  ],
+  "primary": "Forest",
+  "by": "dev_session.macro",
+  "internal_sha256": "0fbeca04e0c52e5e12af3340a6f094c182f80bd0e045d6d7e8cb755b0818daa6"
+}

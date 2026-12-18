@@ -1,0 +1,19 @@
+<section><h2>Thử nghiệm ba vòng · Chưa đạt</h2>
+<p>Cả năm model đều xác nhận đúng 0/7 lượt ngày 18/12 sau ngưỡng. Forest dẫn đầu khi giữ riêng phiên trong tập phát triển. Kết quả trên ngày đo mới chưa đủ để sử dụng.</p>
+<label>Chọn model &nbsp; <select id="choice"><option>Forest</option><option>MKL</option><option>Fisher</option><option>TCN</option><option>Pair</option></select></label>
+<p>Top-1 là ứng viên đứng đầu. Chỉ xác nhận tên khi chênh lệch điểm giữa hai người đứng đầu vượt ngưỡng riêng của model.</p></section>
+<section><h2>Ngày 18/12 · 7 lượt người quen</h2><p>Dương 2, Phúc 3 và Tài 2. Đã loại hai mẫu không khí.</p>
+<button id="knownRun" class="primary">Chạy 7 lượt ngày 18/12</button>
+<div class="scroll" id="knownTable" aria-live="polite"></div></section>
+<section><h2>Thử người ngoài danh sách</h2>
+<p>Quốc, Cúc và Anh không tham gia huấn luyện hay tính ngưỡng. Tên trong cột đầu là nhãn thật để đối chiếu.</p>
+<div class="row"><select id="outsideWho" aria-label="Chọn người"><option value="all">Cả 6 lượt</option><option>Quốc</option><option>Cúc</option><option>Anh</option></select><button class="primary" id="outsideRun">Chạy thử người ngoài</button></div>
+<div id="outsideTable" class="scroll" aria-live="polite"></div></section>
+<section><h2>Thử một lượt mới</h2>
+<p>Chọn đồng thời <b>raw.csv</b> và <b>metadata.json</b> trong cùng thư mục. “Người lạ” nghĩa là không đủ bằng chứng để xác nhận tên.</p>
+<div class="row"><input type="file" multiple accept=".json,.csv" id="files" aria-label="Chọn hai tệp"><button id="predict" class="primary">Dự đoán</button></div>
+<div id="result" class="scroll" aria-live="polite"></div></section>
+<section><h2>Kiểm tra phần mềm</h2>
+<p>So sánh 650 điểm và 65 kết luận với kết quả Python trên 13 lượt.</p>
+<button id="test">Kiểm thử model</button><div id="status" aria-live="polite"></div></section>
+<footer>Chỉ dùng để nghiên cứu. Không dùng để xác thực danh tính.</footer>

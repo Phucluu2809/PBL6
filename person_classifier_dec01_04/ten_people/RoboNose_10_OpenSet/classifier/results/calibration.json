@@ -1,0 +1,194 @@
+{
+  "M15E_dev": {
+    "selected": {
+      "power": 1,
+      "cutoff": 0.003228806586070816,
+      "correct": 41,
+      "wrong": 3,
+      "false_accepts": 6,
+      "n": 135,
+      "policy": "leave_identity_out_v2"
+    },
+    "grid": [
+      {
+        "power": 0,
+        "cutoff": 0.007919243859510696,
+        "correct": 23,
+        "wrong": 2,
+        "false_accepts": 6
+      },
+      {
+        "power": 0.25,
+        "cutoff": 0.005257358759130954,
+        "correct": 22,
+        "wrong": 2,
+        "false_accepts": 6
+      },
+      {
+        "power": 0.5,
+        "cutoff": 0.0044389786657913,
+        "correct": 29,
+        "wrong": 3,
+        "false_accepts": 6
+      },
+      {
+        "power": 1,
+        "cutoff": 0.003228806586070816,
+        "correct": 41,
+        "wrong": 3,
+        "false_accepts": 6
+      },
+      {
+        "power": 2,
+        "cutoff": 0.00039219919297661736,
+        "correct": 30,
+        "wrong": 1,
+        "false_accepts": 6
+      }
+    ]
+  },
+  "M15E_full": {
+    "selected": {
+      "power": 1,
+      "cutoff": 0.003162353753026578,
+      "correct": 46,
+      "wrong": 3,
+      "false_accepts": 7,
+      "n": 146,
+      "policy": "leave_identity_out_v2"
+    },
+    "grid": [
+      {
+        "power": 0,
+        "cutoff": 0.007687454518199976,
+        "correct": 25,
+        "wrong": 2,
+        "false_accepts": 7
+      },
+      {
+        "power": 0.25,
+        "cutoff": 0.0051496683444620115,
+        "correct": 23,
+        "wrong": 2,
+        "false_accepts": 7
+      },
+      {
+        "power": 0.5,
+        "cutoff": 0.0043263124895113955,
+        "correct": 31,
+        "wrong": 3,
+        "false_accepts": 7
+      },
+      {
+        "power": 1,
+        "cutoff": 0.003162353753026578,
+        "correct": 46,
+        "wrong": 3,
+        "false_accepts": 7
+      },
+      {
+        "power": 2,
+        "cutoff": 0.0004217868642250579,
+        "correct": 32,
+        "wrong": 1,
+        "false_accepts": 7
+      }
+    ]
+  },
+  "M25_dev": {
+    "selected": {
+      "power": 0,
+      "cutoff": 0.035638930028063856,
+      "correct": 32,
+      "wrong": 2,
+      "false_accepts": 6,
+      "n": 135,
+      "policy": "leave_identity_out_v2"
+    },
+    "grid": [
+      {
+        "power": 0,
+        "cutoff": 0.035638930028063856,
+        "correct": 32,
+        "wrong": 2,
+        "false_accepts": 6
+      },
+      {
+        "power": 0.25,
+        "cutoff": 0.02530454608638715,
+        "correct": 26,
+        "wrong": 1,
+        "false_accepts": 6
+      },
+      {
+        "power": 0.5,
+        "cutoff": 0.01985694155159559,
+        "correct": 22,
+        "wrong": 2,
+        "false_accepts": 6
+      },
+      {
+        "power": 1,
+        "cutoff": 0.010693443132594576,
+        "correct": 21,
+        "wrong": 2,
+        "false_accepts": 6
+      },
+      {
+        "power": 2,
+        "cutoff": 0.003903921103502599,
+        "correct": 23,
+        "wrong": 2,
+        "false_accepts": 6
+      }
+    ]
+  },
+  "M25_full": {
+    "selected": {
+      "power": 0,
+      "cutoff": 0.03434062905795603,
+      "correct": 32,
+      "wrong": 2,
+      "false_accepts": 7,
+      "n": 146,
+      "policy": "leave_identity_out_v2"
+    },
+    "grid": [
+      {
+        "power": 0,
+        "cutoff": 0.03434062905795603,
+        "correct": 32,
+        "wrong": 2,
+        "false_accepts": 7
+      },
+      {
+        "power": 0.25,
+        "cutoff": 0.02554949285090727,
+        "correct": 26,
+        "wrong": 2,
+        "false_accepts": 7
+      },
+      {
+        "power": 0.5,
+        "cutoff": 0.020070055452371283,
+        "correct": 22,
+        "wrong": 2,
+        "false_accepts": 7
+      },
+      {
+        "power": 1,
+        "cutoff": 0.012770559861461176,
+        "correct": 26,
+        "wrong": 3,
+        "false_accepts": 7
+      },
+      {
+        "power": 2,
+        "cutoff": 0.0040357272853645074,
+        "correct": 26,
+        "wrong": 2,
+        "false_accepts": 7
+      }
+    ]
+  }
+}

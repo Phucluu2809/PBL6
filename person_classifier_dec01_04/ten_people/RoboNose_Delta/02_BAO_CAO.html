@@ -1,0 +1,82 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Kết quả kiểm tra</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>RoboNose Delta · Trừ nền trước khi nhận diện 10 người</h1>
+<p><strong>K_L3F36 nhận đúng 2/7 lượt người quen ngày 18/12, nhầm một lượt Phúc thành Tài và từ chối nhầm 4 lượt. Cả 6 lượt người ngoài danh sách đều bị từ chối đúng.</strong> Hai lượt đúng đều là Tài. Chưa thể dùng hệ thống để xác thực danh tính.</p>
+<p><a href="00_DOC_TRUOC.txt">Hướng dẫn</a> · <a href="03_XEP_HANG.html">Bảng xếp hạng nội bộ</a> · <a href="classifier/results/external.json">Điểm và quyết định từng lượt</a> · <a href="classifier/results/calibration.json">Hiệu chỉnh ngưỡng</a></p>
+<h2>1. Kết quả trên dữ liệu thật</h2>
+<p>Bảng dưới sắp theo số lần xác nhận đúng tên, rồi theo số lần từ chối đúng người ngoài và Top-1. Top-1 là ứng viên đứng đầu trước ngưỡng. Hai cột nhầm tên và từ chối nhầm chỉ tính trên 7 lượt người quen. Thứ tự này chỉ mô tả dữ liệu đã xem. Các lượt 18/12 đã được xem ở các vòng trước và cần một ngày mới để kiểm định độc lập.</p>
+<div class="scroll"><table>
+<tr><th>Cấu hình</th><th>Top-1</th><th>Đúng tên sau ngưỡng</th><th>Nhầm tên</th><th>Từ chối nhầm</th><th>Từ chối đúng người ngoài</th></tr>
+<tr><td>K_L3F36</td><td>2/7</td><td>2/7</td><td>1</td><td>4</td><td>6/6</td></tr>
+<tr><td>K_D30</td><td>2/7</td><td>1/7</td><td>0</td><td>6</td><td>5/6</td></tr>
+<tr><td>K_LOG</td><td>2/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>L3F36</td><td>2/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>LOG</td><td>2/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>D30</td><td>1/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>D60</td><td>0/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>FUSE</td><td>0/7</td><td>0/7</td><td>1</td><td>6</td><td>6/6</td></tr>
+<tr><td>K_FUSE</td><td>0/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>K_PSTD</td><td>0/7</td><td>0/7</td><td>2</td><td>5</td><td>6/6</td></tr>
+<tr><td>MSTD</td><td>0/7</td><td>0/7</td><td>1</td><td>6</td><td>6/6</td></tr>
+<tr><td>PMAD</td><td>0/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>PSTD</td><td>0/7</td><td>0/7</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>ROB</td><td>1/7</td><td>0/7</td><td>1</td><td>6</td><td>5/6</td></tr>
+<tr><td>V1M</td><td>1/7</td><td>0/7</td><td>0</td><td>7</td><td>5/6</td></tr>
+</table></div>
+<p>Bản cũ M15E và M25 đặt 95% và 75% trọng số khoảng cách vào mức tín hiệu tuyệt đối. Cả hai đều xếp Lam đầu tiên trên cả 7 lượt, đúng tên 0/7 sau ngưỡng và từ chối 6/6 lượt người ngoài. Các bản mới đều tính đáp ứng so với nền của chính lượt đo trước khi học. D30 và D60 chỉ trừ nền và lấy trung bình. Cả hai từ chối toàn bộ 13 lượt. K_L3F36 có kết quả tốt nhất trên 7 lượt sau ngưỡng nên được đặt đầu demo để xem lại.</p>
+<h2>2. Từng quyết định của K_L3F36 ngày 18/12/2026</h2>
+<div class="scroll"><table>
+<tr><th>Giờ</th><th>Nhãn thật</th><th>Top-1</th><th>Điểm xét</th><th>Trả về</th></tr>
+<tr><td>16:04</td><td>Dương</td><td>Toàn</td><td>0.570937</td><td>Người lạ</td></tr>
+<tr><td>16:12</td><td>Phúc</td><td>Toàn</td><td>0.657255</td><td>Người lạ</td></tr>
+<tr><td>16:21</td><td>Phúc</td><td>Toàn</td><td>0.541198</td><td>Người lạ</td></tr>
+<tr><td>16:28</td><td>Tài</td><td>Tài</td><td>0.176133</td><td>Tài</td></tr>
+<tr><td>16:37</td><td>Dương</td><td>Tài</td><td>0.308747</td><td>Người lạ</td></tr>
+<tr><td>16:47</td><td>Phúc</td><td>Tài</td><td>0.167689</td><td>Tài</td></tr>
+<tr><td>16:54</td><td>Tài</td><td>Tài</td><td>0.190475</td><td>Tài</td></tr>
+</table></div>
+<p>Ngưỡng bản 146 lượt là 0,234574 khi làm tròn. Điểm xét thấp hơn ngưỡng và không hòa mới được nhận. Phúc lúc 16 giờ 47 có điểm xét thấp hơn cả hai lượt Tài đúng. Siết ngưỡng đơn thuần không thể loại riêng ca sai này. Một lượt Anh có điểm 0,235304, rất sát ngưỡng. Chỉ 3 người lạ và 6 lượt chưa đủ để ước lượng tỷ lệ chấp nhận nhầm ổn định.</p>
+<h2>3. Dữ liệu và nguyên tắc đánh giá</h2>
+<p>146 lượt đã kiểm tra của 10 người từ 07/11 đến 04/12/2026 gồm 105 lượt tháng 11 và 41 lượt tháng 12. Tài 28, Dương 19, Phúc 18, Toàn 16, Tan 15, Sơn 15, Châu 12, Tuấn 11, Huy 7 và Lam 5. Tách riêng Quốc 1, Cúc 2 và Anh 3 làm người lạ. Ngày 18/12 gồm Phúc 3, Dương 2 và Tài 2. Đã loại sample5 và sample6 là không khí. Không dùng 13 lượt kiểm tra này để khớp hệ số, tính chuẩn hóa hay chọn ngưỡng. Kiểm tra trùng UUID và SHA-256 trước khi dự đoán.</p>
+<p>Mỗi lượt HARDWARE v1 phải hoàn tất, có đúng 60 điểm BASELINE và 120 điểm EXPOSURE trên đường SAMPLE, 1 Hz, PWM 80%, đúng profile S3, đúng ánh xạ và cờ hợp lệ. Không bù giá trị thiếu bằng 0. Không dùng RECOVERY vì 34 lượt học thiếu 60 điểm pha này. Tên tệp, tên người, giờ và phiên không làm đặc trưng. Phiên và ngày chỉ dùng để tách tập.</p>
+<p>Bản dev học 135 lượt, 11 lượt để riêng có dữ liệu cùng người cùng phiên trong tập học. Trước ngưỡng K_L3F36 đúng 4/11, sau ngưỡng đúng 1/11. Bỏ trọn phiên trong tập phát triển, D30 và D60 đồng hạng đầu với 25/131, K_L3F36 đạt 23/131. Khi giữ riêng từng ngày, K_L3F36 đạt 25/134 (18,7%). Học tháng 11 và thử 01–04/12 đạt 10/34 (29,4%). Các số chia phiên và ngày chỉ xét Top-1 khi người cần đo đã xuất hiện trong phần học. Các lượt thiếu danh tính trong phần học được lưu ở mục missing trong <a href="classifier/results/evaluation.json">kết quả nội bộ</a>.</p>
+<h2>4. Các bước xử lý tín hiệu</h2>
+<p>Mỗi lượt có sáu chuỗi A0 TGS2602, A1 MQ3 số 1, A2 MQ135 số 2, A3 MQ3 số 2, điện trở gas BME688 và độ ẩm RH. Bốn đầu ra analog dùng V. Với K_L3F36, lấy trung vị 30 giây cuối BASELINE trên từng kênh. Tại mỗi giây EXPOSURE, lấy điện áp và RH trừ mốc tương ứng, riêng gas lấy ln(R/R nền). Giữ nguyên dấu đáp ứng. Mọi bước áp dụng giống nhau cho mẫu học và mẫu dự đoán.</p>
+<p>Lọc light3 trên từng chuỗi đáp ứng bằng (điểm trước + 6 × điểm hiện tại + điểm sau) / 8. Giữ nguyên hai đầu, không lọc xuyên pha. Mỗi kênh lấy bốn trung vị theo đoạn 30 giây, độ trải P90 trừ P10 và hệ số dốc trên trục thời gian từ −1 đến 1. Sáu kênh cho 36 số. Bước lọc không sửa file raw.</p>
+<div class="scroll"><table>
+<tr><th>Mã</th><th>Mốc và biến đổi</th><th>Tóm tắt</th></tr>
+<tr><td>D30, D60</td><td>Trừ trung bình 30 giây cuối hoặc 60 giây nền, gas trừ trung bình ln(R)</td><td>8 trung bình 15 giây mỗi kênh</td></tr>
+<tr><td>V1M</td><td>Trung vị 30 giây cuối, gas ln(R/R nền)</td><td>8 trung bình</td></tr>
+<tr><td>L3F36</td><td>V1M rồi lọc light3</td><td>36 số như mô tả trên</td></tr>
+<tr><td>PSTD, PMAD</td><td>Trung vị sát EXPOSURE, chia theo độ lệch chuẩn hoặc MAD hiệu chỉnh của 60 giây nền</td><td>8 trung bình</td></tr>
+<tr><td>MSTD</td><td>Trung vị toàn nền, chia theo độ lệch chuẩn nền</td><td>8 trung bình</td></tr>
+<tr><td>ROB</td><td>Trung vị toàn nền, chia theo MAD hiệu chỉnh, lọc light3</td><td>36 số</td></tr>
+<tr><td>LOG</td><td>Trung bình 30 giây cuối, lấy log tỷ số A0, A2, A3 và gas, trừ mốc A1 và RH</td><td>8 trung bình</td></tr>
+<tr><td>FUSE</td><td>Ghép LOG, MSTD, PSTD</td><td>144 số</td></tr>
+</table></div>
+<p>PSTD, PMAD và FUSE có dùng điểm WAIT_EXPOSURE chỉ để tính mốc sát thời điểm đo. Cửa sổ 30 giây yêu cầu 24–30 điểm hợp lệ liền nhau tới sát EXPOSURE. Nếu không đủ thì quay về trung vị 30 giây cuối BASELINE. Tất cả 159 lượt có mốc sát hợp lệ. WAIT có thể đã bắt đầu tiếp xúc mẫu nên cần so sánh với mốc chỉ dùng BASELINE. Sàn mẫu số cho 4 kênh điện áp là 0,000375 V, gas log là 0,001 và RH là 0,05 điểm phần trăm. MAD hiệu chỉnh bằng 1,4826 lần trung vị độ lệch tuyệt đối quanh trung vị.</p>
+<h2>5. Học và từ chối người lạ</h2>
+<p>Ba vòng gồm hai đối chứng trung bình, tám biến thể tiền xử lý rồi năm bản Kernel Ridge. Chuẩn hóa từng đặc trưng bằng trung bình và độ lệch chuẩn chỉ từ phần học mỗi lần chia, sau đó chia cho căn số chiều. Bản không có tiền tố K_ xếp tên theo bình phương khoảng cách Euclid gần nhất trong từng người.</p>
+<p>Bản K_ giữ cùng đầu vào và huấn luyện Kernel Ridge đa lớp. Ma trận G dùng exp(−khoảng cách bình phương). Giải (G + 0,2 I) α = Y với Y là nhãn one-hot. Với mỗi người, đổi đầu ra f thành d = exp(−f) để điểm thấp hơn được ưu tiên. Các điểm này không phải xác suất.</p>
+<p>Gọi d1, d2 là hai giá trị nhỏ nhất theo người. Điểm xét là d1 × (d1 / d2)^p. Mỗi bản tự hiệu chỉnh bằng cách lần lượt bỏ một lượt và bỏ hẳn một người khỏi phần học, khớp lại chuẩn hóa và mô hình. Thử p bằng 0, 0,25, 0,5, 1, 2. Giới hạn tỷ lệ nhận nhầm người giả lạ trên tập hiệu chỉnh ở 5%, rồi ưu tiên số đúng trừ số nhầm cao nhất. K_L3F36 bản chính chọn p bằng 2. Mức 5% là mục tiêu nội bộ, không đảm bảo khi đo ở phiên khác.</p>
+<h2>6. Căn cứ trong dự án và kiểm tra</h2>
+<p>Đã đối chiếu ResCNN64, V2 bù độ trôi, V3 smoothing, V4 kết hợp nhiều nhánh, V5 median/light3 và đầu 36 đặc trưng, nhóm ensemble, fixed pairwise, DSRM và đặc trưng theo cửa sổ trong coffee. Chỉ kế thừa phép xử lý tín hiệu phù hợp với bài toán 10 người. Không nhập trọng số mạng hoặc kết quả của mô hình khác. Nguồn chính gồm robonose_s3/rescnn64.py, models_v3/smoothing.py, models_v5/benchmark_head_features.py, scripts/benchmark_baseline_v5.py, scripts/benchmark_learned_ensemble.py và dsrm/preprocessing.py.</p>
+<p>Đối chiếu trực tiếp phép biến đổi của sáu cấu hình với hàm response và smooth gốc trên 159 lượt, sai lệch lớn nhất dưới 10⁻¹². <a href="classifier/results/reference_check.json">Kết quả đối chiếu</a>. 15 kiểm thử Python bao gồm dịch nền, đáp ứng có dấu, lọc, ngưỡng, tái tạo hệ số và tách tập. Kiểm tra JavaScript bằng Node với giao diện giả lập cho 3.600 điểm xếp hạng, 360 quyết định và 195 phép nạp cặp tệp thật. Các kiểm tra này đánh giá tính nhất quán phần mềm.</p>
+<h2>7. Giới hạn và hướng sửa</h2>
+<p>Độ ẩm nền trung bình 30 giây cuối nằm trong 58,2–76,8% khi học và 39,2–43,3% ngày 18/12. Trừ nền xử lý độ lệch cố định nhưng độ nhạy và hình dạng đáp ứng có thể vẫn khác theo môi trường. Chưa có phép đo đối chứng để quy kết nguyên nhân cho độ ẩm. Cả bảy ứng viên Top-1 của K_L3F36 chỉ gồm Tài và Toàn. Nới ngưỡng không thể đưa Dương hoặc Phúc lên đầu.</p>
+<p>Ưu tiên đo lặp từng người qua nhiều phiên, xen kẽ thứ tự giữa người, cân bằng số lượt và dải độ ẩm. Ghi mẫu không khí riêng ở đầu phiên để đánh giá độ trôi. Giữ trọn một ngày mới và thêm người ngoài chưa từng xem để kiểm định sau khi cố định cấu hình. Theo dõi riêng đúng tên, từ chối nhầm và chấp nhận nhầm. Chưa đạt mục tiêu 80%.</p></article></main></html>

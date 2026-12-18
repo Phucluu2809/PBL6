@@ -1,0 +1,69 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Kết quả kiểm tra</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>RoboNose Multi · Đánh giá năm kiến trúc mới</h1>
+<p><strong>Chưa đạt. Không thay thế K_L3F36 và không dùng bản cũ để xác thực.</strong> Cả năm kiến trúc mới đều xác nhận đúng 0/7 lượt người quen sau ngưỡng. Forest phân loại tốt hơn bản cũ khi giữ riêng từng phiên, nhưng kém hơn khi giữ riêng cả ngày. Việc từ chối đúng người lạ cần đọc kèm tỷ lệ từ chối nhầm người quen.</p>
+<p><a href="00_DOC_TRUOC.txt">Hướng dẫn chạy</a> · <a href="03_XEP_HANG.html">Bảng xếp hạng</a> · <a href="classifier/results/external.json">Kết quả từng lượt</a> · <a href="classifier/results/internal.json">Các lần chia tập và ngưỡng</a></p>
+<h2>1. Đánh giá người quen và người lạ</h2>
+<p>Top-1 là số lượt xếp người thật ở vị trí đầu. Sau đó chỉ xác nhận tên khi chênh lệch của hai điểm cao nhất vượt ngưỡng của model. Ba cột giữa tính trên 7 lượt người quen. Cột cuối tính trên 6 lượt người lạ. Bản cũ dùng ngưỡng riêng của bản đó.</p>
+<div class="scroll"><table>
+<tr><th>Model</th><th>Top-1</th><th>Đúng tên</th><th>Nhầm tên</th><th>Từ chối nhầm</th><th>Từ chối đúng người lạ</th></tr>
+<tr><td>K_L3F36 cũ</td><td>2/7</td><td>2</td><td>1</td><td>4</td><td>6/6</td></tr>
+<tr><td>Forest</td><td>2/7</td><td>0</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>MKL</td><td>2/7</td><td>0</td><td>1</td><td>6</td><td>6/6</td></tr>
+<tr><td>Fisher</td><td>2/7</td><td>0</td><td>0</td><td>7</td><td>5/6</td></tr>
+<tr><td>TCN</td><td>1/7</td><td>0</td><td>0</td><td>7</td><td>6/6</td></tr>
+<tr><td>Pair</td><td>0/7</td><td>0</td><td>0</td><td>7</td><td>6/6</td></tr>
+</table></div>
+<p>Bản MKL gọi Dương lúc 16 giờ 04 là Tuấn. Fisher gọi nhầm một lượt Cúc là Tan. Forest đứng đầu danh sách demo theo tiêu chí nội bộ đã đặt trước khi chấm dữ liệu ngoài. Không có phiên bản nào được chọn để triển khai.</p>
+<h2>2. Cách tách dữ liệu và xếp hạng</h2>
+<p>Dùng lại danh sách 146 lượt của 10 người từ 07/11 đến 04/12/2026. Trong đó có 105 lượt tháng 11 và 41 lượt tháng 12. Mỗi lần chia đều học lại các tham số từ đầu trên phần được phép. Xếp hạng theo trung bình đều recall từng người khi lần lượt bỏ cả phiên trong 135 lượt phát triển. Khi so sánh từng phiên hoặc ngày trên toàn bộ dữ liệu, loại khỏi mẫu số Top-1 các danh tính vắng hoàn toàn ở phần học của lần chia đó. Lưu các trường hợp này trong JSON để đối chiếu.</p>
+<div class="scroll"><table>
+<tr><th>Cách đánh giá trước ngưỡng</th><th>K_L3F36 cũ</th><th>Forest</th></tr>
+<tr><td>Bỏ phiên trong 135 lượt phát triển</td><td>23/131</td><td>29/131</td></tr>
+<tr><td>Bỏ phiên trong toàn bộ dữ liệu</td><td>22/141 (15,6%)</td><td>29/141 (20,6%)</td></tr>
+<tr><td>Bỏ ngày</td><td>25/134 (18,7%)</td><td>23/134 (17,2%)</td></tr>
+<tr><td>Học tháng 11, chấm 01–04/12</td><td>10/34</td><td>8/34</td></tr>
+</table></div>
+<p>Tập ngoài gồm Phúc 3 lượt, Dương 2 và Tài 2 ngày 18/12. Loại sample5 và sample6 là không khí. Quốc 1 lượt, Cúc 2 và Anh 3 được giữ ngoài cả 10 danh tính. Kiểm tra UUID và SHA-256 để tránh chấm lại mẫu đã học. Không dùng 13 lượt này để học trọng số, xếp hạng nội bộ hoặc đặt ngưỡng. Do các lượt này đã được xem ở nhiều vòng, cần ngày đo mới để xác nhận một cải tiến.</p>
+<h2>3. Tiền xử lý và kiến trúc</h2>
+<p>Đọc raw 1 Hz, kiểm tra schema S3, profile cảm biến, PWM 80%, trạng thái từng kênh, thời gian, số điểm và đường khí. Bốn kênh analog dùng điện áp, gas BME688 dùng log điện trở, RH dùng phần trăm. Mỗi lượt xử lý riêng, giữ dấu thay đổi và trừ nền trước phân loại. Không đưa tên, giờ, ngày hay UUID làm đặc trưng. Không dùng RECOVERY vì 34 lượt học thiếu 60 giây, đồng thời pha này đi qua khí lọc.</p>
+<p>Mốc thứ nhất lấy trung vị 30 giây cuối BASELINE. Mốc thứ hai lấy trung vị tối đa 30 giây ngay trước EXPOSURE, có thể gồm WAIT_EXPOSURE. Cần ít nhất 24 điểm hợp lệ liên tục, nếu thiếu thì dùng mốc thứ nhất. WAIT có thể đã chịu tác động mẫu. Bản ghi gốc không bị sửa.</p>
+<p>Đặt trọng số mỗi lượt tỷ lệ nghịch với số phiên của người đó và số lượt người đó trong phiên. Như vậy tổng trọng số từng người bằng nhau và các phiên của cùng người đóng góp đều. Tài có 28 lượt trong 12 phiên, Lam chỉ 5 lượt trong một phiên. Việc cân bằng không thể tạo thêm biến thiên giữa các phiên cho Lam.</p>
+<p><strong>Vòng 1.</strong> Ba bộ phân loại dùng 315 đặc trưng. Hai nhánh 72 số là trung vị 12 cửa sổ 10 giây trừ từng mốc nền. Nhánh 72 số tiếp theo mô tả hình dạng chuẩn hóa. Thêm 54 thống kê sai phân ở các độ trễ 1, 5, 15 giây và 45 hệ số tương quan giữa các kênh. Dùng trung vị và IQR trên phần học để chuẩn hóa, chặn biên ở ±4.</p>
+<p>• Fisher dùng tâm từng người và hiệp phương sai nội lớp co về ma trận đơn vị với tỷ lệ 65%.</p>
+<p>• Forest dùng 160 cây ExtraTrees, độ sâu tối đa 9, tối thiểu 2 lượt mỗi lá.</p>
+<p>• MKL ghép năm kernel theo từng nhóm đặc trưng, mỗi nhóm phối hợp hai độ rộng RBF rồi học Kernel Ridge có trọng số.</p>
+<p><strong>Vòng 2.</strong> TCN lấy trung bình mỗi hai giây trong 120 giây EXPOSURE. Hai chuỗi trừ nền và một chuỗi sai phân tạo đầu vào 60 × 18. Chuẩn hóa biên độ bằng trung vị trị tuyệt đối trên tập học, biến đổi asinh. Hai lớp tích chập 1D có 16 kênh, kernel 5, dilation 1 và 2, nối tắt, kích hoạt tanh. Gộp trung bình bốn đoạn và cực đại toàn chuỗi thành 80 số. Dropout 25%, đầu ra 10 lớp khi học đủ dữ liệu. Học 42 bước AdamW, thay đổi gain, thêm nhiễu nhẹ và lấy trung bình logits hai lần khởi tạo.</p>
+<p><strong>Vòng 3.</strong> Pair học so khớp hai lượt từ các phiên khác nhau. Trên tập đầy đủ có 955 cặp cùng người và 9.284 cặp khác người. Hồi quy logistic học trên 39 đặc trưng chênh lệch theo kênh và cặp kênh. Khi dự đoán, gộp điểm các lượt tham chiếu của mỗi người bằng log trung bình mũ có trọng số. Nhiều cặp dùng chung lượt đo nên không thể coi là từng ấy mẫu độc lập.</p>
+<h2>4. Vì sao nới ngưỡng không đủ</h2>
+<p>Trong tập học, lần lượt bỏ hẳn một người, huấn luyện lại và đo độ chênh giữa hai ứng viên đầu của các lượt người bị bỏ. Với 146 lượt giả lạ, lấy chênh lệch lớn thứ tám làm ngưỡng. Điều kiện lớn hơn nghiêm ngặt giới hạn số lần nhận nhầm trong hiệu chỉnh ở 7/146. Đây là mục tiêu hiệu chỉnh, không phải bảo đảm khi đo thật. Điểm không phải xác suất và không so trực tiếp giữa các kiến trúc.</p>
+<div class="scroll"><table>
+<tr><th>Giờ ngày 18/12</th><th>Nhãn thật</th><th>Forest Top-1</th><th>Chênh lệch</th><th>Kết luận với ngưỡng 0,1691</th></tr>
+<tr><td>16:04</td><td>Dương</td><td>Tuấn</td><td>0,128699</td><td>Người lạ</td></tr>
+<tr><td>16:12</td><td>Phúc</td><td>Tuấn</td><td>0,068101</td><td>Người lạ</td></tr>
+<tr><td>16:21</td><td>Phúc</td><td>Tuấn</td><td>0,064551</td><td>Người lạ</td></tr>
+<tr><td>16:28</td><td>Tài</td><td>Tài</td><td>0,016022</td><td>Người lạ</td></tr>
+<tr><td>16:37</td><td>Dương</td><td>Tài</td><td>0,027504</td><td>Người lạ</td></tr>
+<tr><td>16:47</td><td>Phúc</td><td>Tài</td><td>0,018717</td><td>Người lạ</td></tr>
+<tr><td>16:54</td><td>Tài</td><td>Tài</td><td>0,133070</td><td>Người lạ</td></tr>
+</table></div>
+<p>Thử thay ngưỡng để chẩn đoán, không thay model đã khóa. Ở 0,0963, Forest đúng 1 lượt, nhầm 1, từ chối nhầm 5 và từ chối đúng 6 người ngoài tính theo lượt. Để nhận đủ hai lượt Tài, phải giảm xuống dưới chênh lệch của lượt 16 giờ 28. Khi đó cả năm lượt Phúc và Dương đều bị gọi sai tên, đồng thời ít nhất 5/6 lượt người ngoài bị nhận nhầm. Do Top-1 của bảy lượt chỉ có Tuấn và Tài, thay ngưỡng không thể nhận đúng Phúc hay Dương.</p>
+<h2>5. Hạn chế và quyết định tiếp theo</h2>
+<p>Độ ẩm nền 30 giây cuối khi học nằm trong khoảng 58–77%, ngày 18/12 khoảng 39–43%. Đây là khác biệt đã đo, chưa chứng minh quan hệ nhân quả. Sai số tăng khi giữ riêng ngày. Việc thu thêm nhiều lượt liên tiếp cùng một người trong cùng một phiên sẽ không giải quyết được thiếu dữ liệu khác ngày.</p>
+<p>Ưu tiên thu cùng 10 người qua nhiều ngày trong cả hai dải độ ẩm, xen kẽ thứ tự, thêm mẫu không khí riêng để đo độ trôi. Giữ riêng trọn một ngày chưa xem và những người ngoài mới. Nếu sử dụng đăng ký lại tại đầu phiên thì cần đánh giá riêng với lượt đăng ký và lượt truy vấn tách biệt. Không gộp kết quả đó vào phép thử hiện tại.</p>
+<p>Gói kèm mô hình JSON, Python, dữ liệu, demo offline và kiểm thử. Kiểm thử phần mềm kiểm tra tính đúng của mã và tính nhất quán kết quả. Không thay thế việc đo độc lập ngoài thực tế.</p></article></main></html>

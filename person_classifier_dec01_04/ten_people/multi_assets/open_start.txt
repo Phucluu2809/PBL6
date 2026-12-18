@@ -1,0 +1,7 @@
+ROBONOSE · SO SÁNH KIẾN TRÚC · CHƯA ĐẠT YÊU CẦU
+Giải nén toàn bộ. Mở 01_MO_DEMO.html bằng Edge hoặc Chrome. Không cần Python, mạng hay thiết bị.
+Chọn một trong năm model, bấm chạy 7 lượt ngày 18/12 hoặc thử 6 lượt người ngoài.
+Với lượt mới, chọn đồng thời raw.csv và metadata.json của một lượt đo S3 đã chốt.
+Mở 02_BAO_CAO.html để xem số liệu sau ngưỡng và 03_XEP_HANG.html để so sánh trước ngưỡng.
+Không dùng để xác thực danh tính. Các mô hình mới chưa vượt bản cũ trên 7 lượt kiểm tra.
+Gói chứa tên và dữ liệu cá nhân. Chỉ chuyển cho người có quyền truy cập.

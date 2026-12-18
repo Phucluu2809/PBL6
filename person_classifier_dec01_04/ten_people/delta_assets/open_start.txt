@@ -1,0 +1,11 @@
+ROBONOSE · THỬ NGHIỆM TIỀN XỬ LÝ · 15 CẤU HÌNH
+
+Giải nén toàn bộ và mở 01_MO_DEMO.html trong Chrome hoặc Edge. Chạy ngoại tuyến.
+Chọn model rồi bấm chạy 7 lượt ngày 18/12 và 6 lượt người ngoài danh sách.
+Muốn thử lượt mới, chọn cùng lúc raw.csv và metadata.json đã chốt của lượt đó.
+Nút Kiểm thử model đối chiếu cả 15 cấu hình với kết quả Python đã lưu.
+
+02_BAO_CAO.html trình bày thuật toán, phép thử và từng lỗi.
+03_XEP_HANG.html so sánh các cách chia dữ liệu trước ngưỡng.
+K_L3F36 được đặt đầu danh sách để xem lại kết quả 18/12. Chỉ đúng 2/7 lượt
+người quen. Chưa dùng để xác thực. Gói chứa dữ liệu cá nhân, chỉ chia sẻ nội bộ.

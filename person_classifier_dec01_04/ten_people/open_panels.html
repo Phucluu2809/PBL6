@@ -1,0 +1,17 @@
+<section><h2>Kiểm tra ngày 18/12 · 7 lượt người quen</h2>
+<p>Dương 2 lượt, Phúc 3 lượt và Tài 2 lượt. Hai mẫu không khí đã loại. Cả hai model đều từ chối nhầm 7/7 lượt. Mỗi model học 146 lượt đến ngày 04/12.</p>
+<button id="knownRun" class="primary">Chạy 7 lượt ngày 18/12</button>
+<div class="scroll" id="knownTable" aria-live="polite"></div></section>
+<section><h2>Thử người ngoài danh sách</h2>
+<p>Quốc, Cúc và Anh không tham gia huấn luyện hay tính ngưỡng. Tên trong cột đầu là nhãn thật để đối chiếu.</p>
+<div class="row"><select id="outsideWho" aria-label="Chọn người"><option value="all">Cả 6 lượt</option><option>Quốc</option><option>Cúc</option><option>Anh</option></select><button class="primary" id="outsideRun">Chạy thử người ngoài</button></div>
+<div id="outsideTable" class="scroll" aria-live="polite"></div></section>
+<section><h2>Thử một lượt mới</h2>
+<p>Chọn đồng thời <b>raw.csv</b> và <b>metadata.json</b> trong cùng thư mục. “Người lạ” nghĩa là không đủ bằng chứng để xác nhận tên.</p>
+<div class="row"><select aria-label="Chọn model" id="choice"><option>M15E</option><option>M25</option></select><input type="file" multiple accept=".json,.csv" id="files" aria-label="Chọn hai tệp"><button id="predict" class="primary">Dự đoán</button></div>
+<div id="result" class="scroll" aria-live="polite"></div></section>
+<section><h2>Đối chứng · 11 lượt cũ</h2>
+<p>Bản demo chỉ học 135 lượt. Cả 11 lượt có mẫu cùng người trong cùng phiên học. Nút kiểm thử đối chiếu điểm và quyết định của cả ba tập với bản Python.</p>
+<div class="row"><button id="run">Chạy 11 lượt</button><button id="test">Kiểm thử model</button></div>
+<div id="status" aria-live="polite"></div><div id="table" class="scroll"></div></section>
+<footer><b>Chỉ dùng để nghiên cứu.</b> Tỷ lệ từ chối đúng người lạ cao đi kèm nhiều lần từ chối nhầm người quen. Không dùng để xác thực danh tính.</footer>

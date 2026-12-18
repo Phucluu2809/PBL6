@@ -1,0 +1,82 @@
+{
+  "held_out": [
+    {
+      "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+      "session": "782674e0-f4c0-4ac9-ba06-44cc74380b99",
+      "day": "2026-11-17",
+      "time": "2026-11-17T19:52:01.033472+07:00",
+      "sha256": "286afc063628917d3b80a925ac38ff47d0ecdb48260c7c5720215b5811ba506c",
+      "metadata_sha256": "da2b15a10f9a27c08c5f6de7e7a42f2a4fd87d380fca81f34a8a6a6660ff6fb9",
+      "person": "Cúc",
+      "split": "outside",
+      "source": "Cuc/Luot_01",
+      "recovery_rows": 5,
+      "mixed_coffee": false
+    },
+    {
+      "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+      "session": "30ba46bd-82aa-4885-abe3-acb361ccd085",
+      "day": "2026-11-25",
+      "time": "2026-11-25T16:33:57.941473+07:00",
+      "sha256": "17b6323ed6f4f0ed52b1f022bfcbbb41bad2534f8acf77ab6d7a21a315ddda23",
+      "metadata_sha256": "4b285d7c817e6bfc5ec944c64ef0d8ddad136b58f3af376a440de65280738488",
+      "person": "Quốc",
+      "split": "outside",
+      "source": "Quoc/Luot_01",
+      "recovery_rows": 60,
+      "mixed_coffee": false
+    },
+    {
+      "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+      "session": "071d920c-f9d9-4349-b36f-01efbcc5bfb1",
+      "day": "2026-11-30",
+      "time": "2026-11-30T16:37:48.740727+07:00",
+      "sha256": "1f1b0a18c63131a5f9cff519abd0b72875ab1c1a8144e9737dd163329a5e2f7e",
+      "metadata_sha256": "7b4d1847eb8ba2a74386ff7a5321b3167db1944d82192782e783f95333594c4b",
+      "person": "Cúc",
+      "split": "outside",
+      "source": "Cuc/Luot_02",
+      "recovery_rows": 60,
+      "mixed_coffee": false
+    },
+    {
+      "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+      "session": "b0b2cb18-39b4-4e71-b567-a0cd40a8c0d8",
+      "day": "2026-12-02",
+      "time": "2026-12-02T09:39:56.031433+07:00",
+      "sha256": "4804a52feab8bdaab607e3e9c0549c5c51321a800acf7cefec25443346bb420a",
+      "metadata_sha256": "7700d9f61b8f486b44adccddd9213e42f465a37671511116fa91cabfdee6f5c3",
+      "person": "Anh",
+      "split": "outside",
+      "source": "Anh/Luot_01",
+      "recovery_rows": 60,
+      "mixed_coffee": false
+    },
+    {
+      "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+      "session": "b0b2cb18-39b4-4e71-b567-a0cd40a8c0d8",
+      "day": "2026-12-02",
+      "time": "2026-12-02T09:49:14.506433+07:00",
+      "sha256": "b5861494f3661f84e2f1e01704658495ffceee4fae3294e552b52de8be86b91c",
+      "metadata_sha256": "90d6608ee902007c8b8c51d693bec0c7aab94c4db6d1a9046ae7c497ca2b7cda",
+      "person": "Anh",
+      "split": "outside",
+      "source": "Anh/Luot_02",
+      "recovery_rows": 60,
+      "mixed_coffee": false
+    },
+    {
+      "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+      "session": "b0b2cb18-39b4-4e71-b567-a0cd40a8c0d8",
+      "day": "2026-12-02",
+      "time": "2026-12-02T10:05:29.569433+07:00",
+      "sha256": "2f2671d6ef369bb8416b62eb06a238d1a6c9e53bacbeb49202e19b94c5b0374e",
+      "metadata_sha256": "81dd91e9271aa9aa32205fbfdca63429a9893bb0c39a17730000c03f80f342d2",
+      "person": "Anh",
+      "split": "outside",
+      "source": "Anh/Luot_03",
+      "recovery_rows": 60,
+      "mixed_coffee": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+﻿ROBONOSE  |  10 NGƯỜI ĐÃ ĐĂNG KÝ  |  3 NGƯỜI ĐỂ RIÊNG
+
+1. Giải nén toàn bộ ZIP, mở 01_MO_DEMO.html bằng Chrome hoặc Edge.
+2. Trong phần “Thử 3 người ngoài danh sách”, chọn Quốc, Cúc, Anh hoặc cả 6 lượt.
+3. Bấm “Chạy thử người ngoài”. M15E và M25 sẽ xếp hạng trên 10 người đã học.
+4. Để chọn thủ công, vào TEST_3_NGUOI, mở thư mục từng lượt và chọn đồng thời
+   raw.csv và metadata.json ở phần “Dự đoán một lượt mới”.
+
+Bản full học 146 lượt. Các tên đứng đầu là người có tín hiệu gần nhất trong
+10 người. Model chưa tự phát hiện UNKNOWN. Không coi kết quả là xác nhận danh tính.
+
+Phần demo 11 lượt người đã đăng ký dùng hai model khác chỉ học 135 lượt.
+Bấm “Kiểm thử model” để so sánh 220 điểm với kết quả Python.
+Dữ liệu 6 lượt ngoài danh sách không dùng cho huấn luyện hoặc chuẩn hóa.
+
+Xem 02_BAO_CAO.html và 03_XEP_HANG.html để đọc kết quả. Không cần cài đặt,
+không cần mạng hay thiết bị thu. Gói có dữ liệu cá nhân, chỉ chia sẻ trong nhóm được phép.

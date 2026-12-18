@@ -1,0 +1,89 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>RoboNose | Báo cáo</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#182f38;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:22px;border-bottom:1px solid #cedbdb}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:-.6px;font-weight:700;font-size:23px}
+svg{width:38px;height:38px}a{color:#096b64;text-underline-offset:4px;font-weight:600}nav{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2{letter-spacing:-.035em;line-height:1.25;margin:8px 0 16px}h1{font-size:clamp(29px,4.5vw,44px)}h2{font-size:24px;margin-top:30px}p{margin:8px 0 16px}small,.muted{color:#4b6368}small{letter-spacing:.09em;font-weight:650}main{padding-top:26px;padding-bottom:50px}article{max-width:850px}article p,li{line-height:1.7}
+section,.panel{background:white;padding:clamp(15px,3vw,28px);border-radius:16px;border:1px solid #dbe3e3;margin:18px 0}section h2{margin-top:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{font:inherit;max-width:100%}
+button,select{padding:10px 17px;border-radius:9px;border:1px solid #a8c7c5;background:#fff;color:#005952;font-weight:600;cursor:pointer}
+button:hover{background:#e0f4f1}.primary{background:#00685e;border-color:#00685e;color:white}.primary:hover{background:#054940}button:focus-visible,a:focus-visible{outline:3px solid #dca32d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 20px}td,th{padding:9px 12px;border-bottom:1px solid #deebea}th{color:#3c5962;background:#ebf2f2;white-space:nowrap}.bad{color:#a33d24;font-weight:650}.good{color:#00685e;font-weight:650}
+#status:not(:empty),#result:not(:empty){margin:18px 0 0}#score{font-size:19px;margin-top:20px;display:flex;gap:28px;flex-wrap:wrap}code{font-size:.92em;overflow-wrap:anywhere}footer{border-left:4px solid #da9b47;padding:0 15px;margin-top:24px}article table{min-width:580px}article h1{font-size:34px}article h2{margin-top:36px}
+@media print{body{background:white;font-size:11pt}nav,button{display:none}article table{min-width:0}tr,h2{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00685e"/><path d="M7 21h5l3-9 5 17 5-20 3 12h5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> RoboNose</div><nav><a href="01_MO_DEMO.html">Demo</a><a href="02_BAO_CAO.html">Báo cáo</a><a href="03_XEP_HANG.html">Xếp hạng</a></nav></header>
+<main><article><h1>Phân loại 9 người bằng RoboNose · 01–04/12/2026</h1>
+<p><strong>Sau 3 vòng, chưa đạt mục tiêu trên 80% ở phép kiểm tra chính.</strong> Model M15 được chọn trước khi chấm 10 lượt để riêng và đúng <strong>6/10</strong>. Sau khi xem lỗi, M25 chấm lại đúng <strong>7/10</strong>. M25 là bản dùng thử mặc định, phù hợp để khảo sát dữ liệu đã thu. Khi kiểm tra trên ngày khác, cả hai model đều sai 14/14 lượt có thể chấm. Chưa nên dùng để xác thực danh tính.</p>
+<p><a href="00_DOC_TRUOC.txt">Hướng dẫn chạy</a> · <a href="03_XEP_HANG.html">Xếp hạng vòng 1–2</a> · <a href="03_XEP_HANG.html#round3">Xếp hạng vòng 3</a> · <a href="classifier/protocol.md">Thiết kế đánh giá ban đầu</a> · <a href="classifier/manifest.json">Danh mục dữ liệu</a></p>
+<h2>1. Kết quả theo cách chia dữ liệu</h2>
+<div class="scroll"><table>
+<tr><th>Phép kiểm tra</th><th>M15</th><th>M25</th><th>Câu hỏi được trả lời</th></tr>
+<tr><td>Phát triển, bỏ từng lượt trong 34 lượt</td><td>30/32 · 93,75%</td><td>29/32 · 90,63%</td><td>Cấu hình nào nên chọn trong từng vòng?</td></tr>
+<tr><td>10 lượt cuối theo người</td><td><strong>6/10 · 60%</strong></td><td><strong>7/10 · 70%</strong></td><td>Đúng bao nhiêu lượt khi học từ các lượt trước của từng người? M25 đã được thiết kế sau khi xem lỗi.</td></tr>
+<tr><td>Bỏ từng lượt trong 44 lượt, cấu hình cố định</td><td>37/44 · 84,09%</td><td>38/44 · 86,36%</td><td>Có thể phân biệt các lượt khi còn mẫu gần nhau trong cùng phiên đến đâu?</td></tr>
+<tr><td>Bỏ cả phiên</td><td>6/21 · 28,57%</td><td>4/21 · 19,05%</td><td>Có nhận được người từng đo trong phiên khác không?</td></tr>
+<tr><td>Bỏ cả ngày</td><td>0/14 · 0%</td><td>0/14 · 0%</td><td>Có nhận được người từng đo vào ngày khác không?</td></tr>
+</table></div>
+<p><strong>Vì sao 86,36% và 70% khác nhau?</strong> Khi bỏ từng lượt (LOO), mỗi lần học từ 43 lượt khác, có thể có lượt đo sau query vài phút hoặc một lần xác minh khác của chính người đó. Khi chấm 10 lượt, chỉ dùng 34 lượt phát triển. Dương và Phúc mỗi người chỉ còn một ví dụ. Mười lượt nhỏ đến mức chỉ cần đổi một dự đoán là điểm đổi 10 điểm phần trăm. Cần đúng ít nhất 9/10 mới vượt 80%.</p>
+<div class="scroll"><table>
+<tr><th>Đánh giá trên 10 lượt</th><th>Top-1</th><th>Top-2</th><th>Recall trung bình 9 người</th><th>F1 trung bình 9 người</th></tr>
+<tr><td>M15, lần đầu</td><td>60%</td><td>90%</td><td>55,56%</td><td>44,44%</td></tr>
+<tr><td>M25, chấm lại</td><td>70%</td><td>90%</td><td>66,67%</td><td>58,89%</td></tr>
+</table></div>
+<p><strong>Đánh giá lồng nhau.</strong> Mỗi lần giữ riêng một trong 44 lượt, xếp hạng lại các cấu hình bằng LOO trên 43 lượt còn lại rồi dự đoán lượt ngoài. <a href="classifier/results/nested.json">Vòng 1–2</a> đúng 34/44 (77,27%, macro F1 75,02%). <a href="classifier/results/nested3.json">Vòng 3</a> đúng 38/44 (86,36%, macro F1 83,98%). Trong vòng 3, 42 lần chọn M26 và hai lần chọn M25. Đây là điểm của quy trình chọn model. Sáu cấu hình vòng 3 được đề xuất sau khi đã biết các lỗi của M15 nên vẫn cần kiểm chứng trên dữ liệu mới.</p>
+<h2>2. Dữ liệu và chống trùng lặp</h2>
+<p>Chỉ đọc bốn thư mục ngày 01–04/12/2026 trong <code>data</code>. Trong 50 lượt, giữ 44 lượt người thuộc 7 phiên. Loại 3 lượt không khí, 1 ABORTED, 1 ERROR và 1 COMPLETE chưa chốt xuất file. Không dùng dữ liệu đã lọc, model học từ tháng 11 hay checkpoint của ứng dụng web. <a href="classifier/manifest.json">Manifest</a> lưu nguồn, UUID, SHA-256 và lý do loại.</p>
+<div class="scroll"><table>
+<tr><th>Người</th><th>01/12</th><th>02/12</th><th>03/12</th><th>04/12</th><th>Học</th><th>Để riêng</th></tr>
+<tr><td>Anh</td><td>0</td><td>3</td><td>0</td><td>0</td><td>2</td><td>1</td></tr>
+<tr><td>Châu</td><td>5</td><td>0</td><td>0</td><td>0</td><td>4</td><td>1</td></tr>
+<tr><td>Dương</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>Huy</td><td>0</td><td>0</td><td>0</td><td>7</td><td>6</td><td>1</td></tr>
+<tr><td>Phúc</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>Sơn</td><td>5</td><td>0</td><td>0</td><td>0</td><td>4</td><td>1</td></tr>
+<tr><td>Tài</td><td>2</td><td>0</td><td>2</td><td>3</td><td>5</td><td>2</td></tr>
+<tr><td>Toàn</td><td>5</td><td>2</td><td>0</td><td>0</td><td>6</td><td>1</td></tr>
+<tr><td>Tuấn</td><td>0</td><td>0</td><td>6</td><td>0</td><td>5</td><td>1</td></tr>
+<tr><td><strong>Tổng</strong></td><td><strong>17</strong></td><td><strong>5</strong></td><td><strong>8</strong></td><td><strong>14</strong></td><td><strong>34</strong></td><td><strong>10</strong></td></tr>
+</table></div>
+<p>• Dùng tên trong metadata để lập nhãn. Mỗi lượt có một UUID và một hash raw riêng. Dữ liệu đo, tên, đường dẫn, thời gian và ID được tách trước khi tính đặc trưng. Chỉ giá trị cảm biến đi vào bộ phân loại.</p>
+<p>• Giữ lượt cuối của từng người và mọi lượt xác minh, vì vậy có hai lượt Tài. Đây là chia theo thời gian riêng từng người. Người khác có thể có dữ liệu huấn luyện muộn hơn thời điểm của query.</p>
+<p>• Trong 34 lượt phát triển, chỉ 32 lượt có thể làm query vì bỏ lượt duy nhất của Dương hoặc Phúc sẽ làm mất lớp đó. Cả hai vẫn có mặt trong tập học và được chấm trên 10 lượt. Không tách cửa sổ trong cùng lượt sang nhiều tập.</p>
+<p>• Với phép bỏ phiên, chỉ Tài, Toàn và Huy có dữ liệu ở phiên khác. Với phép bỏ ngày, chỉ còn Tài và Toàn. Các lớp khác có mặt trong phần học vẫn cạnh tranh khi dự đoán. Không thể suy rộng tỷ lệ này cho cả 9 người.</p>
+<h2>3. Kiến trúc và ba vòng thử</h2>
+<p><strong>Đầu vào.</strong> <a href="classifier/dataset.py">Bộ đọc</a> kiểm tra bản xuất phần cứng, schema v1, UUID, ánh xạ ADC, profile BME, PWM 80%, đường khí, cờ hợp lệ và khoảng thời gian 1 giây ±0,1 giây trong từng pha. Cần đủ 60 điểm BASELINE, 120 EXPOSURE và 60 RECOVERY. Dừng khi dữ liệu bắt buộc lỗi. Không điền giá trị thiếu. Không dùng các đoạn WAIT để học.</p>
+<p><strong>Biểu diễn.</strong> Dùng bốn điện áp A0–A3 theo thứ tự TGS2602, MQ3 số 1, MQ135 số 2 và MQ3 số 2, sau đó là log tự nhiên của điện trở khí BME688 và độ ẩm tương đối. Chia EXPOSURE thành tám đoạn 15 giây, RECOVERY thành bốn đoạn 15 giây. Từng chiều được chuẩn hóa bằng trung bình và độ lệch chuẩn tính riêng trên phần học của từng lượt đánh giá.</p>
+<div class="scroll"><table>
+<tr><th>Vòng</th><th>Thay đổi</th><th>Kết quả phát triển và quyết định</th></tr>
+<tr><td>1 · M01–M12</td><td>So sánh tâm lớp, láng giềng gần nhất và ridge đa lớp dùng kernel RBF. Thử đáp ứng trừ nền, hình dạng và giá trị tuyệt đối.</td><td>M11 và M12 cùng đúng 29/32. M11 nhầm hai lượt Anh–Toàn và một lượt Tài–Phúc.</td></tr>
+<tr><td>2 · M13–M24</td><td>Thay tỷ trọng đáp ứng, chọn kênh, thêm độ dốc và mức tăng ở hai kênh MQ3.</td><td>M15 và M16 đúng 30/32, hòa cả macro recall và Top-2. Chọn M15 theo thứ tự thử và <a href="classifier/results/lock.json">khóa cấu hình</a>.</td></tr>
+<tr><td>3 · M25–M30</td><td>Tăng phần đáp ứng đã trừ nền lên 25%, 50% và 75%. So sánh bình phương sai khác với hàm Cauchy giảm ảnh hưởng các chênh lệch lớn.</td><td>M25 đứng đầu vòng theo tiêu chí phát triển, đúng 29/32. Chấm lại tăng một lượt so với M15. Khác phiên giảm hai lượt. Dừng theo giới hạn ba vòng.</td></tr>
+</table></div>
+<p>Bảng xếp hạng cập nhật sau từng cấu hình. Ưu tiên số đúng Top-1, sau đó recall trung bình trên các lớp có query và số đúng Top-2. Nếu vẫn hòa, giữ thứ tự thử. Hai bảng riêng để tránh so lẫn các cấu hình đã xem lỗi với các cấu hình ban đầu.</p>
+<p><strong>Cách tính điểm của hai bản lưu.</strong> Với mỗi mẫu học, lấy trung bình bình phương chênh lệch của từng khối đặc trưng sau chuẩn hóa, rồi cộng theo trọng số. Điểm của một người bằng âm khoảng cách nhỏ nhất tới các mẫu học của người đó. Chọn người có điểm cao nhất. Điểm và chênh lệch giữa hai người đầu chưa được hiệu chuẩn thành xác suất.</p>
+<p>• <strong>M15, 48 chiều.</strong> 95% từ 8 × 5 giá trị trung bình EXPOSURE của A0–A3 và log gas. 5% từ 4 × 2 đặc trưng A1 và A3, gồm 30 giây đầu, 60 giây giữa và 30 giây cuối so với trung vị 30 giây cuối nền, thêm chênh lệch 30 giây cuối RECOVERY với 30 giây cuối EXPOSURE.</p>
+<p>• <strong>M25, 88 chiều.</strong> 75% từ cùng 40 giá trị tuyệt đối và 25% từ 8 × 6 giá trị EXPOSURE trừ trung bình 30 giây cuối nền. Có thêm RH trong khối đáp ứng. RECOVERY vẫn được kiểm tra khi đọc lượt hoàn chỉnh.</p>
+<p>• Trong <a href="classifier/model.py">mã model</a>, <code>level</code> là mức tuyệt đối, <code>delta</code> trừ trung vị nền cuối, <code>cycle</code> thêm RECOVERY đã trừ nền, <code>shape</code> trừ đoạn đầu EXPOSURE, <code>contrast</code> trừ đoạn cuối RECOVERY, <code>early</code> trừ trung vị nửa đầu nền, <code>slope</code> là xu hướng từng 30 giây. <code>rise</code> và <code>response</code> lần lượt là khối thứ hai của M15 và M25.</p>
+<h2>4. Lỗi cụ thể và cách sửa</h2>
+<div class="scroll"><table>
+<tr><th>Ngày, giờ</th><th>UUID đầu</th><th>Thực tế</th><th>M15</th><th>M25</th></tr>
+<tr><td>01/12 11:18</td><td>5c4f7688</td><td>Châu</td><td><strong>Tài</strong></td><td>Châu</td></tr>
+<tr><td>01/12 19:04</td><td>8860ca86</td><td>Sơn</td><td>Sơn</td><td>Sơn</td></tr>
+<tr><td>02/12 10:05</td><td>65263eb0</td><td>Anh</td><td>Anh</td><td><strong>Huy</strong></td></tr>
+<tr><td>02/12 10:17</td><td>1c4ca369</td><td>Toàn</td><td><strong>Huy</strong></td><td><strong>Huy</strong></td></tr>
+<tr><td>03/12 10:53</td><td>8a732f99</td><td>Tuấn</td><td>Tuấn</td><td>Tuấn</td></tr>
+<tr><td>04/12 13:24</td><td>2909e155</td><td>Huy</td><td>Huy</td><td>Huy</td></tr>
+<tr><td>04/12 16:11</td><td>ae4c9651</td><td>Dương</td><td><strong>Tài</strong></td><td><strong>Tài</strong></td></tr>
+<tr><td>04/12 16:20</td><td>ee5096a8</td><td>Phúc</td><td><strong>Anh</strong></td><td>Phúc</td></tr>
+<tr><td>04/12 16:27</td><td>031ec545</td><td>Tài</td><td>Tài</td><td>Tài</td></tr>
+<tr><td>04/12 16:39</td><td>2c98945e</td><td>Tài</td><td>Tài</td><td>Tài</td></tr>
+</table></div>
+<p><strong>Châu và Phúc.</strong> Ở M15, hai người đều đứng thứ hai với chênh lệch điểm lần lượt khoảng 0,007 và 0,018. M25 tăng trọng số đáp ứng và sửa được cả hai. Đổi lại, Anh bị xếp sau Huy. Xem <a href="classifier/results/holdout.json">điểm M15</a> và <a href="classifier/results/stress_M25.json">điểm M25</a>.</p>
+<p><strong>Toàn và Dương.</strong> Lượt Toàn lúc 10:17 có A1 trung bình EXPOSURE tăng khoảng 16 mV so với 30 giây nền cuối, trong khi lượt Toàn 09:57 giảm khoảng 4 mV. Với Dương, A0 nền trung bình giảm từ khoảng 1,400 V khi đăng ký xuống 1,340 V khi xác minh. Nền lúc xác minh gần Tài đăng ký ở 1,360 V hơn. Đây là khác biệt quan sát được, chưa đủ để kết luận nguyên nhân vật lý.</p>
+<p><strong>Rủi ro model học điều kiện đo.</strong> <a href="classifier/results/stress_B00.json">Đối chứng chỉ dùng nền</a> đã đúng 33/44 khi bỏ từng lượt dù chưa quan sát EXPOSURE. Nhiều người được đo liên tiếp trong một phiên. Khi bỏ cả phiên, M15 và M25 chỉ nhận đúng lần lượt 6 và 4 lượt Huy, không đúng lượt Tài hay Toàn nào. Model có thể sử dụng độ trôi nền, dư lượng hay môi trường làm dấu hiệu nhận diện. Bảy người chỉ có dữ liệu trong một ngày nên chưa thể tách riêng các tác động này.</p>
+<p><strong>Ưu tiên cho lần thu tiếp.</strong> Thu xen kẽ đủ 9 người trong nhiều ngày, đổi thứ tự mỗi phiên và ghi blank đầu, giữa, cuối phiên. Lặp lại Dương và Phúc ở nhiều phiên trước khi tăng độ phức tạp model. Thử bù nền bằng blank gần nhất, so sánh với M15 và M25 trên một ngày mới đã khóa trước, báo recall từng người. Nếu cần phát hiện người lạ, phải thu riêng người ngoài danh sách và kiểm định ngưỡng từ chối. Cả hai bản hiện tại luôn chọn một trong 9 người.</p>
+<h2>5. Mã nguồn và kiểm chứng</h2>
+<p>Hai bản học 34 lượt <a href="classifier/models/frozen.json">M15</a> và <a href="classifier/models/M25_dev.json">M25</a> tái hiện bảng 10 lượt. Các bản học đủ 44 lượt <a href="classifier/models/all44.json">M15</a> và <a href="classifier/models/round3_all44.json">M25</a> dùng để thử trên lượt mới và chưa có điểm kiểm tra độc lập. Đã chạy <strong>7/7 kiểm thử</strong> và hai lệnh demo, tái hiện 6/10 và 7/10. Toàn bộ xử lý offline, không mở COM hoặc điều khiển tải.</p></article></main></html>
