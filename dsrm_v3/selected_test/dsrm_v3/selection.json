@@ -1,0 +1,24 @@
+{
+ "locks": {
+  "mix/new": "73a6350b7ca79844248a7e10cf2072a7f6bd3b3f84d4eccdad25a4ca4276e829",
+  "mix/base": "f328fbd9a072ac028a056899ac1f10d47cc909648bcd3c7a80635e4d8f14daf3",
+  "mix/legacy": "bd5c6c31cca840db57c06a274c5680a440a90480cd87383c073ce6b92a217e28",
+  "mix/orig": "b3bd0b6af3e7b8d9a96a8d7c0de9823a176c745df552aee4952d58d83d97e60d",
+  "mix/recovery": "dbc06dba4c4c488cd66f384ccd4e9445114dc38842d7b7b9bb0f8e56a9f3a3df",
+  "dec/new": "79bfaf62f34afea3f0d05423e2345da476bbd83c5bae08114fc4aa8f58b38a4b",
+  "dec/base": "cc1e6388eeb2fe405ef391c43ee5411391d885b8e9b123ec4fa9b9736a6a191b",
+  "dec/legacy": "edc2e15e6808cdb3e2772da7a057ee0b9ef8d0960123e5501b1179c039129fe7",
+  "dec/orig": "ea7f35bad17599105b184b80180268f9d0b7195778078d113386eb62877ec232",
+  "dec/recovery": "213cf813396ba67d597924a1ef81dc300b7e104cbc4e2eeb74f41fd671611d32",
+  "matched/new": "99c2b12096089d873526174973904a06e4783e39506f46ac8dab812bed57e2ec",
+  "matched/base": "2443729f091b0e7289cf58acae0c0fced0ae761b8d1b5f328eab461d00d600ec",
+  "matched/legacy": "4af46efdf918c7084df28a1f2869b4c5f0b83215696bfeebefc0cb2b041e44b9",
+  "matched/orig": "9f98bb2c61fbaedfe6129b72fbb8ad56eec63630a5c4cd3970685596ad396977",
+  "matched/recovery": "7014ecda069bdb2cb9b5f086e908aad6d007ccf84c62ecd84e2b25b03ddb710c"
+ },
+ "leaders": {
+  "mix": "F2_balanced",
+  "dec": "F2_LRwin",
+  "matched": "F2_balanced"
+ }
+}

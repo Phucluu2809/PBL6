@@ -1,0 +1,329 @@
+{
+ "lock": "6efa5a627c35b3d6418debf1fdabcb172439ee5f461cfc77d11a3a141cb1d7d4",
+ "results": {
+  "mix": {
+   "D1_envRMS": {
+    "n": 7,
+    "top": 3,
+    "macro": 0.5,
+    "hits": [
+     "Dương",
+     "Tài"
+    ],
+    "peak": 3,
+    "pred": [
+     "Dương",
+     "Tài",
+     "Dương",
+     "Châu",
+     "Dương",
+     "Tài",
+     "Tài"
+    ]
+   },
+   "D1_envNorm": {
+    "n": 7,
+    "top": 1,
+    "macro": 0.16666666666666666,
+    "hits": [
+     "Dương"
+    ],
+    "peak": 4,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Dương",
+     "Dương",
+     "Tài",
+     "Dương"
+    ]
+   },
+   "D3_envRMS": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.3333333333333333,
+    "hits": [
+     "Dương",
+     "Tài"
+    ],
+    "peak": 3,
+    "pred": [
+     "Dương",
+     "Tan",
+     "Dương",
+     "Tài",
+     "Tan",
+     "Tài",
+     "Tan"
+    ]
+   },
+   "D3_envNorm": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.2222222222222222,
+    "hits": [
+     "Phúc"
+    ],
+    "peak": 4,
+    "pred": [
+     "Phúc",
+     "Phúc",
+     "Phúc",
+     "Tan",
+     "Tan",
+     "Dương",
+     "Phúc"
+    ]
+   },
+   "F2_envRMS": {
+    "n": 7,
+    "top": 0,
+    "macro": 0.0,
+    "hits": [],
+    "peak": 3,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Toàn",
+     "Tan",
+     "Tan",
+     "Dương"
+    ]
+   },
+   "F2_envNorm": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.3333333333333333,
+    "hits": [
+     "Tài"
+    ],
+    "peak": 7,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài"
+    ]
+   }
+  },
+  "dec": {
+   "D1_envRMS": {
+    "n": 7,
+    "top": 0,
+    "macro": 0.0,
+    "hits": [],
+    "peak": 3,
+    "pred": [
+     "Tuấn",
+     "Tuấn",
+     "Tuấn",
+     "Toàn",
+     "Sơn",
+     "Sơn",
+     "Sơn"
+    ]
+   },
+   "D1_envNorm": {
+    "n": 7,
+    "top": 0,
+    "macro": 0.0,
+    "hits": [],
+    "peak": 6,
+    "pred": [
+     "Sơn",
+     "Sơn",
+     "Sơn",
+     "Toàn",
+     "Sơn",
+     "Sơn",
+     "Sơn"
+    ]
+   },
+   "D3_envRMS": {
+    "n": 7,
+    "top": 1,
+    "macro": 0.16666666666666666,
+    "hits": [
+     "Dương"
+    ],
+    "peak": 2,
+    "pred": [
+     "Dương",
+     "Dương",
+     "Tuấn",
+     "Sơn",
+     "Tuấn",
+     "Tài",
+     "Sơn"
+    ]
+   },
+   "D3_envNorm": {
+    "n": 7,
+    "top": 1,
+    "macro": 0.16666666666666666,
+    "hits": [
+     "Dương"
+    ],
+    "peak": 2,
+    "pred": [
+     "Dương",
+     "Dương",
+     "Tuấn",
+     "Sơn",
+     "Tuấn",
+     "Tài",
+     "Sơn"
+    ]
+   },
+   "F2_envRMS": {
+    "n": 7,
+    "top": 0,
+    "macro": 0.0,
+    "hits": [],
+    "peak": 4,
+    "pred": [
+     "Sơn",
+     "Sơn",
+     "Sơn",
+     "Toàn",
+     "Tài",
+     "Tài",
+     "Sơn"
+    ]
+   },
+   "F2_envNorm": {
+    "n": 7,
+    "top": 0,
+    "macro": 0.0,
+    "hits": [],
+    "peak": 5,
+    "pred": [
+     "Sơn",
+     "Sơn",
+     "Sơn",
+     "Toàn",
+     "Sơn",
+     "Châu",
+     "Sơn"
+    ]
+   }
+  },
+  "matched": {
+   "D1_envRMS": {
+    "n": 7,
+    "top": 3,
+    "macro": 0.5,
+    "hits": [
+     "Dương",
+     "Tài"
+    ],
+    "peak": 3,
+    "pred": [
+     "Dương",
+     "Tài",
+     "Dương",
+     "Châu",
+     "Dương",
+     "Tài",
+     "Tài"
+    ]
+   },
+   "D1_envNorm": {
+    "n": 7,
+    "top": 1,
+    "macro": 0.16666666666666666,
+    "hits": [
+     "Dương"
+    ],
+    "peak": 4,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Dương",
+     "Dương",
+     "Tài",
+     "Dương"
+    ]
+   },
+   "D3_envRMS": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.3333333333333333,
+    "hits": [
+     "Dương",
+     "Tài"
+    ],
+    "peak": 4,
+    "pred": [
+     "Dương",
+     "Dương",
+     "Dương",
+     "Tài",
+     "Toàn",
+     "Huy",
+     "Dương"
+    ]
+   },
+   "D3_envNorm": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.2222222222222222,
+    "hits": [
+     "Phúc"
+    ],
+    "peak": 6,
+    "pred": [
+     "Phúc",
+     "Phúc",
+     "Phúc",
+     "Phúc",
+     "Phúc",
+     "Dương",
+     "Phúc"
+    ]
+   },
+   "F2_envRMS": {
+    "n": 7,
+    "top": 1,
+    "macro": 0.16666666666666666,
+    "hits": [
+     "Dương"
+    ],
+    "peak": 3,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Toàn",
+     "Dương",
+     "Châu",
+     "Dương"
+    ]
+   },
+   "F2_envNorm": {
+    "n": 7,
+    "top": 2,
+    "macro": 0.3333333333333333,
+    "hits": [
+     "Tài"
+    ],
+    "peak": 7,
+    "pred": [
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài",
+     "Tài"
+    ]
+   }
+  }
+ }
+}

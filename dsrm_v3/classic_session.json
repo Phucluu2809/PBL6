@@ -1,0 +1,80 @@
+[
+  {
+    "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+    "truth": "Cúc",
+    "group": "outside",
+    "decision": "UNKNOWN"
+  },
+  {
+    "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+    "truth": "Quốc",
+    "group": "outside",
+    "decision": "UNKNOWN"
+  },
+  {
+    "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+    "truth": "Cúc",
+    "group": "outside",
+    "decision": "UNKNOWN"
+  },
+  {
+    "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+    "truth": "Anh",
+    "group": "outside",
+    "decision": "KNOWN_Dương"
+  },
+  {
+    "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+    "truth": "Anh",
+    "group": "outside",
+    "decision": "UNCERTAIN"
+  },
+  {
+    "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+    "truth": "Anh",
+    "group": "outside",
+    "decision": "KNOWN_Dương"
+  },
+  {
+    "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+    "truth": "Dương",
+    "group": "known",
+    "decision": "UNKNOWN"
+  },
+  {
+    "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+    "truth": "Phúc",
+    "group": "known",
+    "decision": "KNOWN_Dương"
+  },
+  {
+    "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+    "truth": "Phúc",
+    "group": "known",
+    "decision": "KNOWN_Dương"
+  },
+  {
+    "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+    "truth": "Tài",
+    "group": "known",
+    "decision": "UNCERTAIN"
+  },
+  {
+    "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+    "truth": "Dương",
+    "group": "known",
+    "decision": "UNCERTAIN"
+  },
+  {
+    "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+    "truth": "Phúc",
+    "group": "known",
+    "decision": "UNCERTAIN"
+  },
+  {
+    "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+    "truth": "Tài",
+    "group": "known",
+    "decision": "UNCERTAIN"
+  }
+]

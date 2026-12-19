@@ -1,0 +1,947 @@
+{
+ "mix": {
+  "environment": [
+   [
+    27.024477100349987,
+    58.09968077346666
+   ],
+   [
+    33.70558967601667,
+    76.93589859011664
+   ],
+   [
+    23.612715562049992,
+    39.22361348475001
+   ],
+   [
+    25.663474527983333,
+    43.37809448243335
+   ]
+  ],
+  "2_11_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Châu",
+    "Tài",
+    "Châu",
+    "Tan",
+    "Sơn",
+    "Toàn",
+    "Tuấn"
+   ],
+   "top": 0
+  },
+  "2_11_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Tan",
+    "Tài",
+    "Tài",
+    "Tan"
+   ],
+   "top": 0
+  },
+  "2_11_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tan",
+    "Tan",
+    "Tan",
+    "Châu",
+    "Phúc",
+    "Phúc",
+    "Sơn"
+   ],
+   "top": 1
+  },
+  "2_11_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Tài",
+    "Dương",
+    "Châu",
+    "Phúc",
+    "Phúc",
+    "Dương"
+   ],
+   "top": 1
+  },
+  "2_11_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tan",
+    "Tan",
+    "Tan",
+    "Tan",
+    "Tan",
+    "Huy",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_11_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Tan",
+    "Tan",
+    "Tan",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_29_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Tài",
+    "Tài",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_29_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Dương",
+    "Dương",
+    "Dương",
+    "Toàn",
+    "Châu",
+    "Châu",
+    "Toàn"
+   ],
+   "top": 1
+  },
+  "2_29_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Phúc",
+    "Dương",
+    "Huy",
+    "Tan",
+    "Châu",
+    "Châu"
+   ],
+   "top": 1
+  },
+  "2_29_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Phúc",
+    "Phúc",
+    "Châu",
+    "Toàn",
+    "Phúc",
+    "Tan",
+    "Châu"
+   ],
+   "top": 1
+  },
+  "2_29_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Châu",
+    "Châu",
+    "Sơn"
+   ],
+   "top": 0
+  },
+  "2_29_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Dương",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Châu",
+    "Châu",
+    "Toàn"
+   ],
+   "top": 1
+  },
+  "2_47_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Châu",
+    "Sơn",
+    "Châu",
+    "Tan",
+    "Toàn",
+    "Huy",
+    "Tan"
+   ],
+   "top": 0
+  },
+  "2_47_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Sơn",
+    "Tuấn",
+    "Tan",
+    "Châu",
+    "Châu",
+    "Tan"
+   ],
+   "top": 0
+  },
+  "2_47_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Toàn",
+    "Tan",
+    "Toàn",
+    "Châu",
+    "Tan",
+    "Huy",
+    "Sơn"
+   ],
+   "top": 0
+  },
+  "2_47_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tan",
+    "Tan",
+    "Châu",
+    "Tài",
+    "Huy",
+    "Huy",
+    "Sơn"
+   ],
+   "top": 1
+  },
+  "2_47_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Sơn",
+    "Sơn",
+    "Tài",
+    "Tan",
+    "Tan",
+    "Huy",
+    "Tài"
+   ],
+   "top": 1
+  },
+  "2_47_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Sơn",
+    "Sơn",
+    "Tuấn",
+    "Tan",
+    "Tan",
+    "Huy",
+    "Tài"
+   ],
+   "top": 1
+  },
+  "6_11": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Tài"
+   ]
+  },
+  "6_29": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Tài"
+   ]
+  },
+  "6_47": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tan",
+    "Tài"
+   ]
+  }
+ },
+ "dec": {
+  "environment": [
+   [
+    28.235663318600004,
+    69.75248146058334
+   ],
+   [
+    31.368198744466685,
+    76.93589859011664
+   ],
+   [
+    23.612715562049992,
+    39.22361348475001
+   ],
+   [
+    25.663474527983333,
+    43.37809448243335
+   ]
+  ],
+  "2_11": {
+   "eligible": [
+    "Huy",
+    "Toàn",
+    "Tài"
+   ]
+  },
+  "2_29": {
+   "eligible": [
+    "Huy",
+    "Toàn",
+    "Tài"
+   ]
+  },
+  "2_47": {
+   "eligible": [
+    "Huy",
+    "Toàn",
+    "Tài"
+   ]
+  },
+  "6_11": {
+   "eligible": []
+  },
+  "6_29": {
+   "eligible": []
+  },
+  "6_47": {
+   "eligible": []
+  }
+ },
+ "matched": {
+  "environment": [
+   [
+    27.024477100349987,
+    58.09968077346666
+   ],
+   [
+    33.70558967601667,
+    76.93589859011664
+   ],
+   [
+    23.612715562049992,
+    39.22361348475001
+   ],
+   [
+    25.663474527983333,
+    43.37809448243335
+   ]
+  ],
+  "2_11_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Châu",
+    "Tài",
+    "Châu",
+    "Tuấn",
+    "Sơn",
+    "Toàn",
+    "Tuấn"
+   ],
+   "top": 0
+  },
+  "2_11_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Tài",
+    "Toàn",
+    "Tài",
+    "Tài"
+   ],
+   "top": 2
+  },
+  "2_11_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Sơn",
+    "Sơn",
+    "Toàn",
+    "Châu",
+    "Phúc",
+    "Phúc",
+    "Sơn"
+   ],
+   "top": 1
+  },
+  "2_11_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Tài",
+    "Dương",
+    "Châu",
+    "Phúc",
+    "Phúc",
+    "Dương"
+   ],
+   "top": 1
+  },
+  "2_11_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Tài",
+    "Toàn",
+    "Châu",
+    "Huy",
+    "Huy",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_11_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Toàn",
+    "Huy",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_29_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Tài",
+    "Châu",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_29_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Dương",
+    "Dương",
+    "Dương",
+    "Toàn",
+    "Châu",
+    "Châu",
+    "Toàn"
+   ],
+   "top": 1
+  },
+  "2_29_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Phúc",
+    "Dương",
+    "Huy",
+    "Châu",
+    "Châu",
+    "Châu"
+   ],
+   "top": 1
+  },
+  "2_29_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Phúc",
+    "Phúc",
+    "Châu",
+    "Toàn",
+    "Phúc",
+    "Sơn",
+    "Châu"
+   ],
+   "top": 1
+  },
+  "2_29_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Châu",
+    "Châu",
+    "Sơn"
+   ],
+   "top": 0
+  },
+  "2_29_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Dương",
+    "Dương",
+    "Dương",
+    "Châu",
+    "Châu",
+    "Châu",
+    "Toàn"
+   ],
+   "top": 1
+  },
+  "2_47_D1_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Châu",
+    "Sơn",
+    "Châu",
+    "Toàn",
+    "Toàn",
+    "Huy",
+    "Toàn"
+   ],
+   "top": 0
+  },
+  "2_47_D1_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Sơn",
+    "Tuấn",
+    "Toàn",
+    "Châu",
+    "Châu",
+    "Toàn"
+   ],
+   "top": 0
+  },
+  "2_47_D3_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Toàn",
+    "Sơn",
+    "Toàn",
+    "Châu",
+    "Huy",
+    "Huy",
+    "Sơn"
+   ],
+   "top": 0
+  },
+  "2_47_D3_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Sơn",
+    "Châu",
+    "Châu",
+    "Tài",
+    "Huy",
+    "Huy",
+    "Sơn"
+   ],
+   "top": 1
+  },
+  "2_47_F2_0": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tài",
+    "Sơn",
+    "Tài",
+    "Tuấn",
+    "Toàn",
+    "Huy",
+    "Châu"
+   ],
+   "top": 0
+  },
+  "2_47_F2_1": {
+   "eligible": [
+    "Châu",
+    "Dương",
+    "Huy",
+    "Phúc",
+    "Sơn",
+    "Toàn",
+    "Tuấn",
+    "Tài"
+   ],
+   "pred": [
+    "Tuấn",
+    "Sơn",
+    "Tuấn",
+    "Tuấn",
+    "Toàn",
+    "Huy",
+    "Tài"
+   ],
+   "top": 1
+  },
+  "6_11": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tài"
+   ]
+  },
+  "6_29": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tài"
+   ]
+  },
+  "6_47": {
+   "eligible": [
+    "Phúc",
+    "Sơn",
+    "Tài"
+   ]
+  }
+ }
+}

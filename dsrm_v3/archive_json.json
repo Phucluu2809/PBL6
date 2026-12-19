@@ -1,0 +1,963 @@
+{
+ "f6e9926c611d9774cd2b5a68f90be257a3fa2cb1197436c8b69b061f703022e8": {
+  "files": [
+   "person_classifier_dec01_04/models/all44.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/all44.json"
+  ],
+  "people": 9,
+  "samples": 44,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "a8aef7c1c03b7c44df2ef598f94e5a8a7f8d1e66812f159e7ac6b4c4c68f67a6": {
+  "files": [
+   "person_classifier_dec01_04/models/frozen.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/frozen.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "05673b4cd9e50b4e3c3ec68bd7dc3c8fe6a705572fd8b5b6fd0378f271cf0667": {
+  "files": [
+   "person_classifier_dec01_04/models/M25_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M25_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "fc2fb47552c98fa00cb87e34dfd8e5ec4d48e5a4594addc14c0f91ec1319f87f": {
+  "files": [
+   "person_classifier_dec01_04/models/M26_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M26_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "f0975614828f558a43762a47fc5f986e9371e4f9fad50acfff9ff0802bf8fe43": {
+  "files": [
+   "person_classifier_dec01_04/models/M27_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M27_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "b78be8fd7beb6872d79f4016b0df764ff59ea319bc4edc31e0fd2c88addf4475": {
+  "files": [
+   "person_classifier_dec01_04/models/M28_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M28_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy"
+  ],
+  "top": 0
+ },
+ "8a88317773eb2e726a1c14fd2ca4df0370f0c74ae2c392e1793483098c5179b8": {
+  "files": [
+   "person_classifier_dec01_04/models/M29_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M29_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy"
+  ],
+  "top": 0
+ },
+ "69c8d7bd69064072ab7f38ca9e7de79a6bbc892ff5406721b2f183e5b9260ab6": {
+  "files": [
+   "person_classifier_dec01_04/models/M30_dev.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/M30_dev.json"
+  ],
+  "people": 9,
+  "samples": 34,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "79a6042c0b770a3cb36954e0334ee285406404f62eb3ea67ea90c83de5c8a611": {
+  "files": [
+   "person_classifier_dec01_04/models/round3_all44.json",
+   "person_classifier_dec01_04/RoboNose_9_nguoi_01-04_12/classifier/models/round3_all44.json"
+  ],
+  "people": 9,
+  "samples": 44,
+  "pred": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "top": 2
+ },
+ "7569b176f13ac9c2c6d674d482d68a53d1c6ecd474640f3ea39fe12f8b7be8d9": {
+  "files": [
+   "person_classifier_dec01_04/nov_dec/RoboNose_11_12_2026/classifier/models/M15E_dev.json"
+  ],
+  "people": 13,
+  "samples": 139,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "326161531c3548f038d80f78f9eb9d2824ba4bbf60e75a8ecc997198d0205ee1": {
+  "files": [
+   "person_classifier_dec01_04/nov_dec/RoboNose_11_12_2026/classifier/models/M15E_full.json"
+  ],
+  "people": 13,
+  "samples": 152,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "14c6929c3bbf67cea455355c76761b29ad07b118778c20c942971281aec6ff43": {
+  "files": [
+   "person_classifier_dec01_04/nov_dec/RoboNose_11_12_2026/classifier/models/M25_dev.json"
+  ],
+  "people": 13,
+  "samples": 139,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "d5278b90eddfa09e591eeae456a26b0828d1ba628a9a0a66b22ed68d90fa5776": {
+  "files": [
+   "person_classifier_dec01_04/nov_dec/RoboNose_11_12_2026/classifier/models/M25_full.json"
+  ],
+  "people": 13,
+  "samples": 152,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "410efed3cb7781cdd500de9358a5698323d2c451c80724463858862ec11bd9ea": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_nguoi/classifier/models/M15E_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "3aa2fc0d1317c6478aca041db81b15b219c76787ca63d80a6f9a248a66a93ad4": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_nguoi/classifier/models/M15E_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "9fb90e9728d1e033c963a38af35d191f0722d50932575621e5ff5af854661971": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_nguoi/classifier/models/M25_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "1cd5864eb1ced38e1bd5bca96c9fc75b7f8994ac371f592e005d6e39707403bf": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_nguoi/classifier/models/M25_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "4913dc45b7564e80a009f123638a74d00dad6a359ebb0c5a09c119b3b4a01281": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_OpenSet/classifier/models/M15E_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "fb983f619d908d871da98eb2aa93e8ed195c93fe5a2db87e6f0be9f9dfe15188": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_OpenSet/classifier/models/M15E_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "fd4aa41ab420eceb607cbac633e325f81244af45a89e850c24ee706ed0984066": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_OpenSet/classifier/models/M25_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "337ac5dccfbd4047e0b0ad71fc5b1e84c9bbe3db0365be4ae665b94a46c1f7cd": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_10_OpenSet/classifier/models/M25_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam",
+   "Lam"
+  ],
+  "top": 0
+ },
+ "d56f322a9d21d69df38bbc6a180f82d587f7963fc201ec528837c04de1709b4a": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/D30_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 1
+ },
+ "6a550a54e4a73df465d52c72833c2a0f736d256298d7d9870df365eae9909ead": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/D30_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 1
+ },
+ "47da93c058122d5d6238e51adef5e8a939bed0d0c4b8c0d8acbe015f758518ab": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/D60_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "fe7fc2d17b516cc6cb4f20dc179f45a62ca8a84acf36400d04f1d2b6fdf8415a": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/D60_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "37ab216aa19d101fa971d40b86afb02c581b8b5a1804f1be4b8ed9b3094f3c87": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/FUSE_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Toàn",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "4b83042b59678ef99ed901f93fbf4242fb39c08f1c87294a1286bd1fad2d5da2": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/FUSE_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Toàn",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "a191be69263669546c2266e4e25fb943dba37a6c4bb0a4038b9819011e4014cd": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_D30_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "be4c67cdd2b876f4d279a8f37a9a26f473d68aa9deffd95b6fdedbc534de080b": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_D30_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "fa4deb5d467011d8788f727f475e68503af1cde25004940adc5f12593b4b7cca": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_FUSE_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "top": 0
+ },
+ "2a8b38747b39445064ae4a594407f39fdfe9bb6023408ff43054961ed7d8e1e8": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_FUSE_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Tuấn",
+   "Toàn"
+  ],
+  "top": 0
+ },
+ "eb9af89d65e989c008d468595602f8dcb19951cf019b565cd897daabc4e54958": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_L3F36_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "81aacf982ffbc1e55b0364e022798285b6e1c784e504ca359fd1560e3d16ecaa": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_L3F36_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "a7c7e526174d94a230b3a172ddacdfbfe68a8419890c6f9b9490a99a2d93ee90": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_LOG_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 1
+ },
+ "7c5a756ce0d4c21ee2f06a3b49c447d1910c9784e351c14b82523efd3173d257": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_LOG_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "145e3052eb7a5030b67389fdca2f4a311900df89e6f3e942683e949581a898f2": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_PSTD_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Huy",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "14de094d2a8b9ce16c30394d9254b058e7e9ceab2aa51af5fee9279c01d8897b": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/K_PSTD_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tan",
+   "Châu",
+   "Tuấn",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "c4b7afad94291841d488f1d520a28d17534fc272cdfb7e701fd90fb81376f222": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/L3F36_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "2779b1ec46e3550d0a597d1c87461435ea7d8f498f93c38400c11c1678b0c003": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/L3F36_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tuấn",
+   "Dương",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "a0214273689e1cc81f7b8bbb744684c7f4bfa06286b7348a64a9595b61aee420": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/LOG_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Dương",
+   "Châu",
+   "Tài",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "244790c6178eae07c5bf810eeabe2400e3899179abd0534e09aa162dfddf9011": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/LOG_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Dương",
+   "Châu",
+   "Tài",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "9bfc5800b104014ec0c492b2a333879e020c4842de7805d04ed690b8ad575f26": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/MSTD_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Châu",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 1
+ },
+ "e2d4127e4a12b100312945fab4ea6cfb48f1dc05acb56ec06b6df15678a24b8c": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/MSTD_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Châu",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Sơn"
+  ],
+  "top": 0
+ },
+ "0102eb50cdf2725abb4252d1c59c887f2440206aa47257134f99fa47555f2c39": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/PMAD_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Tan",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "f96d0085599c80f79ad857c3e506df8190d7c36a552a4bdd7719afd029e07f61": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/PMAD_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tan",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "0965e281d9a5ee443b7a92a17257e03567806ce9b2e0a3840e5dafa224d753a8": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/PSTD_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "207fd77803f9221f8d7a1cebe6a9103774bbcf009214531cba3a89d9914d50b6": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/PSTD_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Tan"
+  ],
+  "top": 0
+ },
+ "f6b73dd2881cfe7b8ae443f40db568c95aac9c2899420bcf559e076526f95559": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/ROB_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Huy"
+  ],
+  "top": 1
+ },
+ "f4a6240b0a363280bef3f54a0ff60c0d63a0ccf80108c7c0cf307e81b75a47da": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/ROB_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Huy"
+  ],
+  "top": 1
+ },
+ "a272a8be95a3346880170cdbd142d5af80a0557686c38d88d5a0502af65dc4fb": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/V1M_dev.json"
+  ],
+  "people": 10,
+  "samples": 135,
+  "pred": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Huy",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "557d1a45c31fcfe573f6a8edd097b3e5475041a16bcb3f0d2f1af801579be3fb": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Delta/classifier/models/V1M_full.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tuấn"
+  ],
+  "top": 1
+ },
+ "750f3341af72bba4a2453f542e08623fb54f051800281bc24d4996735f6b7753": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Multi/classifier/models/Fisher.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tài",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "2dfb02835bb1c58e459bd043dac7e7a46cb7e09d5358adf2cd483c3008db0e85": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Multi/classifier/models/Forest.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "a910e4e15faa148ed30a350e9c50a8b5e4e08f1710f888e8a237787aa500acca": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Multi/classifier/models/MKL.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Dương",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "top": 2
+ },
+ "b899ccf508fe959f9e49ec004f8ef2fefba350d66b7884cfe80006465ec04d30": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Multi/classifier/models/Pair.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Sơn",
+   "Sơn",
+   "Lam",
+   "Tan",
+   "Tan",
+   "Tuấn"
+  ],
+  "top": 0
+ },
+ "322147dbef4ca010ad632f218babb32b4d7159bf3539abeaf97202df7dcf5da4": {
+  "files": [
+   "person_classifier_dec01_04/ten_people/RoboNose_Multi/classifier/models/TCN.json"
+  ],
+  "people": 10,
+  "samples": 146,
+  "pred": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Toàn",
+   "Tuấn",
+   "Tuấn"
+  ],
+  "top": 1
+ }
+}

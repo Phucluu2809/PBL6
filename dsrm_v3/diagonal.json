@@ -1,0 +1,226 @@
+{
+ "mix": {
+  "median60/Euclid": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Siamese": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Tài",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Triplet": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "pre30/Euclid": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "pre30/Siamese": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Tan",
+   "Tan",
+   "Tài"
+  ],
+  "pre30/Triplet": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tan",
+   "Tan"
+  ]
+ },
+ "dec": {
+  "median60/Euclid": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Siamese": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Tài",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Triplet": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "pre30/Euclid": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "pre30/Siamese": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Huy"
+  ],
+  "pre30/Triplet": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn"
+  ]
+ },
+ "matched": {
+  "median60/Euclid": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Siamese": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Tài",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "median60/Triplet": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "pre30/Euclid": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "pre30/Siamese": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "pre30/Triplet": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ]
+ },
+ "demo": {
+  "median60/Euclid": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "median60/Siamese": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "median60/Triplet": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "pre30/Euclid": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "pre30/Siamese": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "pre30/Triplet": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ]
+ }
+}

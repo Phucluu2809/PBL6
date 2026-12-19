@@ -1,0 +1,4268 @@
+{
+  "lock": "d0d50571c3dc708f89ec17b16ab19d5c8e8785193983384a408a19e53af0b161",
+  "cases": [
+    {
+      "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+      "sha256": "286afc063628917d3b80a925ac38ff47d0ecdb48260c7c5720215b5811ba506c",
+      "person": "Cúc",
+      "group": "outside",
+      "time": "2026-11-17T19:52:01.033472+07:00"
+    },
+    {
+      "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+      "sha256": "17b6323ed6f4f0ed52b1f022bfcbbb41bad2534f8acf77ab6d7a21a315ddda23",
+      "person": "Quốc",
+      "group": "outside",
+      "time": "2026-11-25T16:33:57.941473+07:00"
+    },
+    {
+      "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+      "sha256": "1f1b0a18c63131a5f9cff519abd0b72875ab1c1a8144e9737dd163329a5e2f7e",
+      "person": "Cúc",
+      "group": "outside",
+      "time": "2026-11-30T16:37:48.740727+07:00"
+    },
+    {
+      "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+      "sha256": "4804a52feab8bdaab607e3e9c0549c5c51321a800acf7cefec25443346bb420a",
+      "person": "Anh",
+      "group": "outside",
+      "time": "2026-12-02T09:39:56.031433+07:00"
+    },
+    {
+      "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+      "sha256": "b5861494f3661f84e2f1e01704658495ffceee4fae3294e552b52de8be86b91c",
+      "person": "Anh",
+      "group": "outside",
+      "time": "2026-12-02T09:49:14.506433+07:00"
+    },
+    {
+      "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+      "sha256": "2f2671d6ef369bb8416b62eb06a238d1a6c9e53bacbeb49202e19b94c5b0374e",
+      "person": "Anh",
+      "group": "outside",
+      "time": "2026-12-02T10:05:29.569433+07:00"
+    },
+    {
+      "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+      "sha256": "7449b5d722ade0bbedddb0d005ac7152cc6e2e1c47b2a739f9f7704cf4283e64",
+      "person": "Dương",
+      "group": "known",
+      "time": "2026-12-18T16:04:11.780964+07:00"
+    },
+    {
+      "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+      "sha256": "46a7e6ee185c151aeb6263a41e76a10131546abec1281cf3074595a1566c0baa",
+      "person": "Phúc",
+      "group": "known",
+      "time": "2026-12-18T16:12:34.211964+07:00"
+    },
+    {
+      "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+      "sha256": "eccf62199228cb37d96a8946c9572212bb21b3de507458bf4a24edd2211b2096",
+      "person": "Phúc",
+      "group": "known",
+      "time": "2026-12-18T16:21:17.105964+07:00"
+    },
+    {
+      "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+      "sha256": "e8ce48a1e6416f77b64ccdae36eafa946df884c1ba582260d14b20f177e8e0ae",
+      "person": "Tài",
+      "group": "known",
+      "time": "2026-12-18T16:28:42.762964+07:00"
+    },
+    {
+      "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+      "sha256": "d43bb896cf16fab96bf42457d97bb8c53238eda34e9b3ac68f79eb933455a437",
+      "person": "Dương",
+      "group": "known",
+      "time": "2026-12-18T16:37:10.458964+07:00"
+    },
+    {
+      "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+      "sha256": "2827d9a38c6a07e9485e6c0a462ba4ea6b63026f0484f7251aba5723a1be0926",
+      "person": "Phúc",
+      "group": "known",
+      "time": "2026-12-18T16:47:46.285964+07:00"
+    },
+    {
+      "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+      "sha256": "451ca2016dc933e39a488e580bd87c06275467134b25a17aad256bf76b2c8adb",
+      "person": "Tài",
+      "group": "known",
+      "time": "2026-12-18T16:54:06.921964+07:00"
+    }
+  ],
+  "results": {
+    "D1_KRR": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 2,
+      "rejected": 5,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 0.145394452697492,
+          "second": 0.034531948120821505,
+          "other": 0.145394452697492,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.3214088291255859,
+          "second": 0.19490914588381525,
+          "other": 0.3214088291255859,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 0.2945378050393135,
+          "second": 0.18335474527943257,
+          "other": 0.2945378050393135,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.5578314812703429,
+          "second": 0.19446096042975844,
+          "other": 0.5578314812703429,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Toàn",
+          "best": 0.2743270555705819,
+          "second": 0.2519467553417911,
+          "other": 0.2743270555705819,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.3936437527596084,
+          "second": 0.2085091637297729,
+          "other": 0.3936437527596084,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.6160983691663082,
+          "second": 0.3550594757489117,
+          "other": 0.6160983691663082,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.8065440246584119,
+          "second": 0.23737193687850164,
+          "other": 0.8065440246584119,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.41288863441378254,
+          "second": 0.21632345742846945,
+          "other": 0.41288863441378254,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.4843011148579368,
+          "second": 0.20453988293777398,
+          "other": 0.20453988293777398,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.3428099801742057,
+          "second": 0.22591737430119208,
+          "other": 0.3428099801742057,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.3042089473669307,
+          "second": 0.16925004874842392,
+          "other": 0.3042089473669307,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Toàn",
+          "best": 0.38032505811093087,
+          "second": 0.3544424461390654,
+          "other": 0.38032505811093087,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_LRstrong": {
+      "top": 2,
+      "correct": 2,
+      "wrong": 0,
+      "rejected": 5,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.6682652276193842,
+          "second": 0.5217020219183289,
+          "other": 0.6682652276193842,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.8211996027442061,
+          "second": 0.6582585956135889,
+          "other": 0.8211996027442061,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 1.4760517454652602,
+          "second": 1.394460065542848,
+          "other": 1.4760517454652602,
+          "seen": false,
+          "call": "Phúc"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.163168652341131,
+          "second": 0.9664745999500471,
+          "other": 1.163168652341131,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.8262231601493154,
+          "second": 0.5994122888853977,
+          "other": 0.8262231601493154,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9651782361598292,
+          "second": 0.7526379204702889,
+          "other": 0.9651782361598292,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.0336927774595288,
+          "second": 0.8815127917430491,
+          "other": 1.0336927774595288,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.6138759262463555,
+          "second": 0.17448436755145086,
+          "other": 0.6138759262463555,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.8153708580752562,
+          "second": 0.6634816734534006,
+          "other": 0.8153708580752562,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.5211729275798764,
+          "second": 0.9838191980732259,
+          "other": 0.9838191980732259,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.3012670847469312,
+          "second": 0.9073242577623439,
+          "other": 1.3012670847469312,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.156959691815268,
+          "second": 0.6936678962951809,
+          "other": 1.156959691815268,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.3733003697696626,
+          "second": 0.8288271072676223,
+          "other": 0.8288271072676223,
+          "seen": true,
+          "call": "Tài"
+        }
+      ]
+    },
+    "D1_LRall": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 0,
+      "rejected": 6,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Toàn",
+          "best": 0.42020171591241157,
+          "second": 0.4192352378412469,
+          "other": 0.42020171591241157,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Dương",
+          "best": 0.9836019128857422,
+          "second": 0.7972718633328307,
+          "other": 0.9836019128857422,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Toàn",
+          "best": 1.6726835195731713,
+          "second": 1.588858081661103,
+          "other": 1.6726835195731713,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.2743539304675378,
+          "second": 0.9435746081963726,
+          "other": 1.2743539304675378,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.0305887643381715,
+          "second": 0.7590073108791273,
+          "other": 1.0305887643381715,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.1617312740136692,
+          "second": 0.7792424575658607,
+          "other": 1.1617312740136692,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.5695872586826762,
+          "second": 0.7538762256986412,
+          "other": 1.5695872586826762,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7433082973929194,
+          "second": 0.14853560982551584,
+          "other": 0.7433082973929194,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9101142961114103,
+          "second": 0.6702397408028302,
+          "other": 0.9101142961114103,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.9661397290661675,
+          "second": 1.2808180725543636,
+          "other": 1.2808180725543636,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.6451416472024345,
+          "second": 1.3904693742016618,
+          "other": 1.6451416472024345,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.513611629158469,
+          "second": 1.0853890777659203,
+          "other": 1.513611629158469,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.5471210045088042,
+          "second": 1.0184294422005453,
+          "other": 1.0184294422005453,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LRstrong": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 2,
+      "rejected": 5,
+      "outside": 4,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.3899125699354464,
+          "second": 0.9124005433740557,
+          "other": 1.3899125699354464,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.7715876855951294,
+          "second": 0.6226178389515317,
+          "other": 0.7715876855951294,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.2562461242051293,
+          "second": 1.0088922909796136,
+          "other": 1.2562461242051293,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9859621552193902,
+          "second": 0.3811005681161319,
+          "other": 0.9859621552193902,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.8474038337133637,
+          "second": 0.2569127063078719,
+          "other": 0.8474038337133637,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.059227450406671,
+          "second": 0.34949750174520944,
+          "other": 1.059227450406671,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.8178760417985457,
+          "second": 0.609895540317855,
+          "other": 0.8178760417985457,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7519621495250276,
+          "second": 0.5900691607403817,
+          "other": 0.7519621495250276,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.8920130555006321,
+          "second": 0.3599047583982171,
+          "other": 0.8920130555006321,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.0883163637352373,
+          "second": 0.5223249499500748,
+          "other": 0.5223249499500748,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.3535021380102692,
+          "second": 0.8975642128698441,
+          "other": 1.3535021380102692,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.2454653492028072,
+          "second": 0.5152558617509744,
+          "other": 1.2454653492028072,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.9322867166270464,
+          "second": 0.524489407698529,
+          "other": 0.524489407698529,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_DTW": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.10244804894855335,
+          "second": -0.1417070609133234,
+          "other": -0.10244804894855335,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": -0.0164012686065604,
+          "second": -0.017819348284825065,
+          "other": -0.0164012686065604,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tan",
+          "best": -0.06346561568189142,
+          "second": -0.06840627079230917,
+          "other": -0.06346561568189142,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -0.036924631663674136,
+          "second": -0.03937226022782366,
+          "other": -0.036924631663674136,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -0.023716839773702394,
+          "second": -0.023944677900409637,
+          "other": -0.023716839773702394,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -0.01488471451217958,
+          "second": -0.01677061483360252,
+          "other": -0.01488471451217958,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.025508580108487583,
+          "second": -0.0366745529675301,
+          "other": -0.025508580108487583,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.0390379651876148,
+          "second": -0.055347664824238856,
+          "other": -0.0390379651876148,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.021067769371763148,
+          "second": -0.02554605479688713,
+          "other": -0.021067769371763148,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Lam",
+          "best": -0.026104109203869408,
+          "second": -0.03017129580122927,
+          "other": -0.026104109203869408,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.021966695948326356,
+          "second": -0.028971979526676822,
+          "other": -0.021966695948326356,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.0151454427812562,
+          "second": -0.017190775815878693,
+          "other": -0.0151454427812562,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.026798488039268837,
+          "second": -0.0313726652656512,
+          "other": -0.0313726652656512,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_RMS": {
+      "top": 0,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.1322767199366212,
+          "second": -0.1414807884346859,
+          "other": -0.1322767199366212,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Châu",
+          "best": -0.020616632558390826,
+          "second": -0.021289974983034848,
+          "other": -0.020616632558390826,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": -0.05653377290158585,
+          "second": -0.06369332617266348,
+          "other": -0.05653377290158585,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -0.02561989812648071,
+          "second": -0.027301616618408367,
+          "other": -0.02561989812648071,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -0.027784920618970883,
+          "second": -0.0289251416846174,
+          "other": -0.027784920618970883,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Dương",
+          "best": -0.03407102762821267,
+          "second": -0.0359521136673756,
+          "other": -0.03407102762821267,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.02565494381534068,
+          "second": -0.03098679059512795,
+          "other": -0.02565494381534068,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.035720872058609215,
+          "second": -0.04197229398309934,
+          "other": -0.035720872058609215,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Toàn",
+          "best": -0.024780810156018965,
+          "second": -0.025110015144763045,
+          "other": -0.024780810156018965,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Lam",
+          "best": -0.03443783483051228,
+          "second": -0.03842627658043381,
+          "other": -0.03443783483051228,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": -0.03343618564314486,
+          "second": -0.03442379520777431,
+          "other": -0.03343618564314486,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.023662085807093298,
+          "second": -0.023871539894485996,
+          "other": -0.023662085807093298,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tan",
+          "best": -0.036860370845740245,
+          "second": -0.04076132122955317,
+          "other": -0.036860370845740245,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_RMS": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.11269200817939869,
+          "second": -0.14977880169078886,
+          "other": -0.11269200817939869,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": -0.021614104613204534,
+          "second": -0.021955033190209746,
+          "other": -0.021614104613204534,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tan",
+          "best": -0.07114247928314231,
+          "second": -0.07685994252231465,
+          "other": -0.07114247928314231,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -0.039370239155958685,
+          "second": -0.042463552900799215,
+          "other": -0.039370239155958685,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -0.02752315339619829,
+          "second": -0.028800984597648783,
+          "other": -0.02752315339619829,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -0.019773147707780176,
+          "second": -0.020599171493808553,
+          "other": -0.019773147707780176,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.03184176130401459,
+          "second": -0.043332116557009005,
+          "other": -0.03184176130401459,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.04445940767589833,
+          "second": -0.058589058954759285,
+          "other": -0.04445940767589833,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.02695280862842469,
+          "second": -0.031793559834916045,
+          "other": -0.02695280862842469,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Lam",
+          "best": -0.03758702977435194,
+          "second": -0.040650404510347224,
+          "other": -0.03758702977435194,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.033205699561041246,
+          "second": -0.0343466460018157,
+          "other": -0.033205699561041246,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.022527339924942984,
+          "second": -0.023276168528433228,
+          "other": -0.022527339924942984,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.03196003862610692,
+          "second": -0.03693351378754606,
+          "other": -0.03693351378754606,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_LRstrong": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 0,
+      "rejected": 6,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.8979743211928228,
+          "second": 0.7796437436239189,
+          "other": 0.8979743211928228,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.6144823083305052,
+          "second": 0.5897801030747871,
+          "other": 0.6144823083305052,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 1.0862807326945052,
+          "second": 0.9189735053339836,
+          "other": 1.0862807326945052,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.1227381081176242,
+          "second": 0.8353697003241146,
+          "other": 1.1227381081176242,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.8616236273950372,
+          "second": 0.5727943448878239,
+          "other": 0.8616236273950372,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.7832575288169576,
+          "second": 0.5052810910695913,
+          "other": 0.7832575288169576,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.9589706955072563,
+          "second": 0.703335567081199,
+          "other": 0.9589706955072563,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.19248703134480485,
+          "second": -0.05237987133396623,
+          "other": 0.19248703134480485,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7391892873693062,
+          "second": 0.3389460163975231,
+          "other": 0.7391892873693062,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.3913636081309444,
+          "second": 0.8688058462464233,
+          "other": 0.8688058462464233,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.2790493628631383,
+          "second": 0.8643450293564866,
+          "other": 1.2790493628631383,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.0953964179355793,
+          "second": 0.6601208893406336,
+          "other": 1.0953964179355793,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.3787361140110086,
+          "second": 0.7680988744578343,
+          "other": 0.7680988744578343,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LRall": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 1,
+      "rejected": 6,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.6891800870773301,
+          "second": 1.3930099443966064,
+          "other": 1.6891800870773301,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 1.0272542048173101,
+          "second": 0.7518419685260316,
+          "other": 1.0272542048173101,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.1199585768463074,
+          "second": 1.0729619734778146,
+          "other": 1.1199585768463074,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.009733668913692,
+          "second": 0.37938208538724283,
+          "other": 1.009733668913692,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.890045279176554,
+          "second": 0.281722821681914,
+          "other": 0.890045279176554,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.1720239290933825,
+          "second": 0.31198889699562915,
+          "other": 1.1720239290933825,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.8507231706433318,
+          "second": 0.8039850660730288,
+          "other": 0.8507231706433318,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": 1.06752861599909,
+          "second": 0.8285961316140634,
+          "other": 1.06752861599909,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9338432708113429,
+          "second": 0.4091522431205563,
+          "other": 0.9338432708113429,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.2449753073476524,
+          "second": 0.676280511966167,
+          "other": 0.676280511966167,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.5963852054237062,
+          "second": 1.308120749858203,
+          "other": 1.5963852054237062,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.4870964444208503,
+          "second": 0.6583349696850646,
+          "other": 1.4870964444208503,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.0933992181538685,
+          "second": 0.7685679447420262,
+          "other": 0.7685679447420262,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_LRshape": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 2,
+      "rejected": 4,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.14020270257684309,
+          "second": -0.1588167237049214,
+          "other": 0.14020270257684309,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.5804999955441569,
+          "second": 0.3834975534951981,
+          "other": 0.5804999955441569,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.1055772298717783,
+          "second": 0.8797150139572374,
+          "other": 1.1055772298717783,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.7442128281498749,
+          "second": 0.5577960953621303,
+          "other": 0.7442128281498749,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6605630446328544,
+          "second": 0.448990939959408,
+          "other": 0.6605630446328544,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6724261886234512,
+          "second": 0.5855774202238144,
+          "other": 0.6724261886234512,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.997817415230497,
+          "second": 0.9136311911116319,
+          "other": 0.997817415230497,
+          "seen": true,
+          "call": "Phúc"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.727499032507572,
+          "second": 0.666075703713328,
+          "other": 0.727499032507572,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7618810284519724,
+          "second": 0.6786044087004137,
+          "other": 0.7618810284519724,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.8467736240320027,
+          "second": 0.7049453789676369,
+          "other": 0.7049453789676369,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.9819495176389685,
+          "second": 0.6485249287132331,
+          "other": 0.9819495176389685,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9073620442605983,
+          "second": 0.6845357760136236,
+          "other": 0.9073620442605983,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.9869034012973328,
+          "second": 0.5477774445440495,
+          "other": 0.5477774445440495,
+          "seen": true,
+          "call": "Tài"
+        }
+      ]
+    },
+    "D1_LRwin": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 0,
+      "rejected": 6,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tuấn",
+          "best": 0.6389237427108161,
+          "second": 0.5872785623905091,
+          "other": 0.6389237427108161,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tuấn",
+          "best": 0.673540393071326,
+          "second": 0.6411755518629856,
+          "other": 0.673540393071326,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.8314955722475889,
+          "second": 0.7538112534915835,
+          "other": 0.8314955722475889,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9939592166719905,
+          "second": 0.8620382718369853,
+          "other": 0.9939592166719905,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.0498950852682873,
+          "second": 0.6977032883904731,
+          "other": 1.0498950852682873,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9203159455668265,
+          "second": 0.7850145764830773,
+          "other": 0.9203159455668265,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.9599221282446487,
+          "second": 0.6522627115954164,
+          "other": 0.9599221282446487,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.8362588934093195,
+          "second": 0.1669745600213362,
+          "other": 0.8362588934093195,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.5903763612476044,
+          "second": 0.47329414820660864,
+          "other": 0.5903763612476044,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.5908217879081885,
+          "second": 1.0647093720930612,
+          "other": 1.0647093720930612,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tuấn",
+          "best": 1.0651134327561653,
+          "second": 0.971204852560606,
+          "other": 1.0651134327561653,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9426309591898051,
+          "second": 0.7349457375042782,
+          "other": 0.9426309591898051,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.0844914951029734,
+          "second": 0.8254896616586219,
+          "other": 0.8254896616586219,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LRshape": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 2,
+      "rejected": 4,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.14020270257684442,
+          "second": -0.1588167237049209,
+          "other": 0.14020270257684442,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.5804999955441569,
+          "second": 0.383497553495198,
+          "other": 0.5804999955441569,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.1055772298717783,
+          "second": 0.8797150139572366,
+          "other": 1.1055772298717783,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.7442128281498753,
+          "second": 0.5577960953621299,
+          "other": 0.7442128281498753,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6605630446328548,
+          "second": 0.4489909399594072,
+          "other": 0.6605630446328548,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6724261886234516,
+          "second": 0.585577420223814,
+          "other": 0.6724261886234516,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.9978174152304967,
+          "second": 0.9136311911116322,
+          "other": 0.9978174152304967,
+          "seen": true,
+          "call": "Phúc"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7274990325075721,
+          "second": 0.6660757037133275,
+          "other": 0.7274990325075721,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7618810284519727,
+          "second": 0.6786044087004132,
+          "other": 0.7618810284519727,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.846773624032003,
+          "second": 0.7049453789676362,
+          "other": 0.7049453789676362,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.9819495176389688,
+          "second": 0.648524928713233,
+          "other": 0.9819495176389688,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9073620442605985,
+          "second": 0.684535776013623,
+          "other": 0.9073620442605985,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.9869034012973329,
+          "second": 0.5477774445440493,
+          "other": 0.5477774445440493,
+          "seen": true,
+          "call": "Tài"
+        }
+      ]
+    },
+    "F2_LRshape": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 2,
+      "rejected": 4,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.14020270257684384,
+          "second": -0.15881672370492092,
+          "other": 0.14020270257684384,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.5804999955441571,
+          "second": 0.3834975534951979,
+          "other": 0.5804999955441571,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.1055772298717785,
+          "second": 0.8797150139572366,
+          "other": 1.1055772298717785,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.7442128281498752,
+          "second": 0.55779609536213,
+          "other": 0.7442128281498752,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6605630446328549,
+          "second": 0.44899093995940753,
+          "other": 0.6605630446328549,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.6724261886234517,
+          "second": 0.5855774202238141,
+          "other": 0.6724261886234517,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.9978174152304967,
+          "second": 0.9136311911116324,
+          "other": 0.9978174152304967,
+          "seen": true,
+          "call": "Phúc"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7274990325075724,
+          "second": 0.6660757037133277,
+          "other": 0.7274990325075724,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7618810284519729,
+          "second": 0.6786044087004133,
+          "other": 0.7618810284519729,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.846773624032003,
+          "second": 0.7049453789676363,
+          "other": 0.7049453789676363,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.981949517638969,
+          "second": 0.648524928713233,
+          "other": 0.981949517638969,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9073620442605989,
+          "second": 0.6845357760136231,
+          "other": 0.9073620442605989,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.9869034012973327,
+          "second": 0.5477774445440495,
+          "other": 0.5477774445440495,
+          "seen": true,
+          "call": "Tài"
+        }
+      ]
+    },
+    "F2_KRR": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 2,
+      "rejected": 5,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 0.026274301383847544,
+          "second": 0.0027922439454287438,
+          "other": 0.026274301383847544,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.4082992526390221,
+          "second": 0.15507045262636332,
+          "other": 0.4082992526390221,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.1426384993845268,
+          "second": 0.12791790537271788,
+          "other": 0.1426384993845268,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.32702976930755767,
+          "second": 0.2380685246463142,
+          "other": 0.32702976930755767,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.2230335120399296,
+          "second": 0.1991490253374562,
+          "other": 0.2230335120399296,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.23529795560022748,
+          "second": 0.19370038378301757,
+          "other": 0.23529795560022748,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.5190090743712465,
+          "second": 0.16197578996065432,
+          "other": 0.5190090743712465,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.6868607158499671,
+          "second": 0.11480181722654968,
+          "other": 0.6868607158499671,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.3622596750087883,
+          "second": 0.20558379488059747,
+          "other": 0.3622596750087883,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.4072726098554753,
+          "second": 0.2610951524009442,
+          "other": 0.2610951524009442,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.37745334024783617,
+          "second": 0.254649045813022,
+          "other": 0.37745334024783617,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.39505393404088807,
+          "second": 0.21048096135032882,
+          "other": 0.39505393404088807,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.38925482162702485,
+          "second": 0.2614068153721904,
+          "other": 0.2614068153721904,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LRwin": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 1,
+      "rejected": 6,
+      "outside": 5,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.5952050475708568,
+          "second": 1.066227578034908,
+          "other": 1.5952050475708568,
+          "seen": false,
+          "call": "Tài"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.787089157286445,
+          "second": 0.5530228761439538,
+          "other": 0.787089157286445,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.7972651026580083,
+          "second": 0.7394534893251757,
+          "other": 0.7972651026580083,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9994428546030524,
+          "second": 0.35525958620556125,
+          "other": 0.9994428546030524,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9234319165010744,
+          "second": 0.2427019083965353,
+          "other": 0.9234319165010744,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.1526705893761318,
+          "second": 0.48561611217477824,
+          "other": 1.1526705893761318,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.9059846330901887,
+          "second": 0.6551036602853931,
+          "other": 0.9059846330901887,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.0205166563416441,
+          "second": 0.8297672727022661,
+          "other": 1.0205166563416441,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.9393563219916569,
+          "second": 0.42188662269628946,
+          "other": 0.9393563219916569,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.1831878713088106,
+          "second": 0.479303516080723,
+          "other": 0.479303516080723,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.2485853297026954,
+          "second": 0.888307981228521,
+          "other": 1.2485853297026954,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.299853443848744,
+          "second": 0.5495096060611887,
+          "other": 1.299853443848744,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.7474611544287076,
+          "second": 0.3991291256821176,
+          "other": 0.3991291256821176,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_RMS": {
+      "top": 3,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.10713442904151695,
+          "second": -0.16411838015178007,
+          "other": -0.10713442904151695,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Dương",
+          "best": -0.021192797444191083,
+          "second": -0.02119453607348605,
+          "other": -0.021192797444191083,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tan",
+          "best": -0.08427060169150682,
+          "second": -0.08580567176797367,
+          "other": -0.08427060169150682,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -0.044828253619634766,
+          "second": -0.06370261888467611,
+          "other": -0.044828253619634766,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Toàn",
+          "best": -0.024186633799963494,
+          "second": -0.02847998943992377,
+          "other": -0.024186633799963494,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -0.031227708105289565,
+          "second": -0.033455279723952236,
+          "other": -0.031227708105289565,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Dương",
+          "best": -0.042353287080521954,
+          "second": -0.04465239430036177,
+          "other": -0.04465239430036177,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Châu",
+          "best": -0.047436549005812026,
+          "second": -0.04744367621421758,
+          "other": -0.047436549005812026,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.02517289649821781,
+          "second": -0.02866872028812457,
+          "other": -0.02517289649821781,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.04141704874791063,
+          "second": -0.04247642384982225,
+          "other": -0.04247642384982225,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.038157014005156774,
+          "second": -0.03901225862359202,
+          "other": -0.038157014005156774,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.023749426799399415,
+          "second": -0.02646468380793452,
+          "other": -0.023749426799399415,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.033691480054728405,
+          "second": -0.04064019634950766,
+          "other": -0.04064019634950766,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_DTW": {
+      "top": 0,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.1228806305267548,
+          "second": -0.13906246151259455,
+          "other": -0.1228806305267548,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Châu",
+          "best": -0.014908783957792248,
+          "second": -0.01606032215649434,
+          "other": -0.014908783957792248,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": -0.05248465753499278,
+          "second": -0.05669160953088646,
+          "other": -0.05248465753499278,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -0.020516794634948345,
+          "second": -0.022716950088308468,
+          "other": -0.020516794634948345,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tuấn",
+          "best": -0.023586461648897737,
+          "second": -0.024373522134923536,
+          "other": -0.023586461648897737,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Dương",
+          "best": -0.029155590079829846,
+          "second": -0.03270754491341809,
+          "other": -0.029155590079829846,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.017866406045740923,
+          "second": -0.02396477479517223,
+          "other": -0.017866406045740923,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.030631537297542585,
+          "second": -0.03628237787565774,
+          "other": -0.030631537297542585,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tan",
+          "best": -0.014108098202139973,
+          "second": -0.017299535808302728,
+          "other": -0.014108098202139973,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Lam",
+          "best": -0.022774088339414973,
+          "second": -0.023787568046018365,
+          "other": -0.022774088339414973,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.025626600619166134,
+          "second": -0.027502662894253155,
+          "other": -0.025626600619166134,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.016892619436016103,
+          "second": -0.019273873430707775,
+          "other": -0.016892619436016103,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tan",
+          "best": -0.03276934850055886,
+          "second": -0.03524863520316366,
+          "other": -0.03276934850055886,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_LRwarp": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Toàn",
+          "best": 0.18229697257312935,
+          "second": 0.17065933318010534,
+          "other": 0.18229697257312935,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.543182640970222,
+          "second": 0.39389231218970633,
+          "other": 0.543182640970222,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.25501818122552844,
+          "second": 0.21794630361966436,
+          "other": 0.25501818122552844,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.5469102820425803,
+          "second": 0.44280855288829635,
+          "other": 0.5469102820425803,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.4744832244994831,
+          "second": 0.44979847941805695,
+          "other": 0.4744832244994831,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tuấn",
+          "best": 0.5021869068673143,
+          "second": 0.49328862008282603,
+          "other": 0.5021869068673143,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Sơn",
+          "best": 0.33758137876773686,
+          "second": 0.31024344406381577,
+          "other": 0.33758137876773686,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.23705932020158507,
+          "second": 0.15711563550127625,
+          "other": 0.23705932020158507,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.37175785261722305,
+          "second": 0.3567201222695464,
+          "other": 0.37175785261722305,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.5384078908803221,
+          "second": 0.34033232113804424,
+          "other": 0.34033232113804424,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.29342543741303206,
+          "second": 0.2826235598506579,
+          "other": 0.29342543741303206,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Sơn",
+          "best": 0.32883628021563027,
+          "second": 0.31669562975608523,
+          "other": 0.32883628021563027,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.5636872908748912,
+          "second": 0.40320223229065166,
+          "other": 0.40320223229065166,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_LR6": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Toàn",
+          "best": 0.17200139746163176,
+          "second": 0.1699862709100217,
+          "other": 0.17200139746163176,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.5363489277976421,
+          "second": 0.39847187831608905,
+          "other": 0.5363489277976421,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.24316156821948326,
+          "second": 0.20904756266936475,
+          "other": 0.24316156821948326,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.5378076544115011,
+          "second": 0.43808072472049847,
+          "other": 0.5378076544115011,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.45860295315472793,
+          "second": 0.451964487665613,
+          "other": 0.45860295315472793,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tuấn",
+          "best": 0.5076533949227888,
+          "second": 0.4893626355319211,
+          "other": 0.5076533949227888,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Sơn",
+          "best": 0.3370544134298081,
+          "second": 0.3278854435354513,
+          "other": 0.3370544134298081,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.23782758778080587,
+          "second": 0.17307123601026067,
+          "other": 0.23782758778080587,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.36907600744754093,
+          "second": 0.3462291912097581,
+          "other": 0.36907600744754093,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.5189529707107204,
+          "second": 0.3162882177650004,
+          "other": 0.3162882177650004,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.2777242066564172,
+          "second": 0.2764238150430493,
+          "other": 0.2777242066564172,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.3231226417251944,
+          "second": 0.31447545884738604,
+          "other": 0.3231226417251944,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.5377714099421003,
+          "second": 0.38011299815200267,
+          "other": 0.38011299815200267,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_DTW": {
+      "top": 3,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -0.09723515577729137,
+          "second": -0.16060298055529204,
+          "other": -0.09723515577729137,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Châu",
+          "best": -0.016577726140438294,
+          "second": -0.01673505585182289,
+          "other": -0.016577726140438294,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tan",
+          "best": -0.07758049915033736,
+          "second": -0.079578464510329,
+          "other": -0.07758049915033736,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -0.04250714699557718,
+          "second": -0.06198746584927139,
+          "other": -0.04250714699557718,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Toàn",
+          "best": -0.02002409277569526,
+          "second": -0.023689096007309455,
+          "other": -0.02002409277569526,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -0.028404516349091052,
+          "second": -0.03066212613455572,
+          "other": -0.028404516349091052,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Dương",
+          "best": -0.036148638507928474,
+          "second": -0.03982782904761131,
+          "other": -0.03982782904761131,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.04230646049766043,
+          "second": -0.043217770543196504,
+          "other": -0.04230646049766043,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -0.0183166940701625,
+          "second": -0.022266922536852356,
+          "other": -0.0183166940701625,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.03193929780798405,
+          "second": -0.033241115749071334,
+          "other": -0.033241115749071334,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -0.03165483253584783,
+          "second": -0.03261602046584033,
+          "other": -0.03165483253584783,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -0.0167213854958577,
+          "second": -0.021115150966180413,
+          "other": -0.0167213854958577,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -0.02872033849209744,
+          "second": -0.03528925046723163,
+          "other": -0.03528925046723163,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D1_Maha": {
+      "top": 3,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -5.097029641452789,
+          "second": -7.159339063602903,
+          "other": -5.097029641452789,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Sơn",
+          "best": -1.5561246167550276,
+          "second": -1.7235157816722861,
+          "other": -1.5561246167550276,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Toàn",
+          "best": -3.596577950420387,
+          "second": -3.6799120897645343,
+          "other": -3.596577950420387,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -2.101854750103527,
+          "second": -2.5744508507120543,
+          "other": -2.101854750103527,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -1.624395331655191,
+          "second": -1.6828261029924798,
+          "other": -1.624395331655191,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -1.4165878670671346,
+          "second": -1.5250573447912446,
+          "other": -1.4165878670671346,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Dương",
+          "best": -2.383789982645403,
+          "second": -2.395521542483824,
+          "other": -2.395521542483824,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Châu",
+          "best": -2.1525031150927596,
+          "second": -2.2679320180932367,
+          "other": -2.1525031150927596,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -1.5781438469343143,
+          "second": -1.655091587045776,
+          "other": -1.5781438469343143,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -2.28994404631901,
+          "second": -2.494574995186682,
+          "other": -2.494574995186682,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Châu",
+          "best": -1.9028959595484882,
+          "second": -1.9241297988892674,
+          "other": -1.9028959595484882,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -1.297242364800708,
+          "second": -1.4389298185194273,
+          "other": -1.297242364800708,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -1.7888195654219632,
+          "second": -1.9703131901141449,
+          "other": -1.9703131901141449,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_Maha": {
+      "top": 0,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -6.250458013458784,
+          "second": -6.257131113393389,
+          "other": -6.250458013458784,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Sơn",
+          "best": -1.1063578786098651,
+          "second": -1.149238410843931,
+          "other": -1.1063578786098651,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": -2.4401170170052473,
+          "second": -2.7393385186685366,
+          "other": -2.4401170170052473,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -1.1932016690588338,
+          "second": -1.337575335834681,
+          "other": -1.1932016690588338,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Châu",
+          "best": -1.2993654053158221,
+          "second": -1.313773697554677,
+          "other": -1.2993654053158221,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Toàn",
+          "best": -1.4825487959801722,
+          "second": -1.5274675638195891,
+          "other": -1.4825487959801722,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -1.5248662605310868,
+          "second": -1.6921198266370314,
+          "other": -1.5248662605310868,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -1.7870421733557393,
+          "second": -2.038460440508366,
+          "other": -1.7870421733557393,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tan",
+          "best": -1.3450095716193624,
+          "second": -1.3666952929604654,
+          "other": -1.3450095716193624,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Lam",
+          "best": -1.7811941874599435,
+          "second": -1.7888167067036131,
+          "other": -1.7811941874599435,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -1.6711808130972379,
+          "second": -1.6859183340695723,
+          "other": -1.6711808130972379,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Sơn",
+          "best": -1.2421015138887241,
+          "second": -1.3679773112254727,
+          "other": -1.2421015138887241,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tan",
+          "best": -1.6772808177177725,
+          "second": -1.8170878234150962,
+          "other": -1.6772808177177725,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_LRall": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 0.951153725865704,
+          "second": 0.6992437495834131,
+          "other": 0.951153725865704,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.6345126859122795,
+          "second": 0.5762573966505301,
+          "other": 0.6345126859122795,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 1.21644678325085,
+          "second": 1.0220434259090605,
+          "other": 1.21644678325085,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.129524750471407,
+          "second": 0.6574990590522746,
+          "other": 1.129524750471407,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.001701597964555,
+          "second": 0.7349912755514331,
+          "other": 1.001701597964555,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.8436277667342883,
+          "second": 0.6320023447275195,
+          "other": 0.8436277667342883,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.3606313291656535,
+          "second": 0.5056225099601072,
+          "other": 1.3606313291656535,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.2626282495184403,
+          "second": -0.00868398796630429,
+          "other": 0.2626282495184403,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.7141601632263868,
+          "second": 0.27644588956287774,
+          "other": 0.7141601632263868,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.7050435871168714,
+          "second": 1.2302146310432311,
+          "other": 1.2302146310432311,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.6120873362689452,
+          "second": 1.2382242793291802,
+          "other": 1.6120873362689452,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.3602248387688014,
+          "second": 1.0122169037727984,
+          "other": 1.3602248387688014,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.5997291548971924,
+          "second": 0.929731125053567,
+          "other": 0.929731125053567,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_LRwin": {
+      "top": 2,
+      "correct": 1,
+      "wrong": 0,
+      "rejected": 6,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 1.0027481583402693,
+          "second": 0.7718248836240634,
+          "other": 1.0027481583402693,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Phúc",
+          "best": 0.7587543731490383,
+          "second": 0.46144622742663816,
+          "other": 0.7587543731490383,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.6826848037632378,
+          "second": 0.48888534944922407,
+          "other": 0.6826848037632378,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.139077112304137,
+          "second": 0.6578030777345564,
+          "other": 1.139077112304137,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 1.147057356034842,
+          "second": 0.6514335993401109,
+          "other": 1.147057356034842,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.9002105055978616,
+          "second": 0.6105772269385475,
+          "other": 0.9002105055978616,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.0242289636474695,
+          "second": 0.5215613642593288,
+          "other": 1.0242289636474695,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.466062740350528,
+          "second": 0.08797572178367084,
+          "other": 0.466062740350528,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.6516943197874161,
+          "second": 0.2627119403655101,
+          "other": 0.6516943197874161,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.5221709146285003,
+          "second": 0.8977966923201129,
+          "other": 0.8977966923201129,
+          "seen": true,
+          "call": "Tài"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 1.0529721886510899,
+          "second": 0.7739877396258285,
+          "other": 1.0529721886510899,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 1.0673338106360286,
+          "second": 0.5469388001627975,
+          "other": 1.0673338106360286,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 1.2304164634152919,
+          "second": 0.6486544300707063,
+          "other": 0.6486544300707063,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_KRR": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 1,
+      "rejected": 6,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": 0.0011375744899552974,
+          "second": 0.0004948452088182912,
+          "other": 0.0011375744899552974,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Sơn",
+          "best": 0.30225381948203445,
+          "second": 0.22033519582273975,
+          "other": 0.30225381948203445,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.1935614431786076,
+          "second": 0.11637285836305557,
+          "other": 0.1935614431786076,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": 0.39144004675464034,
+          "second": 0.3906773953828567,
+          "other": 0.39144004675464034,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.3103152185218576,
+          "second": 0.22865273258946228,
+          "other": 0.3103152185218576,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": 0.3503770613625532,
+          "second": 0.24334347330595785,
+          "other": 0.3503770613625532,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Toàn",
+          "best": 0.22601643567857493,
+          "second": 0.18674737806324523,
+          "other": 0.22601643567857493,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tan",
+          "best": 0.5653003451175971,
+          "second": 0.2814850110743357,
+          "other": 0.5653003451175971,
+          "seen": true,
+          "call": "Tan"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tan",
+          "best": 0.44332610439201825,
+          "second": 0.22495304198250596,
+          "other": 0.44332610439201825,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": 0.37380021057127344,
+          "second": 0.27750496431843624,
+          "other": 0.27750496431843624,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.4073919931177956,
+          "second": 0.34829776203551066,
+          "other": 0.4073919931177956,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": 0.35361774043895267,
+          "second": 0.20870777380519726,
+          "other": 0.35361774043895267,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tan",
+          "best": 0.4063307672306199,
+          "second": 0.2569511126197074,
+          "other": 0.4063307672306199,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_Maha": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Dương",
+          "best": -5.358141538497235,
+          "second": -6.494418504435199,
+          "other": -5.358141538497235,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tan",
+          "best": -1.24993645784965,
+          "second": -1.316311702546486,
+          "other": -1.24993645784965,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tan",
+          "best": -3.130685844446969,
+          "second": -3.265419619299267,
+          "other": -3.130685844446969,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": -1.7705496154644111,
+          "second": -1.876770934081174,
+          "other": -1.7705496154644111,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tan",
+          "best": -1.339042044822951,
+          "second": -1.4093489669706663,
+          "other": -1.339042044822951,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Sơn",
+          "best": -1.0500204811798484,
+          "second": -1.0513087499263998,
+          "other": -1.0500204811798484,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": -1.9256654952151862,
+          "second": -2.066840748147234,
+          "other": -1.9256654952151862,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -2.070410662738152,
+          "second": -2.5126930048063527,
+          "other": -2.070410662738152,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": -1.474664975963212,
+          "second": -1.5362860843353947,
+          "other": -1.474664975963212,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Tan",
+          "best": -1.9757960562720438,
+          "second": -2.025817049642868,
+          "other": -1.9757960562720438,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Toàn",
+          "best": -1.66098413829479,
+          "second": -1.7126876008019096,
+          "other": -1.66098413829479,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Tài",
+          "best": -1.264361945287034,
+          "second": -1.305172054116096,
+          "other": -1.264361945287034,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Tài",
+          "best": -1.6408925277146482,
+          "second": -1.7217630333356877,
+          "other": -1.7217630333356877,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LR6": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.19023265702704825,
+          "second": 0.14359206794893264,
+          "other": 0.19023265702704825,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tan",
+          "best": 0.4254404484283024,
+          "second": 0.4179252843809249,
+          "other": 0.4254404484283024,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.36504676370122213,
+          "second": 0.3492922420259139,
+          "other": 0.36504676370122213,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Dương",
+          "best": 0.3911772484801681,
+          "second": 0.38458757927523535,
+          "other": 0.3911772484801681,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.3653227033151296,
+          "second": 0.3222653164379313,
+          "other": 0.3653227033151296,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Dương",
+          "best": 0.4110305705100603,
+          "second": 0.38030891393298094,
+          "other": 0.4110305705100603,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Dương",
+          "best": 0.5734096254215291,
+          "second": 0.5492678198203025,
+          "other": 0.5492678198203025,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Phúc",
+          "best": 0.47604962292530195,
+          "second": 0.46555141439081904,
+          "other": 0.46555141439081904,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": 0.48627043646736134,
+          "second": 0.4592683180775028,
+          "other": 0.48627043646736134,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Dương",
+          "best": 0.5623973311433961,
+          "second": 0.46592488575245594,
+          "other": 0.5623973311433961,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.3951425684572055,
+          "second": 0.39380813451568775,
+          "other": 0.3951425684572055,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": 0.501428433742137,
+          "second": 0.42878203810585946,
+          "other": 0.501428433742137,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Dương",
+          "best": 0.3763965548681997,
+          "second": 0.36190033820909717,
+          "other": 0.3763965548681997,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "D3_LRwarp": {
+      "top": 2,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.2035073157211518,
+          "second": 0.14260559340414927,
+          "other": 0.2035073157211518,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tan",
+          "best": 0.40746064102054724,
+          "second": 0.3977234369517552,
+          "other": 0.40746064102054724,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.3360919764815131,
+          "second": 0.3231706015354184,
+          "other": 0.3360919764815131,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.39311942248460446,
+          "second": 0.3749095118791461,
+          "other": 0.39311942248460446,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.35964429709419016,
+          "second": 0.2897031420642105,
+          "other": 0.35964429709419016,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Dương",
+          "best": 0.3909430249450644,
+          "second": 0.3834373439156185,
+          "other": 0.3909430249450644,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Dương",
+          "best": 0.5693527217256852,
+          "second": 0.5216360897139669,
+          "other": 0.5216360897139669,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Phúc",
+          "best": 0.4589330217741134,
+          "second": 0.4501799987753759,
+          "other": 0.4501799987753759,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": 0.4852222109000121,
+          "second": 0.4509397871867878,
+          "other": 0.4852222109000121,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Dương",
+          "best": 0.5434056946788671,
+          "second": 0.45675811881851464,
+          "other": 0.5434056946788671,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Tài",
+          "best": 0.378332383879957,
+          "second": 0.3529737040913869,
+          "other": 0.378332383879957,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Dương",
+          "best": 0.46356159660150864,
+          "second": 0.425541768396894,
+          "other": 0.46356159660150864,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Dương",
+          "best": 0.37252294209859815,
+          "second": 0.3429816878215665,
+          "other": 0.37252294209859815,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_LR6": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.12963434719726044,
+          "second": 0.12033166646927464,
+          "other": 0.12963434719726044,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Tài",
+          "best": 0.3303220335921705,
+          "second": 0.32534671670366366,
+          "other": 0.3303220335921705,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.18351841064662616,
+          "second": 0.08415713991231974,
+          "other": 0.18351841064662616,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.249894371316141,
+          "second": 0.2276042307794863,
+          "other": 0.249894371316141,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Phúc",
+          "best": 0.26638563392867043,
+          "second": 0.23626394820256508,
+          "other": 0.26638563392867043,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tuấn",
+          "best": 0.28625267144585587,
+          "second": 0.2787018396634762,
+          "other": 0.28625267144585587,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Tuấn",
+          "best": 0.26168062550717563,
+          "second": 0.2509664491044855,
+          "other": 0.26168062550717563,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.14406311729959262,
+          "second": 0.11439243861486155,
+          "other": 0.14406311729959262,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.2423705698666552,
+          "second": 0.21940143439281068,
+          "other": 0.2423705698666552,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Toàn",
+          "best": 0.2782565923956676,
+          "second": 0.2700976281840662,
+          "other": 0.2782565923956676,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.2538065333239676,
+          "second": 0.2120002005524692,
+          "other": 0.2538065333239676,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Phúc",
+          "best": 0.29593545017132,
+          "second": 0.271310001036618,
+          "other": 0.271310001036618,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Toàn",
+          "best": 0.218646831580089,
+          "second": 0.21732961091628564,
+          "other": 0.218646831580089,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    },
+    "F2_LRwarp": {
+      "top": 1,
+      "correct": 0,
+      "wrong": 0,
+      "rejected": 7,
+      "outside": 6,
+      "rows": [
+        {
+          "uuid": "14c5e436-e6bb-4726-a055-5fa123161884",
+          "truth": "Cúc",
+          "candidate": "Tài",
+          "best": 0.14145641978316123,
+          "second": 0.1298302636961141,
+          "other": 0.14145641978316123,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2412c3a-c0ae-48aa-bf65-8786d4e59159",
+          "truth": "Quốc",
+          "candidate": "Toàn",
+          "best": 0.3430482922825941,
+          "second": 0.3335846731518763,
+          "other": 0.3430482922825941,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4da1d337-eb9c-4147-8c48-d9783a76e334",
+          "truth": "Cúc",
+          "candidate": "Phúc",
+          "best": 0.18149920282788126,
+          "second": 0.0821174350055487,
+          "other": 0.18149920282788126,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "60bffe0e-24fd-4833-8a65-8c9b888f40c9",
+          "truth": "Anh",
+          "candidate": "Tài",
+          "best": 0.2621565687302562,
+          "second": 0.23620817164033656,
+          "other": 0.2621565687302562,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2ed1de02-baf7-4a47-ab09-a2df267a14d5",
+          "truth": "Anh",
+          "candidate": "Phúc",
+          "best": 0.28553434814361917,
+          "second": 0.24725794136101556,
+          "other": 0.28553434814361917,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "65263eb0-39e0-4977-9bcf-bc561cccfd33",
+          "truth": "Anh",
+          "candidate": "Tuấn",
+          "best": 0.29636328586575184,
+          "second": 0.2805535840430326,
+          "other": 0.29636328586575184,
+          "seen": false,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "d2888f2b-6598-4237-aa95-950b4c3cf2ee",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.2438403931123754,
+          "second": 0.2422645672992071,
+          "other": 0.2438403931123754,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4b08cf3d-c7ad-46bb-9311-2d6f848fc1d4",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.1301662787416286,
+          "second": 0.11672992845165599,
+          "other": 0.1301662787416286,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "2a1de991-67e0-4587-9bf0-6215b8cec135",
+          "truth": "Phúc",
+          "candidate": "Tuấn",
+          "best": 0.24572956504870067,
+          "second": 0.2249175762907664,
+          "other": 0.24572956504870067,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "67103a48-f364-4e61-8ea4-dceffbfc8f49",
+          "truth": "Tài",
+          "candidate": "Toàn",
+          "best": 0.3015498084297164,
+          "second": 0.29208461114226025,
+          "other": 0.3015498084297164,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "bd336c68-3ec9-464d-8458-8ad5cba0c1fe",
+          "truth": "Dương",
+          "candidate": "Phúc",
+          "best": 0.2721998353808877,
+          "second": 0.22254494254273674,
+          "other": 0.2721998353808877,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "288a7c48-2fbf-40a9-8aee-0a077a6c559e",
+          "truth": "Phúc",
+          "candidate": "Phúc",
+          "best": 0.3046677977264101,
+          "second": 0.2722169913116413,
+          "other": 0.2722169913116413,
+          "seen": true,
+          "call": "UNKNOWN"
+        },
+        {
+          "uuid": "4fc512ba-0d58-440e-8c2a-1f26c73c15f8",
+          "truth": "Tài",
+          "candidate": "Toàn",
+          "best": 0.2384912163758439,
+          "second": 0.23648492270855742,
+          "other": 0.2384912163758439,
+          "seen": true,
+          "call": "UNKNOWN"
+        }
+      ]
+    }
+  }
+}

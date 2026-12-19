@@ -1,0 +1,3934 @@
+{
+ "mix": {
+  "V5 pilot adapter": [
+   "Tài",
+   "Châu",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tài"
+  ],
+  "Triplet weights": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tan",
+   "Tan"
+  ],
+  "Triplet shrunk_weights": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "C1_frozen_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_frozen_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Tan",
+   "Tài"
+  ],
+  "C1_frozen_F36": [
+   "Tuấn",
+   "Tan",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "C1_refit_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_refit_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Tan",
+   "Tài"
+  ],
+  "C1_refit_F36": [
+   "Tuấn",
+   "Tan",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "C1_v4_only_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_v4_only_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Tan",
+   "Tài"
+  ],
+  "C1_v4_only_F36": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "C1_f36_only_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_f36_only_V4": [
+   "Tài",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Tan",
+   "Huy"
+  ],
+  "C1_f36_only_F36": [
+   "Tuấn",
+   "Tan",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "no_a1": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "capped": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tan"
+  ],
+  "radius": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tan"
+  ],
+  "channel_radius": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "channel_radius_capped": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "Softmin-ID-0": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Toàn"
+  ],
+  "Softmin-ref-0-0": [
+   "Tài",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-0-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-1": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tài"
+  ],
+  "Softmin-ref-1-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-1-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-3": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Tan",
+   "Tài"
+  ],
+  "Softmin-ref-3-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-3-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy"
+  ],
+  "Rescue 2026-12-01 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-03 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Tan",
+   "UNCERTAIN"
+  ]
+ },
+ "dec": {
+  "V5 pilot adapter": [
+   "Toàn",
+   "Châu",
+   "Sơn",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tuấn"
+  ],
+  "Triplet weights": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Toàn"
+  ],
+  "Triplet shrunk_weights": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "C1_frozen_V3": [
+   "Sơn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Tài"
+  ],
+  "C1_frozen_V4": [
+   "Châu",
+   "Tuấn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "C1_frozen_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tuấn",
+   "Toàn"
+  ],
+  "C1_refit_V3": [
+   "Sơn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Tài"
+  ],
+  "C1_refit_V4": [
+   "Châu",
+   "Tuấn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "C1_refit_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tuấn",
+   "Toàn"
+  ],
+  "C1_v4_only_V3": [
+   "Sơn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Tài"
+  ],
+  "C1_v4_only_V4": [
+   "Châu",
+   "Tuấn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "C1_v4_only_F36": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "C1_f36_only_V3": [
+   "Sơn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Huy",
+   "Tài"
+  ],
+  "C1_f36_only_V4": [
+   "Tài",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "C1_f36_only_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tuấn",
+   "Toàn"
+  ],
+  "no_a1": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "capped": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "radius": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "channel_radius": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "channel_radius_capped": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Tài",
+   "Châu",
+   "Tài"
+  ],
+  "Softmin-ID-0": [
+   "Tuấn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-0-0": [
+   "Tài",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-0-0.5": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-1": [
+   "Toàn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-1-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-1-0.5": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-3": [
+   "Toàn",
+   "Toàn",
+   "Châu",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-3-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-3-0.5": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Toàn",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Rescue 2026-12-01 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-03 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "Toàn",
+   "UNCERTAIN"
+  ]
+ },
+ "matched": {
+  "V5 pilot adapter": [
+   "Tài",
+   "Châu",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tài"
+  ],
+  "Triplet weights": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Toàn",
+   "Tài"
+  ],
+  "Triplet shrunk_weights": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "C1_frozen_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_frozen_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tài"
+  ],
+  "C1_frozen_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "C1_refit_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_refit_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tài"
+  ],
+  "C1_refit_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "C1_v4_only_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_v4_only_V4": [
+   "Tuấn",
+   "Tuấn",
+   "Tài",
+   "Tài",
+   "Huy",
+   "Toàn",
+   "Tài"
+  ],
+  "C1_v4_only_F36": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "C1_f36_only_V3": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Phúc",
+   "Toàn",
+   "Huy",
+   "Toàn"
+  ],
+  "C1_f36_only_V4": [
+   "Tài",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "C1_f36_only_F36": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "no_a1": [
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "capped": [
+   "Tuấn",
+   "Huy",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài",
+   "Tài"
+  ],
+  "radius": [
+   "Tuấn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "channel_radius": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "channel_radius_capped": [
+   "Tuấn",
+   "Tuấn",
+   "Toàn",
+   "Tài",
+   "Tài",
+   "Tài",
+   "Tài"
+  ],
+  "Softmin-ID-0": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Toàn"
+  ],
+  "Softmin-ref-0-0": [
+   "Tài",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-0-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-1": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "Softmin-ref-1-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-1-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ID-3": [
+   "Tuấn",
+   "Châu",
+   "Tài",
+   "Toàn",
+   "Toàn",
+   "Toàn",
+   "Tài"
+  ],
+  "Softmin-ref-3-0": [
+   "Tuấn",
+   "Châu",
+   "Tuấn",
+   "Huy",
+   "Tài",
+   "Toàn",
+   "Huy"
+  ],
+  "Softmin-ref-3-0.5": [
+   "Tuấn",
+   "Châu",
+   "Châu",
+   "Huy",
+   "Huy",
+   "Huy",
+   "Huy"
+  ],
+  "Rescue 2026-12-01 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 B0": [
+   "UNKNOWN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-03 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 B0": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-04 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ]
+ },
+ "demo": {
+  "V5 pilot adapter": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Phúc"
+  ],
+  "Triplet weights": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "Triplet shrunk_weights": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_frozen_V3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "C1_frozen_V4": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_frozen_F36": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_refit_V3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "C1_refit_V4": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_refit_F36": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_v4_only_V3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "C1_v4_only_V4": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_v4_only_F36": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_f36_only_V3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "C1_f36_only_V4": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "C1_f36_only_F36": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "no_a1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "capped": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "radius": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "channel_radius": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "channel_radius_capped": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "Softmin-ID-0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ref-0-0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ref-0-0.5": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ID-1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ref-1-0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ref-1-0.5": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Tài",
+   "Dương",
+   "Tài"
+  ],
+  "Softmin-ID-3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "Softmin-ref-3-0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "Softmin-ref-3-0.5": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-01 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-01 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-01 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.1 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.1 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.25 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.25 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-02 0.5 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-02 0.5 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 B0": [
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN",
+   "UNKNOWN"
+  ],
+  "Rescue 2026-12-03 0.0 R1": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2a": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R2b": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.0 R3": [
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN",
+   "UNCERTAIN"
+  ],
+  "Rescue 2026-12-03 0.1 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.1 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.1 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.1 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.1 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.25 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.25 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.25 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.25 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.25 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.5 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.5 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.5 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.5 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-03 0.5 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.0 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.0 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.0 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.0 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.0 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.1 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.1 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.1 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.1 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.1 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.25 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.25 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.25 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.25 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.25 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.5 B0": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNKNOWN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.5 R1": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.5 R2a": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.5 R2b": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ],
+  "Rescue 2026-12-04 0.5 R3": [
+   "Dương",
+   "Dương",
+   "Dương",
+   "Dương",
+   "UNCERTAIN",
+   "Dương",
+   "Dương"
+  ]
+ }
+}
