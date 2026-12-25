@@ -1,0 +1,131 @@
+{
+  "model": "Motion",
+  "mode": "SIMULATED",
+  "correct": 3,
+  "total": 3,
+  "queries": [
+    {
+      "expected": "A",
+      "model": "Motion",
+      "preview": false,
+      "trial_id": "sim-0-1",
+      "Q": 28.801,
+      "weak": false,
+      "channel_Q": [
+        107.375,
+        22.157,
+        28.801,
+        64.101,
+        18.23
+      ],
+      "cross_session": false,
+      "weak_refs": [],
+      "winner": "A",
+      "rule": "votes",
+      "votes": {
+        "A": 2.0,
+        "B": 0.0,
+        "C": 1.0
+      },
+      "pairs": [
+        {
+          "left": "A",
+          "right": "B",
+          "margin": 0.934904
+        },
+        {
+          "left": "A",
+          "right": "C",
+          "margin": 0.912398
+        },
+        {
+          "left": "B",
+          "right": "C",
+          "margin": -0.167102
+        }
+      ]
+    },
+    {
+      "expected": "B",
+      "model": "Motion",
+      "preview": false,
+      "trial_id": "sim-1-1",
+      "Q": 46.977,
+      "weak": false,
+      "channel_Q": [
+        86.237,
+        32.381,
+        46.977,
+        91.953,
+        17.733
+      ],
+      "cross_session": false,
+      "weak_refs": [],
+      "winner": "B",
+      "rule": "votes",
+      "votes": {
+        "A": 1.0,
+        "B": 2.0,
+        "C": 0.0
+      },
+      "pairs": [
+        {
+          "left": "A",
+          "right": "B",
+          "margin": -0.940472
+        },
+        {
+          "left": "A",
+          "right": "C",
+          "margin": 0.089977
+        },
+        {
+          "left": "B",
+          "right": "C",
+          "margin": 0.949611
+        }
+      ]
+    },
+    {
+      "expected": "C",
+      "model": "Motion",
+      "preview": false,
+      "trial_id": "sim-2-1",
+      "Q": 32.322,
+      "weak": false,
+      "channel_Q": [
+        21.896,
+        81.444,
+        88.812,
+        32.322,
+        31.056
+      ],
+      "cross_session": false,
+      "weak_refs": [],
+      "winner": "C",
+      "rule": "votes",
+      "votes": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 2.0
+      },
+      "pairs": [
+        {
+          "left": "A",
+          "right": "B",
+          "margin": 0.240227
+        },
+        {
+          "left": "A",
+          "right": "C",
+          "margin": -0.903034
+        },
+        {
+          "left": "B",
+          "right": "C",
+          "margin": -0.939113
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+SCALE = np.median(np.reshape(CAL["scale"],(5,120)),axis=1)[:,None]
+R = np.median(np.reshape(CAL["r"],(5,120)),axis=1)[:,None]
+
+
+def encode(t):
+    raw=response(t.signals)
+    y=raw["y"]/SCALE
+    features={"level":y.ravel()}
+@BRANCH@
+    if not all(np.isfinite(f).all() for f in features.values()):
+        raise ValueError("Đặc trưng không hợp lệ.")
+    return features
+
+
+@PRIOR@
+
+@ALIGN@
+
+def pair(a,b,q):
+    scores={}
+    for key in q:
+        gap=abs(a[key]-b[key])
+        w=prior(key)*(.2+.8*gap/(gap+.5))
+        w=w/w.sum()
+        d1,d2=@DISTANCE@
+        scores[key]=(d2-d1)/(d1+d2+1e-12)
+    return @COMBINE@
+
+
+def score(body,trial):
+    state=body["base"]["body"]["state"]
+    labels=[r["person"] for r in state["refs"]]
+    refs=[{k:np.asarray(f,float) for k,f in row.items()} for row in body["features"]]
+    q=encode(trial)
+    pairs=list(combinations(range(len(refs)),2))
+    margins=[float(pair(refs[i],refs[j],q)) for i,j in pairs]
+    win,votes,_,rule=decide(margins,None,state["hashes"])
+    return clean(dict(winner=labels[win],rule=rule,votes=dict(zip(labels,votes)),
+        pairs=[dict(left=labels[i],right=labels[j],margin=round(m,6))
+               for (i,j),m in zip(pairs,margins)]))

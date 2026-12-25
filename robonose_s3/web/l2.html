@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L2 + J3 · RoboNose</title><link rel="stylesheet" href="/l2.css"><script defer src="/l2.js"></script></head>
+<body><main>
+<header><a href="/">← RoboNose</a><span>J3 · Chế độ thử nghiệm</span></header>
+<h1>Đối sánh mẫu với J3</h1>
+<p>Chọn chuẩn và mẫu thử ở bất kỳ phiên nào, theo bất kỳ thứ tự thu nào. Đổi bộ lọc vẫn giữ các mẫu đã chọn.</p>
+<section class="bar"><label>Lọc theo phiên<select id="session"></select></label>
+<label>Tìm mẫu<input id="search" type="search" placeholder="Tên, ngày hoặc mã"></label>
+<label>Số đoạn J3<input id="segments" type="number" min="6" max="120" value="55"></label>
+<button id="refresh">Tải lại</button></section>
+<div class="grid"><section><h2>01 &nbsp; Chọn mẫu</h2>
+<p>Đặt vai trò cho từng mẫu. Nếu một người có nhiều mẫu chuẩn, L2 sẽ chọn một mẫu để chấm.</p>
+<div class="tools"><button id="preset">Dùng gợi ý phiên này</button><button id="rest">Thử các mẫu còn lại đang hiện</button><button id="clear">Bỏ chọn tất cả</button></div>
+<small id="visible"></small>
+<div id="rows"></div><datalist id="names"></datalist></section>
+<aside><section><h2>02 &nbsp; Đối sánh</h2><div id="counts"></div>
+<div id="selected"></div>
+<label class="watch"><input type="checkbox" id="follow"> Tự chấm lượt đang đo khi hết Exposure</label>
+<small>Giữ trang này mở. Kết quả tạm cũng hiện trên bảng điều khiển cùng trình duyệt. Bạn vẫn điều khiển các pha và lưu lượt như thường.</small>
+<div id="live" role="status"></div><div id="preview" aria-live="polite"></div>
+<button id="run" disabled>Chấm mẫu đã lưu →</button><div id="status" role="status"></div>
+<div id="output"></div></section>
+<p>Kết quả khác phiên hoặc đo trước chỉ dùng để thử. J3 luôn chọn một người trong nhóm, kể cả khi gặp mẫu ngoài nhóm. Phiếu bầu không phải xác suất.</p>
+<p>J3 lấy nền từ 30 điểm cuối và dùng các đoạn đầy đủ trong 120 giây Exposure đầu tiên. Mẫu thử ngắn hơn có thể thiếu thông tin.</p></aside></div>
+</main></body></html>

@@ -409,7 +409,13 @@ class WebRequestHandler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         query = parse_qs(parsed.query)
         try:
-            if parsed.path == "/api/snapshot":
+            if parsed.path == "/api/l2":
+                from .l2_web import catalog
+                self._json(catalog()[0])
+            elif parsed.path == "/api/l2/live":
+                from .l2_web import live_input
+                self._json(live_input(self.app.session))
+            elif parsed.path == "/api/snapshot":
                 window = int(query.get("window", ["600"])[0])
                 self._json(self.app.snapshot(window))
             elif parsed.path == "/api/messages":
@@ -431,6 +437,9 @@ class WebRequestHandler(BaseHTTPRequestHandler):
 
     def _static(self, path):
         assets = {"/": ("index.html", "text/html; charset=utf-8"),
+                  "/l2": ("l2.html", "text/html; charset=utf-8"),
+                  "/l2.js": ("l2.js", "text/javascript; charset=utf-8"),
+                  "/l2.css": ("l2.css", "text/css; charset=utf-8"),
                   "/app.js": ("app.js", "text/javascript; charset=utf-8"),
                   "/styles.css": ("styles.css", "text/css; charset=utf-8")}
         if path not in assets:
@@ -444,9 +453,12 @@ class WebRequestHandler(BaseHTTPRequestHandler):
     def do_POST(self):
         parsed = urlparse(self.path)
         try:
-            max_bytes = 65536 if parsed.path == "/api/inference/compare" else 16384
+            max_bytes = 65536 if parsed.path in ("/api/inference/compare","/api/l2") else 16384
             payload = self._payload(max_bytes)
-            if parsed.path == "/api/commands":
+            if parsed.path == "/api/l2":
+                from .l2_web import evaluate
+                self._json(evaluate(payload,self.app.session))
+            elif parsed.path == "/api/commands":
                 self._json(self.app.post_command(payload), HTTPStatus.ACCEPTED)
             elif parsed.path == "/api/inference/identity":
                 sample_id = payload.get("sample_id") or payload.get("trial_id")

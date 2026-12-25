@@ -54,6 +54,7 @@ async function api(path, options = {}) {
 
 function setConnection(online, message = "") {
   state.connected = online;
+  if (!online) byId("j3-preview").hidden = true;
   const dot = byId("sidebar-dot");
   dot.classList.toggle("online", online);
   dot.classList.toggle("error", !online);
@@ -64,7 +65,7 @@ function setConnection(online, message = "") {
 }
 
 function initNavigation() {
-  document.querySelectorAll(".nav-item").forEach(button => {
+  document.querySelectorAll(".nav-item[data-page]").forEach(button => {
     button.addEventListener("click", () => {
       const page = button.dataset.page;
       document.querySelectorAll(".nav-item").forEach(item => item.classList.toggle("active", item === button));
@@ -249,7 +250,23 @@ function renderSessionControls(snapshot) {
   });
 }
 
+let j3Preview = null;
+function renderJ3Preview(snapshot) {
+  const banner = byId("j3-preview");
+  const active = j3Preview && j3Preview.id === snapshot?.trial?.trial_id &&
+    ["WAIT_RECOVERY","RECOVERY","WAIT_FINISH","WAIT_NAME"].includes(snapshot.phase) &&
+    !snapshot.device.fault && snapshot.trial.status !== "ABORTED";
+  banner.hidden = !active;
+  banner.textContent = active ? j3Preview.text : "";
+}
+const previewChannel = typeof BroadcastChannel === "function" ? new BroadcastChannel("robonose.j3.preview") : null;
+if (previewChannel) previewChannel.onmessage = event => {
+  j3Preview = event.data;
+  renderJ3Preview(state.snapshot);
+};
+
 function renderOverview(snapshot) {
+  renderJ3Preview(snapshot);
   const heartbeat = snapshot.device.heartbeat_healthy;
   byId("mode-badge").textContent = snapshot.mode;
   byId("phase-badge").textContent = snapshot.phase;
@@ -844,7 +861,7 @@ function initControls() {
     }
     try {
       await sendCommand("configure", values.join(","));
-      const modelWarning = values[0] === 60 && values[1] === 120 ? "" : " Lưu ý: model hiện tại chỉ nhận baseline 60 s và exposure 120 s.";
+      const modelWarning = values[0] === 60 && values[1] === 120 ? "" : " Các model yêu cầu 60/120 có thể từ chối lượt này. Mục 07 hỗ trợ thử J3 với nền 40 s và Exposure 120 s.";
       feedback("duration-feedback", `Đã gửi cấu hình ${values.join(" / ")} giây; đang chờ MCU/core xác nhận.${modelWarning}`);
     } catch (error) { feedback("duration-feedback", error.message, true); }
   });

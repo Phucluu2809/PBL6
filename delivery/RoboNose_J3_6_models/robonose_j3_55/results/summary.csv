@@ -1,0 +1,6 @@
+﻿group,model,n,before,after,net,kept,lost,gained,wrong_both,before_pct,after_pct,delta_pp
+all95,J3_55,95,41,41,0,30,11,11,43,43.16,43.16,0.0
+without_calibration77,J3_55,77,29,32,3,22,7,10,38,37.66,41.56,3.9
+Nov_day,J3_55,60,18,20,2,11,7,9,33,30.0,33.33,3.33
+Dec_calibration,J3_55,18,12,9,-3,8,4,1,5,66.67,50.0,-16.67
+previous17,J3_55,17,11,12,1,11,0,1,5,64.71,70.59,5.88

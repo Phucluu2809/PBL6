@@ -42,6 +42,8 @@ code { color: var(--teal); }
 .nav-item span { color: #62787d; font-size: .75rem; letter-spacing: .08em; }
 .nav-item.active { background: var(--teal-soft); color: var(--text); border-color: rgba(70,210,187,.24); }
 .nav-item.active span { color: var(--teal); }
+a.nav-item { padding: .75rem 1rem; text-decoration: none; color: var(--teal); }
+a.nav-item:hover { background: var(--teal-soft); }
 .sidebar-note { margin-top: auto; padding: 1rem .65rem; border-top: 1px solid var(--line); display: flex; gap: .7rem; align-items: flex-start; }
 .sidebar-note strong { font-size: .9rem; }
 .sidebar-note small { font-size: .76rem; margin-top: .25rem; line-height: 1.35; }
@@ -320,3 +322,4 @@ footer { display: flex; justify-content: space-between; gap: 1rem; color: #60757
   .score-scale { grid-column: 1 / -1; }
   footer { flex-direction: column; }
 }
+#j3-preview { color:var(--teal); border-color:#32776c; background:#112e2b; overflow-wrap:anywhere }

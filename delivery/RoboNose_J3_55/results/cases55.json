@@ -1,0 +1,673 @@
+{
+ "first": [
+  {
+   "day": "4",
+   "q": "D2",
+   "pred": "D",
+   "quality": 5.137,
+   "weak": false,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.69419
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.242351
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.577964
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "P2",
+   "pred": "P",
+   "quality": 9.072,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.317925
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.17245
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.174407
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "T2",
+   "pred": "T",
+   "quality": 2.678,
+   "weak": false,
+   "votes": {
+    "D": 1.0,
+    "P": 0.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.388123
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.093921
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.497212
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "T3",
+   "pred": "T",
+   "quality": 2.728,
+   "weak": false,
+   "votes": {
+    "D": 1.0,
+    "P": 0.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.341099
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.145456
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.505924
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "D2",
+   "pred": "P",
+   "quality": 1.453,
+   "weak": true,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.178674
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.092294
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.055407
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "P3",
+   "pred": "P",
+   "quality": 3.263,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.219787
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.132517
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.054273
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "T2",
+   "pred": "T",
+   "quality": 2.126,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 1.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.187956
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.314836
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.154517
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "D2",
+   "pred": "P",
+   "quality": 4.172,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.19872
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.128628
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.08254
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "P2",
+   "pred": "D",
+   "quality": 2.41,
+   "weak": false,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.306134
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.207124
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.14824
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "P3",
+   "pred": "T",
+   "quality": 4.125,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 1.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.023054
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.104579
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.077974
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "D3",
+   "pred": "P",
+   "quality": 3.255,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.233383
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.174273
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.088253
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "P4",
+   "pred": "D",
+   "quality": 1.541,
+   "weak": true,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.237998
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.016315
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.233194
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "T2",
+   "pred": "P",
+   "quality": 6.85,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.159031
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.100433
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.07374
+    }
+   ]
+  }
+ ],
+ "L2": [
+  {
+   "day": "4",
+   "q": "D2",
+   "pred": "D",
+   "quality": 5.137,
+   "weak": false,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.69419
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.242351
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.577964
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "P2",
+   "pred": "P",
+   "quality": 9.072,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.317925
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.17245
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.174407
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "T2",
+   "pred": "T",
+   "quality": 2.678,
+   "weak": false,
+   "votes": {
+    "D": 1.0,
+    "P": 0.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.388123
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.093921
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.497212
+    }
+   ]
+  },
+  {
+   "day": "4",
+   "q": "T3",
+   "pred": "T",
+   "quality": 2.728,
+   "weak": false,
+   "votes": {
+    "D": 1.0,
+    "P": 0.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.341099
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.145456
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.505924
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "D2",
+   "pred": "P",
+   "quality": 1.453,
+   "weak": true,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.178674
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.092294
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.055407
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "P3",
+   "pred": "P",
+   "quality": 3.263,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.219787
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.132517
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.054273
+    }
+   ]
+  },
+  {
+   "day": "18",
+   "q": "T2",
+   "pred": "T",
+   "quality": 2.126,
+   "weak": false,
+   "votes": {
+    "D": 0.0,
+    "P": 1.0,
+    "T": 2.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.187956
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.314836
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.154517
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "D3",
+   "pred": "D",
+   "quality": 3.255,
+   "weak": false,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.403574
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.060631
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.356844
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "P4",
+   "pred": "P",
+   "quality": 1.541,
+   "weak": true,
+   "votes": {
+    "D": 0.0,
+    "P": 2.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": -0.401454
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": -0.406552
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": 0.004316
+    }
+   ]
+  },
+  {
+   "day": "19",
+   "q": "T2",
+   "pred": "D",
+   "quality": 6.85,
+   "weak": false,
+   "votes": {
+    "D": 2.0,
+    "P": 0.0,
+    "T": 1.0
+   },
+   "pairs": [
+    {
+     "left": "D",
+     "right": "P",
+     "margin": 0.457736
+    },
+    {
+     "left": "D",
+     "right": "T",
+     "margin": 0.270737
+    },
+    {
+     "left": "P",
+     "right": "T",
+     "margin": -0.238104
+    }
+   ]
+  }
+ ]
+}

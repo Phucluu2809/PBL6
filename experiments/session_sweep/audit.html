@@ -1,0 +1,100 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboNose · Đối chiếu từng lượt đo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 'Segoe UI',Arial,sans-serif;background:#f4f7fa;color:#17334b}header{background:#102b40;color:#fff;padding:24px max(4%,calc((100% - 1330px)/2))}
+h1{font-size:clamp(22px,3vw,32px);margin:3px 0}header small{color:#79dfc8;font-weight:700;letter-spacing:2px}header p{margin:0;color:#d1e5f6}main{max-width:1370px;margin:auto;padding:18px 20px 50px}
+nav,.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:end}nav{margin-top:20px}button,select{font:inherit;border:1px solid #cedae2;padding:8px 12px;background:white;border-radius:7px;color:#17334b;cursor:pointer;max-width:100%}nav button{background:#203f56;color:white;border:1px solid #527084}nav .active{background:#9cebd9;color:#123e3b;font-weight:bold}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}button:hover{border-color:#05a88a}h2{font-size:21px;margin:19px 0 5px}
+h3{font-size:16px;margin:20px 0 6px}p{margin:6px 0 12px}aside{background:white;border-left:4px solid #069381;border-radius:6px;padding:12px 16px;margin-top:16px}section{overflow:auto;max-height:68vh;border:1px solid #dfe6ec;border-radius:9px;background:#fff}table{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:9px 11px;text-align:left;white-space:nowrap;border-bottom:1px solid #e8edf1;font-size:14px}th{position:sticky;top:0;background:#e8f0f5;color:#344f63;z-index:2}tr:hover td{background:#eff8fc}td:first-child{font-weight:600}
+b.y,b.n{padding:2px 6px;border-radius:4px;display:inline-block;margin:2px;font-size:13px}.y{background:#d8f5ec;color:#135b4d}.n{background:#ffebe7;color:#992f19}.muted,footer{color:#536c7d;font-size:14px}footer{margin-top:18px}button.link{padding:2px 6px;font-size:13px} @media(max-width:660px){main{padding:12px}td,th{padding:6px}label{max-width:100%}}
+</style>
+<header><small>ROBONOSE &nbsp; / &nbsp; 12.2026</small><h1>Đối chiếu từng lượt đo trong phiên</h1><p>3 phiên · 23 mẫu thường · 48 bộ chuẩn · 82 cấu hình gồm cả các phép tắt thành phần</p>
+<nav id="tabs"></nav></header><main>
+<div class="filters"><label>Ngày đo<select id="day"><option>19</option><option>18</option><option>4</option></select></label>
+<label>Model / cấu hình<select id="model"></select></label>
+<label id="wrap">Lọc theo thời gian<select id="mode"><option value="live">Chuẩn có trước truy vấn</option><option value="first">Đăng ký lượt đầu, chấm sau</option><option value="latest">Chuẩn gần nhất trước từng lượt</option><option value="all">Tất cả, kể cả chuẩn tương lai</option></select></label>
+<label id="selq">Mẫu thử<select id="query"></select></label>
+<button id="wrong">Chỉ xem lỗi</button></div>
+<aside id="summary"></aside><div id="panel"></div>
+<footer>D = Dương, P = Phúc, T = Tài. Ví dụ D2 → P là Dương lần 2 bị gọi là Phúc. Xanh ✓ đúng, đỏ × sai. Các dự đoán lặp dùng lại cùng mẫu. Chuẩn gần nhất giả định các lượt cũ đã được xác minh độc lập. Không tự cập nhật theo nhãn dự đoán. Cà phê và blank không tham gia chấm. Bảng chỉ có dữ liệu cục bộ.</footer></main>
+<script>
+const db=PAYLOAD, get=id=>document.getElementById(id),names=['Từng lượt','Ba người','Đổi một chuẩn','Mẫu sớm / muộn','Chất lượng','So model','Tập con']
+let view=0,errors=false;
+function opts(list){return list.map(x=>'<option>'+x+'</option>').join('')}
+get('model').innerHTML=opts(db.models);get('model').value='V4'
+function resetQ(){get('query').innerHTML=opts(['Tất cả',...Object.keys(db.trial[get('day').value])])}
+function tbl(h,rows){return '<section><table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(v=>'<tr>'+v.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></section>'}
+function mark(q,p){let y=q[0]==p;return '<b class="'+(y?'y':'n')+'">'+q+' → '+p+(y?' ✓':' ×')+'</b>'}
+let hit=(s,m)=>s.pred[m]==s.true
+function render(){
+ const day=+get('day').value,m=get('model').value,mode=get('mode').value,q=get('query').value,by=db.trial[day]
+ let ok=x=>q=='Tất cả'||x==q,ref=x=>x.join(' · '),sta=a=>a.day==day,dm=a=>a.d==day
+ get('tabs').innerHTML=names.map((x,i)=>'<button class="'+(i==view?'active':'')+'" onclick="view='+i+';errors=false;render()">'+x+'</button>').join('')
+ get('wrap').style.display=[0,5,6].includes(view)?'flex':'none'
+ get('selq').style.display=[0,5,6].includes(view)?'flex':'none'
+ get('model').disabled=view==5
+ get('wrong').style.display=view==0?'block':'none';get('wrong').textContent=errors?'Hiện cả lượt đúng':'Chỉ xem lỗi'
+ let daily=db.rows.filter(sta),r=daily.filter(a=>ok(a.q)&&(mode=='all'||(a.live&&(mode=='live'||a[mode]))))
+ let score=(rows,k=m)=>rows.reduce((s,a)=>s+Number(hit(a,k)),0)
+ let frac=(rows,k=m)=>rows.length?score(rows,k)+'/'+rows.length:'—'
+ let sum='',html=''
+ if(view==0){
+ sum='<b>'+m+' · đúng '+frac(r)+'</b> &nbsp; '+(r.length-score(r))+' lượt sai trong bộ lọc. '+(db.methods[m]||'')
+ function fixes(a){
+   if(hit(a,m))return ['—','—']
+   const changes=daily.filter(b=>b.q==a.q&&b.live&&hit(b,m)&&b.ref.filter((v,i)=>a.ref[i]!=v).length==1)
+   return [changes.map(b=>b.ref.map((v,i)=>v==a.ref[i]?'':a.ref[i]+'→'+v).join('')).join(', ')||'Không có',db.main.filter(n=>hit(a,n)).join(', ')||'0/17']
+ }
+ html='<h2>Chuẩn nào dẫn đến nhầm người?</h2><p>Với mỗi lỗi, bảng tìm mọi cách thay đúng một chuẩn để sửa lỗi đó bằng cùng model, chỉ dùng chuẩn đã đo xong. Cột kế tiếp giữ nguyên cả ba chuẩn và tìm model chính đoán đúng. Đây là đối chiếu sau khi biết nhãn.</p>'+tbl(['Mẫu','Giờ','Bộ chuẩn D · P · T','Kết quả','Thời gian','Đổi một chuẩn để đúng','Model chính đúng cùng ca','Gallery','V4','J3'],r.filter(a=>!errors||!hit(a,m)).sort((a,b)=>by[a.q].index-by[b.q].index).map(a=>[a.q,by[a.q].time,ref(a.ref),mark(a.q,a.pred[m]),a.live?'Hợp lệ':'Có chuẩn tương lai',...fixes(a),...['Gallery','V4','J3'].map(k=>mark(a.q,a.pred[k]))]))
+ }
+ if(view==1){
+ let b=db.triples.filter(dm).sort((a,b)=>Number(b.live)-Number(a.live)||b.hit[m]-a.hit[m])
+ let subset=b.filter(s=>s.live)
+ sum='<b>'+m+' · '+subset.filter(s=>s.hit[m]==3).length+'/'+subset.length+' bộ đúng cả ba theo thời gian.</b> Tổng '+b.length+' tổ hợp kể cả ngoại tuyến.'
+ html='<h2>Chọn đúng một truy vấn mỗi người</h2><p>Cột cuối chỉ ra các truy vấn khác đo sau đăng ký nhưng bị bỏ qua nếu chỉ xem ba lượt được chọn.</p>'+tbl(['Bộ chuẩn','Có trước cả ba?','Đúng','Từng truy vấn','Lượt khác sau đăng ký'],b.map(t=>{
+ let subset=daily.filter(a=>ref(a.ref)==ref(t.ref)),ch=t.queries.map(q=>subset.find(a=>a.q==q))
+ return [ref(t.ref),t.live?'Có':'Không',t.hit[m]+'/3',ch.map(a=>mark(a.q,a.pred[m])).join(''),subset.filter(a=>a.live&&!t.queries.includes(a.q)).map(a=>mark(a.q,a.pred[m])).join('')||'—']}))
+ }
+ if(view==2||view==3){
+ const sw=view==2, pairs=db[sw?'swaps':'later'].filter(dm)
+ let qs=a=>sw?[a.q,a.q]:a.qs, wins=i=>pairs.filter(a=>a.preds[m][i]==qs(a)[i][0]).length
+ sum='<b>'+m+' · '+pairs.length+' so sánh ghép cặp</b> &nbsp; '+(pairs.length?'Sớm đúng '+wins(0)+', muộn đúng '+wins(1)+'.':'Không đủ lượt lặp sau đăng ký.')
+ html='<h2>'+(sw?'Đổi một chuẩn, giữ hai chuẩn và truy vấn còn lại':'Giữ ba chuẩn, so hai lượt cùng người')+'</h2><p>Chỉ tính chuẩn đã hoàn tất trước cả hai lượt kiểm tra. Các so sánh có thể chung mẫu.</p>'+tbl(['Chuẩn ban đầu','Chuẩn sau','Lượt sớm','Lượt sau','Thay đổi'],pairs.map(a=>{
+ let v=qs(a),p=a.preds[m],w=p[0]==v[0][0],u=p[1]==v[1][0]
+ return [ref(a.ref),sw?ref(a.alt):'Giữ nguyên',mark(v[0],p[0]),mark(v[1],p[1]),w==u?(w?'Cùng đúng':'Cùng sai'):(u?'Sửa được':'Mất lượt đúng')]}))
+ }
+ if(view==4){
+ sum='<b>'+m+' · tín hiệu và độ nhạy với bộ chuẩn.</b> Dấu — cho biết chưa đủ chuẩn trước lượt này.'
+ html='<h2>Toàn bộ mẫu thường trong phiên</h2><p>Đúng theo thời gian và đúng ngoại tuyến được tính riêng. Cột cuối là số model chính đoán đúng khi giữ chuẩn đầu.</p>'+tbl(['Mẫu','Giờ','Theo thời gian','Mọi chuẩn','Gọi sai thành','Đúng / 17'],Object.entries(by).map(([k,t])=>{
+ let all=daily.filter(a=>a.q==k),l=all.filter(a=>a.live),a=l.find(a=>a.first)
+ return [k,t.time,frac(l),frac(all),l.filter(x=>!hit(x,m)).map(x=>x.pred[m]).join(' ')||'—',a?db.main.filter(n=>hit(a,n)).length+'/17':'—']}))
+ html+='<h3>Đặc điểm tín hiệu</h3><p>Mỗi giá trị cuối pha là trung vị 30 giây cuối trừ nền. A0–A3 tính bằng mV, gas bằng 100 × Δln R, RH bằng điểm %. Cosine K1 mô tả độ ổn định với cách ước lượng nền. Các cờ này không tự xác định mẫu hỏng.</p>'+tbl(['Mẫu','A0','A1','A2','A3','Gas','RH','A3 WAIT','Nhiệt độ','Cosine K1','Điểm qua biên','Nghỉ trước (s)'],Object.entries(by).map(([k,t])=>[k,...t.late.map(x=>x.toFixed(2)),t.wait[3].toFixed(2),t.temp.toFixed(2),t.cos.toFixed(3),t.edge,t.gap==null?'—':t.gap.toFixed(1)]))
+ }
+ if(view==4){
+ html+='<h3>Nền và mức đáp ứng</h3><p>Tỷ số bằng độ lớn đáp ứng cuối pha chia cho độ lệch chuẩn 60 giây nền trên cùng kênh. Tỷ số thấp có thể do nền trôi hoặc do tín hiệu yếu. Không dùng làm ngưỡng loại mẫu.</p>'+tbl(['Mẫu','Nền RH (%)','Nền A3 (mV)','Độ lệch chuẩn A3 (mV)','A0 / σ','A1 / σ','A2 / σ','A3 / σ','Gas / σ','Recovery (điểm)'],Object.entries(by).map(([k,t])=>[k,t.base[5].toFixed(2),t.base[3].toFixed(2),t.baselineSD[3].toFixed(2),...t.late.slice(0,5).map((x,i)=>t.baselineSD[i]?(Math.abs(x)/t.baselineSD[i]).toFixed(2):'—'),t.recovery]))
+ }
+ if(view==5){
+ sum='<b>'+r.length+' trường hợp trong bộ lọc cho mỗi cấu hình.</b> Các cấu hình chia sẻ encoder hoặc đặc trưng, không phải 82 phép đo độc lập.'
+ html='<h2>So 82 cấu hình</h2><p>Chọn tên để mở danh sách từng lỗi. D/P/T dùng cùng bộ lọc.</p>'+tbl(['Model','Nhóm','Đúng','Dương','Phúc','Tài','Lượt sai (số lần)'],[...db.models].sort((a,b)=>score(r,b)-score(r,a)).map(n=>{
+ let cnt={};for(const a of r)if(!hit(a,n))cnt[a.q]=(cnt[a.q]||0)+1
+ return ['<button class="link" onclick="choose(this)">'+n+'</button>',db.main.includes(n)?'Chính':'Đối chứng',frac(r,n),...['D','P','T'].map(p=>frac(r.filter(a=>a.true==p),n)),Object.entries(cnt).map(([k,x])=>k+' ('+x+')').join(', ')||'—']}))
+ }
+ if(view==6){
+ let sets=[]
+ for(const g of db.gallery.filter(dm)){
+  const same=a=>ref(a.ref)==ref(g.ref), rr=r.filter(same)
+  for(let mask=1;mask<(1<<rr.length);mask++){
+   const take=rr.filter((a,i)=>mask&(1<<i)),missing=daily.filter(a=>same(a)&&a.live&&!take.includes(a))
+   sets.push([ref(g.ref),take.every(a=>a.live)?'Có':'Không',frac(take),take.map(a=>mark(a.q,a.pred[m])).join(''),missing.map(a=>mark(a.q,a.pred[m])).join('')||'—'])
+  }
+ }
+ sum='<b>'+m+' · '+sets.length+' tập con khác rỗng.</b> Mỗi tập dùng một bộ chuẩn cố định. Bộ lọc mẫu giới hạn những lượt được đưa vào tập.'
+ html='<h2>Chọn một hoặc nhiều lượt bất kỳ</h2><p>Chọn “Tất cả, kể cả chuẩn tương lai” để xem toàn bộ tổ hợp trong ngày. Cột cuối luôn chỉ tính các lượt sau khi đủ bộ chuẩn.</p>'+tbl(['Bộ chuẩn','Đúng thời gian?','Đúng','Lượt được chọn','Lượt khác sau đăng ký'],sets)
+ }
+ get('summary').innerHTML=sum; get('panel').innerHTML=html
+}
+function choose(b){get('model').value=b.textContent;view=0;errors=true;render()}
+get('day').onchange=()=>{resetQ();render()};for(const k of ['model','mode','query'])get(k).onchange=render
+get('wrong').onclick=()=>{errors=!errors;render()};resetQ();render()
+</script></html>

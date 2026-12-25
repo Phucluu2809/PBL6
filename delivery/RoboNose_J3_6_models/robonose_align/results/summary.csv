@@ -1,0 +1,6 @@
+﻿group,model,n,before,after,net,kept,lost,gained,wrong_both,before_pct,after_pct,delta_pp
+all95,Align,95,41,40,-1,29,12,11,43,43.16,42.11,-1.05
+without_calibration77,Align,77,29,32,3,22,7,10,38,37.66,41.56,3.9
+Nov_day,Align,60,19,20,1,12,7,8,33,31.67,33.33,1.67
+Dec_calibration,Align,18,12,8,-4,7,5,1,5,66.67,44.44,-22.22
+previous17,Align,17,10,12,2,10,0,2,5,58.82,70.59,11.76

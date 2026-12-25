@@ -1,0 +1,6 @@
+﻿group,model,n,before,after,net,kept,lost,gained,wrong_both,before_pct,after_pct,delta_pp
+all95,Contrast,95,40,40,0,28,12,12,43,42.11,42.11,0.0
+without_calibration77,Contrast,77,28,32,4,21,7,11,38,36.36,41.56,5.19
+Nov_day,Contrast,60,19,20,1,12,7,8,33,31.67,33.33,1.67
+Dec_calibration,Contrast,18,12,8,-4,7,5,1,5,66.67,44.44,-22.22
+previous17,Contrast,17,9,12,3,9,0,3,5,52.94,70.59,17.65

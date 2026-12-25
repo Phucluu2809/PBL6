@@ -1,0 +1,12 @@
+| Mốc từ lúc start | Pha và đường khí | Việc cần làm |
+| --- | --- | --- |
+| 00:00–00:40 | BASELINE · 40 s · SAMPLE | Chưa đặt mẫu. Đo nền qua đầu lấy mẫu. |
+| 00:40–01:20 | WAIT_EXPOSURE · 40 s · SAMPLE | Đặt mẫu ngay khi vào WAIT và giữ ổn định. Gửi `expose` sau 40 giây. |
+| 01:20–03:20 | EXPOSURE · 120 s · SAMPLE | Giữ nguyên vị trí. Khi hết pha, có thể chấm bản xem trước. |
+| Từ 03:20 | WAIT_RECOVERY · SAMPLE | Gửi `recover` để chuyển sang khí lọc. |
+| 03:20–03:50 dự kiến | RECOVERY · 30 s · FILTER | Có thể hiển thị dự đoán trong lúc bơm làm sạch. Model không cần dữ liệu recovery. |
+| Sau recovery | WAIT_FINISH và đặt tên | `finish`, `name ...`, rồi `next`. Có thể `extend` khi cần thêm thời gian làm sạch. |
+
+**200 giây đến lúc đủ tín hiệu, 230 giây cho cả chu trình danh định.** Bơm giữ PWM 80% trong phiên thu. Mốc trên chưa tính warm-up, chậm thao tác, chờ lệnh, đặt tên hoặc kéo dài recovery. 30 giây là thời lượng đề xuất, chưa xác nhận đủ làm sạch trong mọi điều kiện. Đây là lịch thu mục tiêu của gói model. Gói không mở COM, đổi firmware, đặt thời lượng cho thiết bị hoặc tự gửi lệnh chuyển pha. Kiểm tra cấu hình thu thực tế trước khi dùng.
+
+Mốc `t = 0` của bộ cắt là đầu WAIT_EXPOSURE. Lấy nền ở [−40, 0), chờ ở [0, 40), tín hiệu ở [40, 160) giây. Không đếm hai lần điểm biên. Nếu WAIT gốc kéo dài 90 giây, 120 điểm tín hiệu gồm 50 điểm cuối WAIT và 70 điểm đầu EXPOSURE. Đó là mô phỏng từ dữ liệu cũ. Thời điểm đặt mẫu ngay đầu WAIT đã được xác nhận cho phiên sáng 21/12. Với những phiên khác, đặc biệt khi WAIT dài hơn 160 giây, chưa thể coi phần cắt là phép đo mới.

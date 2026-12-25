@@ -1,10 +1,79 @@
 # Nhận diện mùi trong ngày với một mẫu chuẩn mỗi người
 
+**Bản bàn giao một model** · [Tải RoboNose_J3_55.zip](../delivery/RoboNose_J3_55.zip) · [Hướng dẫn và 25 cấu hình đạt 8/10](../delivery/RoboNose_J3_55/README.md). Đổi `SO_DOAN = 55` ở [dòng đầu run.py](../delivery/RoboNose_J3_55/run.py#L1), lưu và đăng ký lại vào tệp phiên mới. Các bản 55, 56, 57, 59 và 65 cùng đạt 8/10 với L2 và 24/61 khi thay chuẩn. Thư mục `RoboNose_J3_BanGiao` dùng `CAU_HINH.json` riêng cho bản trước.
+
+**J3 only_time · [Đủ 115 bản từ 6 đến 120 đoạn](../delivery/J3_6_120/README.md) · [Tải tất cả gói riêng](../delivery/J3_6_120/J3_6_120.zip).** 25 bản đồng hạng 8/10 khi L2 chọn chuẩn, gồm bản gốc 6 đoạn. Các bản 55, 56, 57, 59 và 65 đoạn còn đồng dẫn đầu khi thay chuẩn với 24/61 so với 22/61 của bản gốc. Cả 115 bản đều đạt 6/13 nếu giữ chuẩn đầu. Đã đối chiếu khớp cả 14 bản cũ. Các phép thử dùng lại 23 mẫu trong ba phiên.
+
+**J3 only_time · [So sánh 14 cách chia 120 giây](../delivery/J3_windows/README.md) · [Gói thử riêng](../delivery/J3_windows/J3_windows.zip).** Giữ chuẩn đầu thì cả 14 bản cùng đúng 6/13. Với L2, bản 6 đoạn đạt 8/10, bản 12 đoạn giảm còn 6/10. Chưa có bản chia nhỏ hơn vượt mốc 8/10.
+
+**Bộ chạy offline đã kiểm tra sau khi đóng gói.** [Gói riêng và bảng so sánh 85 cấu hình](../delivery/RoboNose/README.md) · [Tải trọn bộ](../delivery/RoboNose_Separate.zip) · [Gallery](../delivery/RoboNose/cards/Gallery.md) · [G](../delivery/RoboNose/cards/G.md). Cùng chấm chín lượt cuối, L2 đưa Gallery từ 5/9 lên 6/9 và G từ 4/9 lên 6/9. Chấm cả mười lượt sau mốc khóa L2, Gallery đạt 7/10, G đạt 6/10. Bản J3 chỉ dùng cửa sổ thời gian đạt 8/10, cần xác nhận trên phiên mới.
+
+**Chọn mẫu trong từng buổi · L2.** [Báo cáo và đồ thị](ROBONOSE_MAU_DEP_TRONG_BUOI.md) · [Từng cấu hình và từng bộ chuẩn](ROBONOSE_MAU_DEP_CHI_TIET.md). G ngày 19 nhận đúng 1/3 với chuẩn đầu, 2/3 với chuẩn có đáp ứng mạnh nhất, 3/3 với chuẩn L2 trên cùng ba lượt cuối. Khóa sau năm lượt và chấm cả Phúc 3 thì đạt 3/4. Ngày 04 và 18 chưa cải thiện với L2. Giữ nguyên các kết quả trước để đối chiếu.
+
+**Kiểm tra toàn bộ tổ hợp trong phiên · 20/12/2026.** [Bảng tra từng lỗi, model và bộ chuẩn](ROBONOSE_DOI_CHIEU_TUNG_MAU.html) · [Phân tích tín hiệu và kết quả 82 cấu hình theo ngày](ROBONOSE_DOI_CHIEU_TUNG_MAU.md). Trong 240 trường hợp mỗi cấu hình, 61 trường hợp có đủ ba chuẩn trước truy vấn. Với hai lượt cuối mỗi người ngày 19, chưa cấu hình nào đúng 3/3. Giữ Dương 2 và Tài 1, đổi Phúc 3 về Phúc 2 giúp E và G đúng ba lượt cuối nhưng cả hai sai Phúc 3, tức 3/4 nếu chấm đủ. Không có quy tắc chung để tự thay chuẩn bằng lượt mới nhất.
+
+**Vòng K · [Báo cáo riêng, mã nguồn và lệnh thử một mẫu](../experiments/oneshot_k1/README.md).** K1 khớp Gallery trên 13 lượt demo. K2 nhỉnh hơn V4 khi đổi chuẩn nhưng giảm một lượt đúng khi đăng ký trước. Giữ nguyên bảng lịch sử ở mục 13. Bảng dưới đây so sánh trực tiếp các ứng viên mới với hai mốc cũ theo từng ngày.
+
+| Hạng theo demo | Model | 04/12 | 18/12 | 19/12 | Sau đăng ký | Đổi chuẩn, lượt lặp |
+|---:|---|---:|---:|---:|---:|---:|
+| 1 | Gallery Z+BME | 4/4 | 1/3 | 2/6 | 7/13 | 114/240 |
+| 1 | V4 | 3/4 | 1/3 | 3/6 | 7/13 | 117/240 |
+| 1 | K1 · điều chỉnh theo độ nhạy với nền | 4/4 | 1/3 | 2/6 | 7/13 | 116/240 |
+| 4 | K2 · chiếu vector V4 | 3/4 | 1/3 | 2/6 | 6/13 | 121/240 |
+| 4 | K2_mix · chiếu ba nhánh | 4/4 | 1/3 | 1/6 | 6/13 | 113/240 |
+| 6 | K3 · học trọng số lịch sử | 1/4 | 1/3 | 3/6 | 5/13 | 101/240 |
+| 6 | K3_prior · điều chuẩn theo tỷ trọng cũ | 3/4 | 1/3 | 1/6 | 5/13 | 113/240 |
+
+K1 có sáu ca sai mà cả 37 cách ước lượng đều đồng thuận. Hai ca không nhất trí hoàn toàn lại đúng. Độ ổn định trong một lượt chưa đủ để kết luận mẫu chuẩn đại diện tốt. Không tự động loại mẫu, không thay model trên Pi. Toàn bộ mã vòng K nằm riêng trong experiments/oneshot_k1.
+
+**Cập nhật J3 ngày 20/12.** [Xem bảng xếp hạng 12 model](#xep-hang-j3) · [Báo cáo chi tiết từng lỗi](BAO_CAO_ONE_SHOT_J3.md) · [Đặc tả và kết quả J3](../ROBONOSE_J3_KIEN_TRUC_VA_TRIEN_KHAI.md). Giữ Gallery trên Pi. J3 chưa đạt mục tiêu nhận diện trọn phiên.
+
 **RoboNose • Kiểm nghiệm offline ngày 20/12/2026 • Dương, Phúc, Tài**
 
 **Đọc nhanh theo từng phiên ở mục 12.** Chọn mẫu đầu tiên mỗi người và chấm toàn bộ mẫu thường còn lại trong chính phiên đó, Gallery và V4 cùng đúng 8/14. Khi chỉ chấm các lượt đo sau khi đăng ký đủ ba người, cả hai đúng 7/13. [Xem tín hiệu gốc sau trừ nền](one_shot_session_traces.png).
 
 **Cập nhật vòng 2 ở mục 7–11.** Bốn kiến trúc mới đạt 5–6/13 lượt đúng. Gallery và V4 vẫn dẫn đầu với 7/13. [Xem bảng dự đoán từng lượt](one_shot_20261220_predictions.png). Mục 1–6 giữ kết quả vòng đầu để đối chiếu.
+
+## Demo theo từng ngày · đăng ký lại khi đổi phiên
+
+Mỗi ngày dưới đây là một phiên riêng. Lấy Dương 1, Phúc 1, Tài 1 làm chuẩn, khóa bộ chuẩn và chỉ nhận diện các lượt bắt đầu sau khi hoàn tất cả ba lượt đăng ký. Mỗi lượt được đoán độc lập. Đây là kết quả chấm lại các dự đoán đã lưu, đối chiếu session_id, hash, giờ kết thúc và nhãn thật. Không ghép mẫu giữa các ngày. Bảng xếp hạng tổng chỉ dùng tham khảo.
+
+| Phiên | Số mẫu thường D/P/T | Gallery | V4 | Siamese | G | J3 | Cao nhất trong 12 model |
+|---|---|---:|---:|---:|---:|---:|---|
+| 04/12 | 2/2/3 | **4/4** | 3/4 | 1/4 | 2/4 | 3/4 | Gallery |
+| 18/12 | 2/3/2 | 1/3 | 1/3 | **3/3** | 1/3 | 2/3 | Siamese |
+| 19/12 | 3/4/2 | 2/6 | **3/6** | 2/6 | **3/6** | 0/6 | V4 và G |
+
+**04/12.** Gallery nhận đúng Dương 2, Phúc 2, Tài 2 và Tài 3. V4 nhầm Phúc 2 thành Tài. Gas cuối pha của Phúc 2 gần Phúc 1 (−7,70 và −7,80), còn A3 gần Tài 1 hơn. J3 giữ đúng Phúc 2 nhưng nhầm Tài 2 thành Dương. Bỏ nhóm động học sửa được ca này khi chấm lại.
+
+**18/12.** Phúc 2 đo lúc 16:21:17, trước Tài 1 nên chỉ dùng cho phân tích offline. Trên ba lượt sau đăng ký, Gallery và V4 đều gọi cả ba là Tài. J3 sửa Phúc 3 nhưng vẫn nhầm Dương 2. A3 của Dương từ −20,81 mV ở chuẩn xuống còn −2,06 mV về độ lệch so với nền. Siamese đúng cả ba lượt nhưng chỉ đúng 1/4 ngày 04.
+
+**19/12.** Ba chuẩn đầu được giữ nguyên. Tài 2 có tên chứa dk nhưng được coi là truy vấn theo quy tắc chọn chuẩn đầu. Lượt cà phê lúc 21:40:22 chỉ giữ trong dòng thời gian.
+
+| Giờ | Người thật | V4 | Gallery | J3 |
+|---|---|---|---|---|
+| 21:07:34 | Dương 2 | Phúc | Phúc | Phúc |
+| 21:14:39 | Phúc 2 | Phúc | Dương | Dương |
+| 21:22:10 | Phúc 3 | Phúc | Phúc | Tài |
+| 21:31:20 | Dương 3 | Phúc | Phúc | Tài |
+| 21:47:47 | Phúc 4 | Dương | Dương | Dương |
+| 21:55:33 | Tài 2 | Tài | Tài | Phúc |
+
+Dương 2 và 3 có A3 cuối pha +27,75 và +26,62 mV, xa Dương 1 (+7,69) và gần Phúc 1 (+35,16) hơn. V4 và Gallery nhầm cả hai thành Phúc. J3 cũng thua trực tiếp Phúc ở cả hai lượt, riêng Dương 3 còn thua Tài. Đây là bằng chứng chuẩn đầu đại diện kém trên A3. Chưa thể kết luận một kênh gây toàn bộ lỗi.
+
+### Nếu demo chỉ kiểm tra một lượt mỗi người
+
+Vẫn giữ chuẩn đầu, chọn truy vấn đầu hoặc cuối của từng người sau đăng ký. Các tập này có thể trùng mẫu. Đây là phép xem lại kết quả, không dùng nhãn để điều chỉnh dự đoán.
+
+| Ngày | Truy vấn đầu → cuối theo D/P/T | Gallery | V4 | Siamese | J3 |
+|---|---|---|---|---|---|
+| 04 | 2/2/2 → 2/2/3 | 3/3 → 3/3 | 2/3 → 2/3 | 1/3 → 1/3 | 2/3 → 3/3 |
+| 18 | 2/3/2 → 2/3/2 | 1/3 → 1/3 | 1/3 → 1/3 | 3/3 → 3/3 | 2/3 → 2/3 |
+| 19 | 2/2/2 → 3/4/2 | 1/3 → 1/3 | 2/3 → 1/3 | 2/3 → 1/3 | 0/3 → 0/3 |
+
+Ngày 19 chỉ Dương và Phúc có nhiều hơn một truy vấn. Tài 2 được dùng trong cả hai tập. Chưa có bằng chứng nhận diện tốt dần theo thời gian. Chưa phiên nào đủ 3–4 mẫu cho cả ba người. Model dẫn đầu từng ngày được xác định sau khi biết kết quả, chưa có quy tắc chọn trước cho phiên mới.
+
+[Mã chấm theo phiên](../scripts/oneshot_j3/daily.py) · [Kết quả 12 model, từng giờ và từng mẫu](../runtime/oneshot_j3/20261220_061823_976193/daily.json).
 
 ## Kết luận cho buổi demo
 
@@ -442,3 +511,53 @@ Giữ cách chấm một bộ chuẩn trong một phiên. Đặt dấu thời gi
 ```powershell
 & $ml -B -X utf8 scripts/oneshot_dec/session_errors.py
 ```
+
+<a id="xep-hang-j3"></a>
+
+## 13. Bảng xếp hạng sau khi bổ sung J3
+
+A dùng một chuẩn đầu mỗi người, chỉ xét truy vấn sau đăng ký đủ ba người. B dùng mọi mẫu thường còn lại, kể cả Phúc 2 ngày 18 đo sớm. C dùng 48 bộ chuẩn, 240 dự đoán lặp, không độc lập. Mỗi bộ chuẩn nằm trong cùng phiên với truy vấn.
+
+Xếp hạng theo số đúng A, đồng hạng khi bằng nhau. B và C là chẩn đoán riêng. Dữ liệu các model cũ lấy từ adaptive_results.json, đối chiếu cùng từng chuẩn, truy vấn, nhãn và hai model mốc. Không xếp biến thể tắt thành phần vào bảng chính.
+
+| Hạng | Model | 04 A | 18 A | 19 A | A | B | C |
+|---:|---|---:|---:|---:|---:|---:|---:|
+|1|Gallery|4/4|1/3|2/6|7/13|8/14|114/240|
+|1|V4|3/4|1/3|3/6|7/13|8/14|117/240|
+|3|Proto|3/4|1/3|2/6|6/13|7/14|113/240|
+|3|Siam|1/4|3/3|2/6|6/13|6/14|69/240|
+|3|G|2/4|1/3|3/6|6/13|7/14|116/240|
+|6|Multi|2/4|1/3|2/6|5/13|5/14|62/240|
+|6|D|2/4|1/3|2/6|5/13|5/14|59/240|
+|6|E|3/4|1/3|1/6|5/13|6/14|115/240|
+|6|F|2/4|1/3|2/6|5/13|6/14|74/240|
+|6|J3|3/4|2/3|0/6|5/13|6/14|67/240|
+|11|Fusion|1/4|1/3|2/6|4/13|5/14|99/240|
+|12|Near|2/4|0/3|1/6|3/13|3/14|64/240|
+
+### 13.1. Kiến trúc và kết quả J3
+
+J3 dùng 120 cột từ 5 cảm biến gồm 40 biên độ, 30 cửa sổ thời gian, 30 động học và 20 quan hệ. Học IQR, độ lặp theo người và phiên trên 30 lượt ngày 01–03/12. Tại đăng ký, mỗi cặp nhận trọng số riêng theo độ lặp và khoảng cách hai chuẩn. Khi nhận diện, dùng khoảng cách Manhattan trên cùng các cột hợp lệ, rồi bỏ phiếu giữa ba cặp. Bộ chuẩn khóa suốt phiên. Đã chạy lại V4 và Gallery bằng mã Pi, khớp nhãn đã lưu.
+
+| Chỉ số A | Gallery | V4 | J3 |
+|---|---:|---:|---:|
+| Dương | 1/4 | 1/4 | 1/4 |
+| Phúc | 2/5 | 2/5 | 2/5 |
+| Tài | 4/4 | 4/4 | 2/4 |
+| Balanced accuracy | 55,0% | 55,0% | 38,3% |
+| F1 macro | 0,510 | 0,502 | 0,380 |
+| Phiên đúng toàn bộ | 1/3 | 0/3 | 0/3 |
+
+**04/12.** J3 sửa Phúc 2 so với V4 nhưng làm sai Tài 2. Ở Phúc 2, gas và A3 ủng hộ hai phía khác nhau. Ở Tài 2, tốc độ tăng cực đại A1 lệch khoảng 54,5 IQR. Bỏ động học sửa được lỗi này trên dữ liệu đã xem.
+
+**18/12.** J3 sửa Phúc 3 so với cả hai mốc. Dương 2 vẫn thua Tài trực tiếp, gas đóng góp −0,281 vào chênh lệch theo hướng người thật.
+
+**19/12.** J3 sai cả sáu lượt. Dương 2 thua Phúc, Dương 3 thua cả Phúc và Tài. Không có cột nào trong 119 cột đủ dữ liệu tách hoàn toàn miền giá trị của ba lượt Dương khỏi bốn lượt Phúc. Đổi chuẩn Dương 1 thành Dương 2 với cùng chuẩn Phúc và Tài giúp V4 nhận Dương 3 từ 0/8 lên 8/8, J3 vẫn 0/8. Đây là tám cách kiểm tra lại cùng một truy vấn.
+
+### 13.2. Điều rút ra và hướng tiếp theo
+
+Dùng trọng số chung hoặc bỏ độ lặp đều đạt 6/13 so với 5/13 của J3. Cột tương phản A0–A2 có IQR gần 0, làm khoảng cách lên hàng tỷ. Loại cột này trong kiểm tra hồi cứu tăng từ 67 lên 86/240 nhưng không đổi kết quả 13 lượt demo. Không chọn lại model theo điểm cao nhất. Chưa có phiên xác nhận độc lập.
+
+Giữ Gallery và V4 làm mốc. Ưu tiên đo một phiên mới với bốn vòng xen kẽ, đánh dấu lúc đặt mẫu và giữ thời lượng phục hồi đồng nhất. Chấm chín lượt sau vòng đăng ký. Trên sáu lượt cuối, thay riêng chuẩn Dương để kiểm tra liệu có cứu được Dương 3 mà vẫn giữ Phúc 3 và Tài 2.
+
+[Báo cáo J3 đầy đủ](BAO_CAO_ONE_SHOT_J3.md) gồm 14 đồ thị, khoảng cách từng cặp, trọng số, đặc trưng đóng góp hai phía, bảng tắt từng thành phần và hướng dẫn tái lập. 10/10 kiểm thử đạt, 240 dự đoán J3 lặp lại giống nhau từng byte. Chưa thử trên Pi thật.

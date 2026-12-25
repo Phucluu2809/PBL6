@@ -1,0 +1,11 @@
+"""Single variant derived from the locked J3 40-40-120 comparison."""
+from itertools import combinations
+import numpy as np
+from .j3 import session
+from .j3.config import clean
+from .j3.features import response
+from .j3.pairwise_model import decide
+
+MODEL = "@MODEL@"
+CAL = session.calibration(@SEGMENTS@)
+@SCORER@
